@@ -1,0 +1,2941 @@
+record_id,date,course_batch,study_mode,batch_fee_inr,attendance_percent,test_improved,rating
+1,2025-01-01,NEET Dropper,Live Online,16924.85,57.35,0,4.9
+2,2025-01-01,JEE Main,Live Online,25463.34,64.54,1,3.7
+3,2025-01-01,Class 12 Boards,Offline Centre,8038.12,46.37,0,4.4
+4,2025-01-01,UPSC Foundation,Live Online,25669.09,64.04,1,4.1
+5,2025-01-01,Class 10 Boards,Live Online,12165.99,75.71,1,4.9
+6,2025-01-01,NEET Dropper,Offline Centre,22831.27,61.09,1,4.2
+7,2025-01-01,NEET Dropper,Recorded,15310.36,74.2,1,3.7
+8,2025-01-02,UPSC Foundation,Live Online,34013.51,60.95,1,4.4
+9,2025-01-02,JEE Main,Recorded,27373.21,54.5,0,4.4
+10,2025-01-02,NEET Dropper,Hybrid,26346.23,66.04,0,3.1
+11,2025-01-02,NEET Dropper,Offline Centre,28039.07,72.48,1,4.8
+12,2025-01-02,Class 12 Boards,Offline Centre,27510.56,77.66,0,4.1
+13,2025-01-02,Class 10 Boards,Live Online,19367.43,45.02,0,3.5
+14,2025-01-02,NEET Dropper,Offline Centre,20927.62,99.89,1,3.7
+15,2025-01-02,Class 12 Boards,Offline Centre,36665.12,68.03,0,3.9
+16,2025-01-02,Class 10 Boards,Offline Centre,10830.99,50.41,0,3.4
+17,2025-01-03,UPSC Foundation,Offline Centre,20106.67,78.55,1,3.9
+18,2025-01-03,UPSC Foundation,Live Online,11410.46,82.55,1,4.7
+19,2025-01-03,NEET Dropper,Recorded,25623.65,72.87,0,4.8
+20,2025-01-03,NEET Dropper,Hybrid,12800.67,56.74,1,4.2
+21,2025-01-03,JEE Main,Offline Centre,21642.79,103.4,1,3.0
+22,2025-01-03,JEE Main,Offline Centre,30163.16,73.55,1,4.1
+23,2025-01-03,Class 10 Boards,Live Online,23034.18,25.61,0,2.5
+24,2025-01-04,Class 12 Boards,Offline Centre,26203.71,67.17,0,3.6
+25,2025-01-04,Class 12 Boards,Recorded,6548.72,41.8,1,2.8
+26,2025-01-04,UPSC Foundation,Live Online,32201.73,47.95,1,5.0
+27,2025-01-04,JEE Main,Hybrid,16929.93,32.68,1,5.0
+28,2025-01-04,UPSC Foundation,Recorded,49714.58,88.92,1,4.7
+29,2025-01-04,NEET Dropper,Recorded,17510.39,43.59,1,4.3
+30,2025-01-04,Class 12 Boards,Offline Centre,26397.82,65.23,1,3.5
+31,2025-01-04,JEE Main,Offline Centre,22091.03,63.09,1,2.8
+32,2025-01-04,UPSC Foundation,Hybrid,45896.22,69.82,1,3.6
+33,2025-01-04,Class 10 Boards,Hybrid,18926.55,72.26,0,4.7
+34,2025-01-04,JEE Main,Offline Centre,2044.88,56.65,0,4.0
+35,2025-01-04,UPSC Foundation,Offline Centre,51750.0,61.63,0,2.7
+36,2025-01-04,Class 10 Boards,Offline Centre,11704.05,36.93,1,4.9
+37,2025-01-04,Class 10 Boards,Live Online,21671.83,74.49,0,4.3
+38,2025-01-05,NEET Dropper,Offline Centre,14963.35,88.55,1,4.4
+39,2025-01-05,UPSC Foundation,Offline Centre,19444.92,51.36,0,3.7
+40,2025-01-05,JEE Main,Hybrid,33802.78,50.16,1,4.6
+41,2025-01-05,Class 12 Boards,Live Online,32917.02,63.09,0,4.2
+42,2025-01-05,UPSC Foundation,Live Online,36187.05,46.87,1,3.3
+43,2025-01-05,NEET Dropper,Hybrid,20187.67,41.92,0,4.9
+44,2025-01-06,UPSC Foundation,Recorded,35962.24,33.99,0,4.4
+45,2025-01-06,Class 10 Boards,Offline Centre,23904.69,69.53,1,4.8
+46,2025-01-06,NEET Dropper,Recorded,7002.47,47.58,1,3.5
+47,2025-01-06,JEE Main,Live Online,16739.26,47.31,1,3.8
+48,2025-01-06,UPSC Foundation,Recorded,35004.89,56.56,1,5.0
+49,2025-01-06,JEE Main,Recorded,16608.69,49.39,0,4.2
+50,2025-01-06,JEE Main,Live Online,16582.06,68.51,1,3.8
+51,2025-01-06,NEET Dropper,Offline Centre,17322.87,34.84,1,4.0
+52,2025-01-06,Class 12 Boards,Recorded,29116.75,62.19,1,4.3
+53,2025-01-06,NEET Dropper,Recorded,22517.98,70.44,1,5.0
+54,2025-01-06,Class 10 Boards,Recorded,15944.72,67.92,1,4.1
+55,2025-01-07,NEET Dropper,Live Online,27592.82,86.36,1,3.8
+56,2025-01-07,UPSC Foundation,Recorded,28012.92,71.93,1,3.4
+57,2025-01-07,NEET Dropper,Live Online,20575.68,110.0,0,4.3
+58,2025-01-07,JEE Main,Offline Centre,13446.51,55.93,0,4.1
+59,2025-01-07,NEET Dropper,Hybrid,12230.56,37.32,1,4.2
+60,2025-01-07,Class 10 Boards,Offline Centre,12741.21,26.22,0,4.5
+61,2025-01-08,NEET Dropper,Hybrid,16017.35,59.24,1,3.4
+62,2025-01-08,UPSC Foundation,Offline Centre,34443.58,95.92,0,3.1
+63,2025-01-08,Class 10 Boards,Offline Centre,10139.47,57.82,0,4.0
+64,2025-01-08,Class 10 Boards,Offline Centre,12119.59,48.25,1,4.0
+65,2025-01-08,NEET Dropper,Hybrid,20376.76,102.45,1,3.3
+66,2025-01-08,Class 12 Boards,Live Online,25890.33,45.65,0,3.2
+67,2025-01-08,Class 10 Boards,Live Online,30616.42,66.09,1,3.1
+68,2025-01-08,JEE Main,Live Online,16350.55,24.03,1,3.4
+69,2025-01-08,UPSC Foundation,Hybrid,25872.75,67.79,0,4.3
+70,2025-01-08,Class 12 Boards,Offline Centre,16359.51,53.94,0,4.3
+71,2025-01-08,Class 12 Boards,Live Online,34272.31,70.1,0,4.0
+72,2025-01-08,JEE Main,Recorded,10975.97,62.72,0,2.5
+73,2025-01-09,Class 12 Boards,Live Online,36454.71,93.99,1,3.1
+74,2025-01-09,NEET Dropper,Recorded,18349.77,49.61,0,4.4
+75,2025-01-09,JEE Main,Recorded,21618.98,30.16,1,3.8
+76,2025-01-09,JEE Main,Recorded,31339.01,49.17,1,5.0
+77,2025-01-09,UPSC Foundation,Live Online,22621.81,66.61,1,4.5
+78,2025-01-09,NEET Dropper,Live Online,13998.27,90.49,0,4.1
+79,2025-01-09,Class 12 Boards,Offline Centre,37977.51,76.57,1,3.7
+80,2025-01-09,NEET Dropper,Live Online,26041.22,73.0,0,4.4
+81,2025-01-09,NEET Dropper,Recorded,10930.54,27.82,0,3.1
+82,2025-01-09,NEET Dropper,Offline Centre,25081.24,62.43,0,4.3
+83,2025-01-09,Class 12 Boards,Offline Centre,35293.54,75.32,0,3.6
+84,2025-01-10,NEET Dropper,Offline Centre,26485.21,58.76,1,4.2
+85,2025-01-10,NEET Dropper,Offline Centre,21014.89,66.02,1,3.1
+86,2025-01-10,NEET Dropper,Live Online,16104.77,62.3,1,4.7
+87,2025-01-10,NEET Dropper,Recorded,10226.93,74.87,1,4.0
+88,2025-01-10,UPSC Foundation,Offline Centre,28312.59,54.74,1,3.7
+89,2025-01-10,Class 12 Boards,Hybrid,28115.44,80.51,1,3.6
+90,2025-01-11,UPSC Foundation,Offline Centre,34356.58,30.29,1,4.2
+91,2025-01-11,UPSC Foundation,Hybrid,47571.62,104.87,1,4.1
+92,2025-01-12,UPSC Foundation,Offline Centre,34477.98,64.03,1,3.8
+93,2025-01-12,NEET Dropper,Live Online,9080.9,82.67,0,3.5
+94,2025-01-12,UPSC Foundation,Recorded,18301.14,28.42,1,3.7
+95,2025-01-12,UPSC Foundation,Recorded,34935.43,66.93,0,4.2
+96,2025-01-12,Class 12 Boards,Hybrid,26262.9,67.49,1,4.3
+97,2025-01-12,NEET Dropper,Recorded,17661.71,62.02,1,4.8
+98,2025-01-12,JEE Main,Hybrid,28869.11,47.87,0,3.5
+99,2025-01-12,Class 12 Boards,Recorded,51497.77,81.37,0,4.2
+100,2025-01-12,Class 10 Boards,Hybrid,22216.69,71.2,1,3.0
+101,2025-01-12,JEE Main,Live Online,21253.34,39.41,1,3.7
+102,2025-01-12,UPSC Foundation,Offline Centre,14531.43,29.19,1,4.6
+103,2025-01-12,Class 12 Boards,Hybrid,8699.59,48.04,0,4.4
+104,2025-01-13,NEET Dropper,Recorded,29443.39,46.42,0,3.0
+105,2025-01-13,Class 10 Boards,Live Online,25567.89,55.33,0,2.9
+106,2025-01-13,Class 10 Boards,Offline Centre,16509.75,70.61,1,3.6
+107,2025-01-13,Class 10 Boards,Hybrid,22147.09,57.45,0,3.8
+108,2025-01-13,UPSC Foundation,Offline Centre,18092.75,47.22,0,2.6
+109,2025-01-13,Class 12 Boards,Recorded,30092.93,31.72,1,4.2
+110,2025-01-13,UPSC Foundation,Offline Centre,49462.24,73.47,0,3.9
+111,2025-01-13,Class 10 Boards,Hybrid,28608.35,64.73,1,5.0
+112,2025-01-14,NEET Dropper,Hybrid,12393.43,51.76,0,4.1
+113,2025-01-14,NEET Dropper,Recorded,13373.28,34.03,1,4.1
+114,2025-01-14,JEE Main,Recorded,28862.9,73.53,1,4.2
+115,2025-01-14,NEET Dropper,Hybrid,17156.07,45.62,1,2.8
+116,2025-01-14,Class 10 Boards,Recorded,26846.26,73.93,1,4.2
+117,2025-01-14,NEET Dropper,Hybrid,17230.09,54.09,1,3.7
+118,2025-01-14,NEET Dropper,Live Online,19412.9,49.64,0,4.2
+119,2025-01-15,UPSC Foundation,Offline Centre,18231.32,55.91,1,4.4
+120,2025-01-15,Class 10 Boards,Live Online,11028.5,102.9,1,4.3
+121,2025-01-15,JEE Main,Hybrid,34828.74,78.69,1,3.4
+122,2025-01-15,NEET Dropper,Live Online,23409.06,80.31,1,4.7
+123,2025-01-15,Class 12 Boards,Hybrid,38627.78,67.07,1,4.1
+124,2025-01-15,JEE Main,Offline Centre,20321.16,49.96,1,4.9
+125,2025-01-15,JEE Main,Recorded,17594.92,72.72,0,2.9
+126,2025-01-15,Class 12 Boards,Live Online,26002.16,74.64,1,3.1
+127,2025-01-15,Class 10 Boards,Live Online,36208.84,81.16,0,3.9
+128,2025-01-15,JEE Main,Live Online,21366.49,36.24,1,3.6
+129,2025-01-15,UPSC Foundation,Offline Centre,23926.81,49.71,0,3.3
+130,2025-01-16,NEET Dropper,Live Online,15465.39,59.23,1,4.1
+131,2025-01-16,Class 10 Boards,Live Online,15214.68,38.84,0,4.1
+132,2025-01-16,Class 12 Boards,Recorded,8046.01,63.7,0,4.4
+133,2025-01-16,UPSC Foundation,Live Online,37036.21,58.0,1,4.0
+134,2025-01-16,UPSC Foundation,Hybrid,40641.81,83.63,1,4.8
+135,2025-01-16,NEET Dropper,Offline Centre,12689.82,54.9,0,3.1
+136,2025-01-16,Class 12 Boards,Recorded,31846.08,101.28,1,5.0
+137,2025-01-16,JEE Main,Hybrid,35291.13,44.94,0,5.0
+138,2025-01-16,NEET Dropper,Hybrid,10213.9,56.54,0,4.0
+139,2025-01-16,NEET Dropper,Recorded,21254.97,72.32,0,3.6
+140,2025-01-17,UPSC Foundation,Recorded,37772.6,68.93,1,4.6
+141,2025-01-17,Class 12 Boards,Offline Centre,34807.54,66.53,0,3.9
+142,2025-01-17,NEET Dropper,Live Online,17970.05,36.27,1,3.7
+143,2025-01-17,NEET Dropper,Offline Centre,30741.32,92.61,1,3.9
+144,2025-01-17,UPSC Foundation,Live Online,29639.84,80.2,1,5.0
+145,2025-01-17,Class 12 Boards,Recorded,40569.07,60.2,0,5.0
+146,2025-01-17,NEET Dropper,Offline Centre,24896.39,45.3,1,4.5
+147,2025-01-17,NEET Dropper,Recorded,14204.23,85.39,0,4.6
+148,2025-01-17,JEE Main,Recorded,27730.14,68.48,0,4.7
+149,2025-01-17,JEE Main,Recorded,28444.98,56.46,1,3.6
+150,2025-01-17,Class 12 Boards,Live Online,14310.37,81.16,0,4.4
+151,2025-01-17,JEE Main,Hybrid,9546.32,45.74,1,4.4
+152,2025-01-18,Class 10 Boards,Hybrid,4108.44,39.59,0,3.7
+153,2025-01-18,JEE Main,Live Online,24858.62,80.28,1,4.7
+154,2025-01-18,Class 10 Boards,Live Online,28622.81,85.59,1,3.1
+155,2025-01-18,JEE Main,Recorded,28824.09,42.95,1,3.5
+156,2025-01-18,NEET Dropper,Hybrid,12125.57,39.61,1,5.0
+157,2025-01-18,Class 12 Boards,Recorded,47942.78,90.52,1,4.6
+158,2025-01-18,JEE Main,Live Online,15711.77,66.5,1,3.4
+159,2025-01-18,Class 12 Boards,Hybrid,11763.52,49.85,0,2.8
+160,2025-01-18,NEET Dropper,Hybrid,24827.03,26.1,0,4.4
+161,2025-01-19,Class 12 Boards,Live Online,28491.07,51.81,0,3.6
+162,2025-01-19,Class 10 Boards,Live Online,25821.11,42.1,1,4.9
+163,2025-01-19,Class 12 Boards,Recorded,12160.84,55.42,1,3.9
+164,2025-01-19,UPSC Foundation,Offline Centre,23468.94,50.46,0,4.6
+165,2025-01-19,Class 10 Boards,Live Online,16587.19,70.27,0,3.2
+166,2025-01-19,UPSC Foundation,Live Online,37233.52,58.42,1,4.8
+167,2025-01-19,JEE Main,Recorded,25221.16,83.46,1,4.1
+168,2025-01-19,UPSC Foundation,Recorded,14711.2,38.52,1,4.3
+169,2025-01-19,JEE Main,Hybrid,15052.52,69.11,0,3.8
+170,2025-01-19,Class 10 Boards,Recorded,33010.07,84.63,1,3.7
+171,2025-01-20,Class 12 Boards,Recorded,33296.46,54.08,0,4.3
+172,2025-01-20,JEE Main,Recorded,26436.68,40.55,1,5.0
+173,2025-01-20,Class 10 Boards,Recorded,29786.77,49.01,0,4.5
+174,2025-01-20,NEET Dropper,Offline Centre,21031.43,80.42,0,4.0
+175,2025-01-20,UPSC Foundation,Recorded,30648.91,59.57,1,4.1
+176,2025-01-20,NEET Dropper,Hybrid,14865.85,18.89,0,3.9
+177,2025-01-21,UPSC Foundation,Live Online,51750.0,79.92,0,4.2
+178,2025-01-21,NEET Dropper,Offline Centre,3820.5,67.02,1,4.6
+179,2025-01-21,Class 10 Boards,Offline Centre,19897.3,57.86,1,4.0
+180,2025-01-21,NEET Dropper,Live Online,7705.62,32.28,1,4.4
+181,2025-01-21,Class 10 Boards,Live Online,28557.27,77.81,1,3.6
+182,2025-01-21,UPSC Foundation,Hybrid,30413.94,32.55,1,4.7
+183,2025-01-21,JEE Main,Hybrid,30631.46,61.61,0,3.5
+184,2025-01-21,NEET Dropper,Recorded,13334.0,70.52,1,3.7
+185,2025-01-21,JEE Main,Offline Centre,9493.41,63.02,1,4.4
+186,2025-01-21,UPSC Foundation,Recorded,37026.69,92.24,0,3.0
+187,2025-01-21,NEET Dropper,Live Online,20042.93,49.76,0,4.0
+188,2025-01-21,NEET Dropper,Hybrid,12697.95,44.5,0,4.5
+189,2025-01-22,JEE Main,Recorded,34577.89,98.58,0,4.8
+190,2025-01-22,UPSC Foundation,Hybrid,40876.04,44.95,0,3.7
+191,2025-01-22,UPSC Foundation,Hybrid,26889.39,49.63,1,5.0
+192,2025-01-22,JEE Main,Live Online,20912.99,68.51,0,4.4
+193,2025-01-22,UPSC Foundation,Offline Centre,25762.34,71.06,1,4.7
+194,2025-01-22,Class 10 Boards,Live Online,19536.82,61.93,1,4.0
+195,2025-01-22,Class 12 Boards,Recorded,29363.83,64.57,0,4.7
+196,2025-01-22,Class 12 Boards,Live Online,23163.37,67.49,0,3.5
+197,2025-01-23,NEET Dropper,Recorded,17323.61,45.37,1,4.5
+198,2025-01-23,Class 12 Boards,Live Online,21425.66,70.74,1,3.5
+199,2025-01-23,UPSC Foundation,Offline Centre,31545.86,62.87,0,3.6
+200,2025-01-23,UPSC Foundation,Hybrid,549.45,57.26,0,4.2
+201,2025-01-23,JEE Main,Hybrid,7385.47,43.3,1,4.5
+202,2025-01-23,NEET Dropper,Recorded,5389.01,21.3,1,3.0
+203,2025-01-23,JEE Main,Hybrid,31503.84,57.19,1,3.7
+204,2025-01-24,Class 10 Boards,Recorded,12349.07,69.15,1,4.7
+205,2025-01-24,NEET Dropper,Recorded,8431.32,57.43,0,3.9
+206,2025-01-24,Class 10 Boards,Offline Centre,35358.18,77.98,1,3.7
+207,2025-01-24,UPSC Foundation,Live Online,40936.4,71.09,1,3.7
+208,2025-01-24,NEET Dropper,Hybrid,13190.19,74.39,1,5.0
+209,2025-01-24,NEET Dropper,Live Online,16493.17,89.89,0,3.7
+210,2025-01-25,Class 10 Boards,Offline Centre,40714.19,63.87,1,4.5
+211,2025-01-25,NEET Dropper,Hybrid,11965.32,76.39,1,4.1
+212,2025-01-25,UPSC Foundation,Recorded,33451.13,65.05,1,4.5
+213,2025-01-25,Class 10 Boards,Live Online,22861.98,51.85,1,5.0
+214,2025-01-25,UPSC Foundation,Live Online,42116.02,106.27,1,4.4
+215,2025-01-25,NEET Dropper,Offline Centre,21253.38,68.65,0,4.7
+216,2025-01-25,JEE Main,Live Online,6487.25,12.0,0,4.1
+217,2025-01-25,NEET Dropper,Hybrid,12805.7,53.84,0,2.9
+218,2025-01-25,JEE Main,Recorded,14335.95,43.45,0,3.9
+219,2025-01-25,UPSC Foundation,Live Online,30365.01,101.72,0,3.7
+220,2025-01-25,NEET Dropper,Recorded,21688.75,61.63,1,3.7
+221,2025-01-26,Class 10 Boards,Live Online,24971.85,71.99,1,3.0
+222,2025-01-26,JEE Main,Live Online,24930.85,98.86,1,4.6
+223,2025-01-26,NEET Dropper,Offline Centre,10737.71,41.43,0,3.7
+224,2025-01-26,Class 12 Boards,Recorded,2333.59,69.88,0,4.2
+225,2025-01-26,JEE Main,Offline Centre,17982.05,61.09,1,4.4
+226,2025-01-26,JEE Main,Recorded,24534.14,47.34,0,4.1
+227,2025-01-26,Class 10 Boards,Offline Centre,32176.04,57.19,0,3.0
+228,2025-01-27,Class 12 Boards,Offline Centre,19975.24,24.73,0,4.4
+229,2025-01-27,JEE Main,Live Online,19004.87,54.33,1,4.2
+230,2025-01-27,Class 10 Boards,Recorded,23169.32,82.68,1,3.8
+231,2025-01-27,Class 10 Boards,Hybrid,23737.02,61.19,1,5.0
+232,2025-01-27,JEE Main,Recorded,20504.2,81.15,1,3.8
+233,2025-01-27,UPSC Foundation,Recorded,5941.08,35.76,1,3.4
+234,2025-01-28,Class 10 Boards,Live Online,17157.54,49.94,0,4.5
+235,2025-01-28,Class 10 Boards,Hybrid,26738.6,74.98,1,4.1
+236,2025-01-28,NEET Dropper,Recorded,5520.03,40.39,0,4.3
+237,2025-01-28,NEET Dropper,Recorded,24279.23,87.0,0,3.2
+238,2025-01-28,Class 12 Boards,Offline Centre,51224.62,76.69,0,3.6
+239,2025-01-29,UPSC Foundation,Offline Centre,13324.5,42.21,0,4.1
+240,2025-01-29,JEE Main,Hybrid,18062.56,65.37,0,4.1
+241,2025-01-29,UPSC Foundation,Live Online,39770.36,55.93,0,3.2
+242,2025-01-29,UPSC Foundation,Hybrid,23611.37,82.23,1,4.6
+243,2025-01-29,UPSC Foundation,Recorded,38609.19,75.2,1,4.2
+244,2025-01-30,NEET Dropper,Live Online,13771.89,55.4,0,3.8
+245,2025-01-30,Class 10 Boards,Hybrid,19823.72,15.82,1,3.1
+246,2025-01-30,NEET Dropper,Offline Centre,11281.35,46.98,1,3.6
+247,2025-01-31,Class 10 Boards,Recorded,13029.68,62.79,1,2.3
+248,2025-01-31,JEE Main,Live Online,11167.4,57.11,0,4.3
+249,2025-01-31,NEET Dropper,Offline Centre,26626.31,49.81,0,4.7
+250,2025-01-31,JEE Main,Live Online,17022.64,49.4,1,3.2
+251,2025-01-31,JEE Main,Offline Centre,21453.2,52.12,0,4.6
+252,2025-01-31,JEE Main,Offline Centre,6308.63,13.02,0,4.6
+253,2025-01-31,Class 10 Boards,Live Online,29753.42,72.31,1,3.9
+254,2025-01-31,Class 12 Boards,Hybrid,38904.05,57.11,1,4.5
+255,2025-01-31,Class 12 Boards,Hybrid,37376.32,83.06,0,3.8
+256,2025-02-01,NEET Dropper,Live Online,26392.19,66.23,1,3.9
+257,2025-02-01,Class 12 Boards,Offline Centre,13413.85,37.01,0,4.5
+258,2025-02-01,Class 10 Boards,Live Online,25384.71,60.38,0,3.9
+259,2025-02-01,JEE Main,Hybrid,16374.36,48.76,0,3.5
+260,2025-02-01,JEE Main,Hybrid,23115.52,72.09,0,4.5
+261,2025-02-01,UPSC Foundation,Offline Centre,20125.62,84.75,1,3.4
+262,2025-02-01,NEET Dropper,Hybrid,16519.22,43.65,0,4.6
+263,2025-02-01,UPSC Foundation,Hybrid,49855.23,73.75,0,2.9
+264,2025-02-01,Class 10 Boards,Hybrid,27519.78,62.23,1,4.3
+265,2025-02-01,JEE Main,Recorded,9784.27,41.31,1,4.5
+266,2025-02-01,NEET Dropper,Hybrid,13671.82,82.3,0,5.0
+267,2025-02-01,JEE Main,Offline Centre,21974.24,49.14,0,3.7
+268,2025-02-02,Class 12 Boards,Offline Centre,17510.87,60.51,1,3.7
+269,2025-02-02,JEE Main,Live Online,23194.22,83.7,1,5.0
+270,2025-02-02,NEET Dropper,Hybrid,21593.03,46.48,1,4.7
+271,2025-02-02,JEE Main,Offline Centre,10473.14,40.21,0,3.0
+272,2025-02-02,Class 12 Boards,Recorded,35554.32,83.98,0,5.0
+273,2025-02-03,JEE Main,Live Online,37167.28,55.54,0,3.8
+274,2025-02-03,Class 12 Boards,Offline Centre,35087.73,63.93,1,3.9
+275,2025-02-03,JEE Main,Live Online,27107.16,56.21,1,3.7
+276,2025-02-03,NEET Dropper,Offline Centre,18464.72,50.31,1,3.9
+277,2025-02-03,NEET Dropper,Hybrid,14258.55,81.28,0,5.0
+278,2025-02-03,Class 10 Boards,Live Online,20769.32,93.58,1,4.3
+279,2025-02-04,UPSC Foundation,Recorded,31569.53,62.11,0,3.7
+280,2025-02-04,Class 10 Boards,Hybrid,15683.26,77.47,0,2.9
+281,2025-02-04,JEE Main,Offline Centre,2407.44,76.3,1,4.9
+282,2025-02-04,NEET Dropper,Live Online,9824.58,63.8,1,5.0
+283,2025-02-04,UPSC Foundation,Offline Centre,47497.15,59.99,1,4.3
+284,2025-02-04,Class 12 Boards,Offline Centre,13589.43,61.15,1,4.9
+285,2025-02-05,JEE Main,Offline Centre,16333.65,37.13,0,3.6
+286,2025-02-05,Class 10 Boards,Recorded,28768.2,64.32,0,4.7
+287,2025-02-05,Class 12 Boards,Recorded,20011.73,34.22,1,5.0
+288,2025-02-05,JEE Main,Hybrid,21238.75,58.11,0,2.9
+289,2025-02-05,JEE Main,Hybrid,27277.61,53.73,1,4.2
+290,2025-02-05,Class 12 Boards,Live Online,38244.11,65.08,0,3.1
+291,2025-02-05,Class 10 Boards,Hybrid,14959.22,74.48,1,4.2
+292,2025-02-06,JEE Main,Hybrid,22107.61,37.01,0,4.9
+293,2025-02-06,JEE Main,Recorded,10130.25,59.34,1,3.7
+294,2025-02-06,NEET Dropper,Recorded,3506.59,34.68,1,5.0
+295,2025-02-06,Class 10 Boards,Hybrid,32644.58,66.89,1,3.9
+296,2025-02-06,NEET Dropper,Hybrid,13146.89,84.31,0,5.0
+297,2025-02-06,NEET Dropper,Live Online,23627.77,61.61,0,4.7
+298,2025-02-07,Class 10 Boards,Offline Centre,36445.35,30.6,0,3.3
+299,2025-02-07,Class 10 Boards,Hybrid,18242.72,58.28,0,4.0
+300,2025-02-07,NEET Dropper,Offline Centre,8532.2,63.34,1,3.7
+301,2025-02-07,UPSC Foundation,Recorded,31951.37,79.0,1,4.7
+302,2025-02-08,NEET Dropper,Offline Centre,26113.41,43.32,0,4.5
+303,2025-02-08,UPSC Foundation,Hybrid,18776.8,43.12,1,4.9
+304,2025-02-08,Class 10 Boards,Offline Centre,27797.03,47.12,1,4.1
+305,2025-02-08,NEET Dropper,Hybrid,18609.66,66.11,1,5.0
+306,2025-02-08,Class 10 Boards,Recorded,43340.96,56.7,1,3.6
+307,2025-02-08,NEET Dropper,Recorded,17719.99,25.1,1,4.2
+308,2025-02-09,NEET Dropper,Live Online,8047.62,25.74,0,4.4
+309,2025-02-09,JEE Main,Live Online,18741.8,72.91,0,3.7
+310,2025-02-09,Class 12 Boards,Hybrid,31798.27,78.78,0,4.0
+311,2025-02-09,Class 12 Boards,Hybrid,15621.2,39.73,0,3.9
+312,2025-02-09,NEET Dropper,Offline Centre,11295.95,45.49,0,3.4
+313,2025-02-09,Class 10 Boards,Recorded,16122.82,76.84,1,4.3
+314,2025-02-10,UPSC Foundation,Offline Centre,40897.78,73.85,1,4.2
+315,2025-02-10,Class 12 Boards,Live Online,20607.38,66.15,1,4.6
+316,2025-02-10,Class 12 Boards,Live Online,17280.82,54.29,0,4.4
+317,2025-02-10,NEET Dropper,Live Online,18393.18,32.44,0,4.1
+318,2025-02-10,NEET Dropper,Hybrid,23672.75,45.58,1,4.5
+319,2025-02-10,UPSC Foundation,Live Online,39219.83,56.63,0,4.2
+320,2025-02-10,Class 10 Boards,Offline Centre,30718.6,77.7,0,4.3
+321,2025-02-10,Class 10 Boards,Offline Centre,9977.17,62.5,1,4.3
+322,2025-02-10,Class 10 Boards,Live Online,26408.08,45.61,1,4.3
+323,2025-02-10,NEET Dropper,Offline Centre,14365.12,44.5,0,4.8
+324,2025-02-11,JEE Main,Offline Centre,27727.3,75.6,1,3.4
+325,2025-02-11,Class 12 Boards,Recorded,46908.4,90.59,0,5.0
+326,2025-02-11,NEET Dropper,Offline Centre,24343.76,73.62,0,4.4
+327,2025-02-11,Class 12 Boards,Recorded,23756.19,18.21,0,4.2
+328,2025-02-11,Class 12 Boards,Recorded,27501.83,64.55,0,4.0
+329,2025-02-11,NEET Dropper,Offline Centre,22395.7,46.26,1,3.5
+330,2025-02-11,NEET Dropper,Recorded,24753.64,74.52,1,4.6
+331,2025-02-11,UPSC Foundation,Hybrid,25439.25,66.7,1,4.0
+332,2025-02-11,UPSC Foundation,Live Online,14012.51,35.43,0,4.9
+333,2025-02-11,Class 12 Boards,Live Online,15509.13,49.65,0,3.6
+334,2025-02-11,Class 10 Boards,Recorded,20995.66,51.67,0,5.0
+335,2025-02-12,NEET Dropper,Offline Centre,18975.0,52.35,1,5.0
+336,2025-02-12,JEE Main,Offline Centre,31305.05,70.14,1,4.2
+337,2025-02-12,JEE Main,Recorded,12829.09,81.02,0,3.9
+338,2025-02-12,JEE Main,Recorded,23850.43,46.85,0,4.7
+339,2025-02-12,NEET Dropper,Offline Centre,23076.92,60.39,0,4.1
+340,2025-02-13,JEE Main,Hybrid,27152.04,73.84,1,3.3
+341,2025-02-13,NEET Dropper,Live Online,14995.75,58.31,0,3.5
+342,2025-02-13,NEET Dropper,Offline Centre,9084.58,43.79,1,3.4
+343,2025-02-13,NEET Dropper,Offline Centre,15677.61,40.3,0,3.0
+344,2025-02-13,UPSC Foundation,Hybrid,43704.92,59.72,1,4.3
+345,2025-02-13,Class 12 Boards,Live Online,42095.92,82.5,0,3.5
+346,2025-02-13,JEE Main,Recorded,8192.18,36.89,1,4.0
+347,2025-02-13,NEET Dropper,Live Online,13018.64,72.32,0,3.2
+348,2025-02-13,JEE Main,Recorded,23036.84,67.26,1,4.8
+349,2025-02-13,UPSC Foundation,Offline Centre,48335.67,84.01,1,4.2
+350,2025-02-13,NEET Dropper,Hybrid,6725.26,22.43,1,4.7
+351,2025-02-14,NEET Dropper,Hybrid,24019.98,46.69,1,3.0
+352,2025-02-14,Class 10 Boards,Hybrid,40038.25,41.27,1,4.7
+353,2025-02-14,NEET Dropper,Offline Centre,12212.76,46.71,0,4.0
+354,2025-02-14,JEE Main,Offline Centre,22173.63,48.73,0,3.7
+355,2025-02-14,NEET Dropper,Hybrid,11448.07,33.23,0,3.3
+356,2025-02-14,UPSC Foundation,Hybrid,29628.23,57.43,1,3.6
+357,2025-02-14,NEET Dropper,Hybrid,19918.47,77.35,1,4.9
+358,2025-02-14,NEET Dropper,Hybrid,2013.21,56.53,1,2.7
+359,2025-02-15,UPSC Foundation,Offline Centre,32930.5,53.16,1,4.5
+360,2025-02-15,NEET Dropper,Offline Centre,19175.23,73.06,1,3.4
+361,2025-02-15,NEET Dropper,Hybrid,15923.39,91.07,1,3.0
+362,2025-02-15,UPSC Foundation,Live Online,17700.86,54.21,1,4.2
+363,2025-02-15,UPSC Foundation,Hybrid,25523.44,63.76,1,3.7
+364,2025-02-15,Class 10 Boards,Hybrid,15062.76,41.27,0,4.1
+365,2025-02-16,NEET Dropper,Hybrid,14809.14,46.2,1,3.4
+366,2025-02-16,NEET Dropper,Recorded,25483.17,50.43,0,4.2
+367,2025-02-16,NEET Dropper,Hybrid,25341.0,48.24,0,4.0
+368,2025-02-16,UPSC Foundation,Recorded,40090.36,53.64,0,3.6
+369,2025-02-16,Class 12 Boards,Recorded,15872.02,67.04,0,2.8
+370,2025-02-16,Class 10 Boards,Recorded,22946.01,68.69,1,4.7
+371,2025-02-16,NEET Dropper,Live Online,9733.77,36.67,1,4.9
+372,2025-02-16,Class 10 Boards,Live Online,35668.85,67.13,1,4.6
+373,2025-02-17,UPSC Foundation,Recorded,17035.7,66.25,1,4.1
+374,2025-02-17,NEET Dropper,Live Online,19913.62,67.59,1,4.3
+375,2025-02-17,Class 12 Boards,Offline Centre,45832.6,70.11,1,4.7
+376,2025-02-17,NEET Dropper,Hybrid,14183.47,54.2,1,4.2
+377,2025-02-17,Class 10 Boards,Offline Centre,17659.41,50.57,0,4.3
+378,2025-02-17,JEE Main,Live Online,24111.57,31.05,1,4.6
+379,2025-02-17,UPSC Foundation,Live Online,38098.47,76.33,0,4.1
+380,2025-02-17,UPSC Foundation,Offline Centre,51750.0,75.58,1,5.0
+381,2025-02-17,UPSC Foundation,Hybrid,29252.16,95.55,1,3.8
+382,2025-02-17,Class 12 Boards,Hybrid,23861.23,79.86,1,3.1
+383,2025-02-17,NEET Dropper,Offline Centre,16282.38,72.17,0,4.3
+384,2025-02-18,NEET Dropper,Hybrid,5211.95,42.67,0,4.3
+385,2025-02-18,Class 12 Boards,Recorded,24205.65,85.52,1,5.0
+386,2025-02-18,NEET Dropper,Recorded,12293.63,66.1,0,3.2
+387,2025-02-18,Class 10 Boards,Hybrid,33043.67,64.97,1,3.6
+388,2025-02-18,UPSC Foundation,Recorded,21154.01,48.21,0,3.8
+389,2025-02-18,NEET Dropper,Live Online,9462.59,56.99,1,3.9
+390,2025-02-18,NEET Dropper,Offline Centre,9798.89,44.0,1,3.7
+391,2025-02-18,UPSC Foundation,Live Online,39052.64,61.87,0,3.1
+392,2025-02-18,NEET Dropper,Live Online,20852.4,49.11,0,4.4
+393,2025-02-18,Class 12 Boards,Recorded,35513.52,41.73,0,3.9
+394,2025-02-19,NEET Dropper,Recorded,23777.81,53.37,1,3.3
+395,2025-02-19,Class 12 Boards,Offline Centre,39441.68,79.43,1,3.9
+396,2025-02-19,NEET Dropper,Hybrid,19816.46,54.3,1,3.8
+397,2025-02-19,UPSC Foundation,Recorded,18173.05,77.15,1,3.7
+398,2025-02-19,Class 12 Boards,Hybrid,38086.55,67.94,1,4.4
+399,2025-02-19,JEE Main,Hybrid,19249.75,31.54,0,3.8
+400,2025-02-19,UPSC Foundation,Recorded,26459.33,70.39,1,3.6
+401,2025-02-19,NEET Dropper,Offline Centre,20712.62,67.13,1,4.2
+402,2025-02-19,NEET Dropper,Hybrid,10146.13,37.16,1,4.6
+403,2025-02-19,NEET Dropper,Hybrid,18712.42,60.43,1,5.0
+404,2025-02-19,JEE Main,Recorded,26367.53,69.72,0,4.1
+405,2025-02-19,UPSC Foundation,Offline Centre,40121.05,79.32,1,3.9
+406,2025-02-20,JEE Main,Recorded,23935.64,25.5,1,3.8
+407,2025-02-20,NEET Dropper,Hybrid,6771.13,51.26,0,4.3
+408,2025-02-20,Class 12 Boards,Offline Centre,42263.27,64.18,1,3.6
+409,2025-02-20,JEE Main,Offline Centre,19799.99,65.89,0,4.9
+410,2025-02-20,Class 12 Boards,Hybrid,15597.56,78.96,1,3.6
+411,2025-02-20,Class 10 Boards,Live Online,21398.02,81.05,1,4.2
+412,2025-02-20,JEE Main,Live Online,21890.66,65.33,1,4.4
+413,2025-02-21,NEET Dropper,Recorded,14999.87,55.48,0,4.4
+414,2025-02-21,NEET Dropper,Live Online,9490.58,71.66,0,4.4
+415,2025-02-21,JEE Main,Recorded,11760.83,45.13,0,4.5
+416,2025-02-21,Class 12 Boards,Hybrid,10818.46,30.8,1,4.3
+417,2025-02-21,NEET Dropper,Recorded,23197.76,57.33,0,2.8
+418,2025-02-21,Class 10 Boards,Recorded,36780.5,70.72,0,2.8
+419,2025-02-21,Class 10 Boards,Hybrid,33922.52,47.36,0,2.7
+420,2025-02-21,JEE Main,Recorded,23869.68,72.12,0,3.2
+421,2025-02-21,Class 10 Boards,Offline Centre,28909.15,90.49,1,3.7
+422,2025-02-21,UPSC Foundation,Recorded,40106.01,78.09,1,4.3
+423,2025-02-21,JEE Main,Live Online,16772.46,47.49,1,3.7
+424,2025-02-21,UPSC Foundation,Live Online,23286.28,53.4,1,3.6
+425,2025-02-21,Class 12 Boards,Offline Centre,28835.9,24.25,0,3.1
+426,2025-02-22,Class 12 Boards,Hybrid,24543.94,61.19,1,4.0
+427,2025-02-22,NEET Dropper,Offline Centre,17582.86,36.98,1,4.3
+428,2025-02-22,NEET Dropper,Recorded,18956.44,56.54,0,4.0
+429,2025-02-22,JEE Main,Offline Centre,20419.4,88.74,0,4.3
+430,2025-02-22,UPSC Foundation,Live Online,20736.03,51.25,1,4.8
+431,2025-02-22,NEET Dropper,Live Online,14484.43,18.71,0,3.4
+432,2025-02-22,Class 10 Boards,Live Online,9976.15,48.73,0,3.1
+433,2025-02-22,UPSC Foundation,Offline Centre,33458.04,74.62,1,4.3
+434,2025-02-22,NEET Dropper,Offline Centre,16815.8,67.08,1,3.5
+435,2025-02-23,Class 10 Boards,Recorded,26377.0,61.81,1,3.9
+436,2025-02-23,UPSC Foundation,Offline Centre,43602.31,82.19,0,3.9
+437,2025-02-23,NEET Dropper,Offline Centre,20995.94,71.94,0,2.2
+438,2025-02-23,Class 12 Boards,Recorded,29004.41,71.45,1,4.2
+439,2025-02-23,Class 12 Boards,Offline Centre,24372.67,43.78,1,4.2
+440,2025-02-23,NEET Dropper,Offline Centre,9345.28,34.29,0,3.8
+441,2025-02-23,NEET Dropper,Offline Centre,11425.76,35.47,1,5.0
+442,2025-02-24,Class 10 Boards,Offline Centre,28756.41,48.96,1,4.7
+443,2025-02-24,JEE Main,Offline Centre,16012.11,61.35,1,3.6
+444,2025-02-24,JEE Main,Live Online,29625.64,63.93,0,3.6
+445,2025-02-24,NEET Dropper,Live Online,19418.32,41.2,1,5.0
+446,2025-02-24,UPSC Foundation,Offline Centre,7695.31,60.72,0,3.1
+447,2025-02-24,Class 10 Boards,Recorded,33741.63,73.38,0,3.0
+448,2025-02-25,UPSC Foundation,Live Online,45684.07,90.23,0,4.7
+449,2025-02-25,Class 10 Boards,Live Online,16900.44,95.99,0,4.4
+450,2025-02-25,NEET Dropper,Hybrid,17672.85,55.37,0,3.9
+451,2025-02-25,UPSC Foundation,Live Online,11033.24,53.22,1,3.7
+452,2025-02-26,Class 10 Boards,Hybrid,18668.11,43.75,0,3.6
+453,2025-02-26,UPSC Foundation,Offline Centre,39205.58,64.76,1,5.0
+454,2025-02-26,JEE Main,Live Online,45614.8,76.79,1,4.6
+455,2025-02-26,UPSC Foundation,Hybrid,36032.48,104.01,1,3.3
+456,2025-02-26,NEET Dropper,Offline Centre,16557.53,73.46,1,3.2
+457,2025-02-26,UPSC Foundation,Live Online,27698.5,52.29,1,4.4
+458,2025-02-26,Class 12 Boards,Hybrid,16749.02,47.81,1,3.9
+459,2025-02-26,Class 12 Boards,Offline Centre,20015.4,85.99,1,4.3
+460,2025-02-27,UPSC Foundation,Hybrid,31257.6,73.01,1,4.1
+461,2025-02-27,Class 12 Boards,Hybrid,34216.89,92.17,1,4.1
+462,2025-02-28,NEET Dropper,Hybrid,8115.84,54.59,0,3.3
+463,2025-02-28,Class 10 Boards,Offline Centre,23510.99,36.13,1,3.8
+464,2025-02-28,NEET Dropper,Hybrid,6413.51,79.77,1,3.4
+465,2025-02-28,Class 10 Boards,Hybrid,20609.93,43.9,0,3.8
+466,2025-02-28,Class 12 Boards,Live Online,48196.9,110.0,0,3.1
+467,2025-02-28,JEE Main,Live Online,18595.29,48.69,1,4.5
+468,2025-02-28,Class 10 Boards,Offline Centre,30204.92,76.91,0,5.0
+469,2025-02-28,NEET Dropper,Recorded,16562.21,76.83,1,5.0
+470,2025-02-28,Class 12 Boards,Offline Centre,15909.36,48.3,1,4.3
+471,2025-02-28,NEET Dropper,Recorded,20008.98,62.32,1,3.9
+472,2025-03-01,UPSC Foundation,Offline Centre,12748.18,27.4,0,5.0
+473,2025-03-01,JEE Main,Offline Centre,15439.27,61.31,1,4.9
+474,2025-03-01,Class 10 Boards,Offline Centre,28106.77,56.33,0,3.0
+475,2025-03-01,NEET Dropper,Offline Centre,22765.49,39.81,1,4.5
+476,2025-03-01,JEE Main,Recorded,21223.31,43.61,1,4.0
+477,2025-03-01,NEET Dropper,Hybrid,16568.01,43.5,0,4.4
+478,2025-03-01,NEET Dropper,Hybrid,18341.72,73.34,1,4.2
+479,2025-03-01,UPSC Foundation,Offline Centre,40864.64,53.87,1,3.3
+480,2025-03-01,Class 10 Boards,Hybrid,37904.39,74.8,0,3.8
+481,2025-03-01,Class 10 Boards,Recorded,8118.96,53.95,1,4.0
+482,2025-03-02,JEE Main,Offline Centre,27603.12,88.94,1,3.5
+483,2025-03-02,JEE Main,Recorded,27517.31,52.65,0,4.4
+484,2025-03-02,Class 12 Boards,Live Online,31310.74,65.77,1,4.9
+485,2025-03-02,UPSC Foundation,Live Online,24646.24,43.51,0,4.0
+486,2025-03-02,Class 12 Boards,Offline Centre,51750.0,70.18,0,4.0
+487,2025-03-02,Class 10 Boards,Hybrid,36124.56,34.12,1,4.2
+488,2025-03-02,UPSC Foundation,Offline Centre,18154.58,39.57,1,4.8
+489,2025-03-02,Class 12 Boards,Hybrid,16867.68,63.0,1,4.0
+490,2025-03-02,NEET Dropper,Hybrid,24633.42,70.95,1,5.0
+491,2025-03-03,NEET Dropper,Hybrid,29113.29,39.53,1,5.0
+492,2025-03-03,Class 10 Boards,Offline Centre,18483.09,40.51,1,5.0
+493,2025-03-03,Class 10 Boards,Live Online,33067.39,71.9,1,3.7
+494,2025-03-03,NEET Dropper,Live Online,23370.62,63.8,1,3.7
+495,2025-03-03,NEET Dropper,Live Online,9795.99,54.36,1,4.3
+496,2025-03-04,UPSC Foundation,Offline Centre,27079.19,26.13,1,5.0
+497,2025-03-04,NEET Dropper,Live Online,7860.2,54.75,0,5.0
+498,2025-03-04,UPSC Foundation,Recorded,15749.51,15.12,0,3.4
+499,2025-03-04,JEE Main,Live Online,23330.14,33.79,1,5.0
+500,2025-03-04,NEET Dropper,Live Online,12321.4,56.81,1,4.4
+501,2025-03-04,NEET Dropper,Recorded,24049.47,87.17,1,4.5
+502,2025-03-04,UPSC Foundation,Hybrid,31199.35,55.65,0,3.0
+503,2025-03-04,UPSC Foundation,Hybrid,44714.69,67.98,1,3.4
+504,2025-03-04,UPSC Foundation,Recorded,38487.44,69.98,1,4.4
+505,2025-03-04,NEET Dropper,Hybrid,14628.45,76.93,1,4.5
+506,2025-03-04,Class 10 Boards,Offline Centre,20599.85,42.34,0,4.8
+507,2025-03-04,UPSC Foundation,Offline Centre,14959.98,51.47,1,3.4
+508,2025-03-04,Class 12 Boards,Recorded,17732.12,53.64,1,4.6
+509,2025-03-04,UPSC Foundation,Live Online,27123.97,68.07,0,3.5
+510,2025-03-04,NEET Dropper,Recorded,18730.58,49.36,0,4.8
+511,2025-03-04,NEET Dropper,Offline Centre,13649.6,100.31,1,3.7
+512,2025-03-04,NEET Dropper,Offline Centre,17689.61,61.54,0,3.8
+513,2025-03-04,JEE Main,Offline Centre,19680.71,67.67,1,3.7
+514,2025-03-05,Class 10 Boards,Offline Centre,37144.5,58.84,1,4.1
+515,2025-03-05,JEE Main,Live Online,31854.07,81.74,1,4.2
+516,2025-03-05,Class 10 Boards,Hybrid,10285.97,17.02,0,4.7
+517,2025-03-05,UPSC Foundation,Offline Centre,33980.87,64.83,1,3.9
+518,2025-03-05,UPSC Foundation,Hybrid,40417.25,52.68,0,4.1
+519,2025-03-05,Class 10 Boards,Live Online,33050.84,78.08,1,4.3
+520,2025-03-05,NEET Dropper,Hybrid,18936.87,43.76,0,3.3
+521,2025-03-05,Class 10 Boards,Hybrid,41103.12,73.95,1,3.8
+522,2025-03-06,JEE Main,Offline Centre,9301.62,70.99,0,3.3
+523,2025-03-06,NEET Dropper,Offline Centre,18598.7,29.32,1,4.3
+524,2025-03-06,Class 10 Boards,Offline Centre,6399.1,55.61,1,5.0
+525,2025-03-06,Class 12 Boards,Hybrid,28507.92,89.1,1,3.8
+526,2025-03-06,UPSC Foundation,Recorded,32966.08,65.72,1,5.0
+527,2025-03-06,Class 10 Boards,Offline Centre,30393.87,24.73,0,2.7
+528,2025-03-06,NEET Dropper,Recorded,20727.25,46.03,1,4.1
+529,2025-03-06,UPSC Foundation,Offline Centre,31892.56,62.78,0,3.7
+530,2025-03-06,NEET Dropper,Offline Centre,2826.03,62.78,1,5.0
+531,2025-03-07,JEE Main,Hybrid,17680.08,74.85,1,4.3
+532,2025-03-07,NEET Dropper,Live Online,19368.45,72.69,1,3.8
+533,2025-03-07,UPSC Foundation,Live Online,38785.02,70.99,0,3.7
+534,2025-03-07,JEE Main,Recorded,22907.77,74.94,1,5.0
+535,2025-03-07,NEET Dropper,Hybrid,13932.2,37.81,1,4.3
+536,2025-03-07,Class 10 Boards,Offline Centre,28722.38,78.96,1,2.9
+537,2025-03-07,JEE Main,Live Online,13944.0,46.17,0,3.6
+538,2025-03-07,Class 10 Boards,Offline Centre,27121.78,79.81,1,3.4
+539,2025-03-07,NEET Dropper,Hybrid,14447.9,27.48,0,4.1
+540,2025-03-07,Class 12 Boards,Live Online,28641.05,48.81,1,5.0
+541,2025-03-07,JEE Main,Hybrid,13435.83,61.64,1,4.3
+542,2025-03-07,NEET Dropper,Offline Centre,15633.08,79.23,0,3.6
+543,2025-03-08,JEE Main,Recorded,20965.71,83.38,1,4.4
+544,2025-03-08,NEET Dropper,Hybrid,21073.7,68.73,1,4.8
+545,2025-03-08,Class 10 Boards,Live Online,32322.84,50.43,1,3.5
+546,2025-03-08,JEE Main,Recorded,25914.09,63.03,1,5.0
+547,2025-03-08,NEET Dropper,Offline Centre,9419.5,37.43,0,4.1
+548,2025-03-08,UPSC Foundation,Offline Centre,14935.64,77.17,0,4.3
+549,2025-03-08,Class 10 Boards,Offline Centre,35528.05,42.95,0,4.3
+550,2025-03-08,JEE Main,Recorded,20653.97,60.4,1,3.7
+551,2025-03-08,Class 10 Boards,Live Online,22527.47,42.41,0,4.2
+552,2025-03-08,Class 10 Boards,Hybrid,20716.79,52.56,1,3.3
+553,2025-03-08,JEE Main,Live Online,16561.94,90.99,1,4.3
+554,2025-03-08,Class 12 Boards,Live Online,31531.57,47.99,1,4.4
+555,2025-03-09,Class 12 Boards,Recorded,40303.82,71.8,1,3.5
+556,2025-03-09,JEE Main,Recorded,21148.02,36.21,1,3.8
+557,2025-03-09,NEET Dropper,Offline Centre,21845.71,61.43,1,4.2
+558,2025-03-09,NEET Dropper,Live Online,10694.27,43.83,0,4.0
+559,2025-03-09,JEE Main,Hybrid,31911.98,90.99,0,3.6
+560,2025-03-09,JEE Main,Hybrid,27053.92,54.73,0,3.1
+561,2025-03-09,JEE Main,Recorded,25005.97,17.64,0,3.7
+562,2025-03-09,NEET Dropper,Hybrid,23055.48,50.1,1,4.3
+563,2025-03-09,JEE Main,Offline Centre,26823.23,38.8,0,5.0
+564,2025-03-10,NEET Dropper,Live Online,18139.45,50.8,0,3.4
+565,2025-03-10,UPSC Foundation,Hybrid,34595.55,78.55,1,3.9
+566,2025-03-10,Class 12 Boards,Offline Centre,23756.68,50.97,1,4.4
+567,2025-03-10,Class 10 Boards,Live Online,38916.46,96.95,1,4.5
+568,2025-03-10,JEE Main,Live Online,14298.4,77.95,0,4.3
+569,2025-03-10,JEE Main,Live Online,32317.69,76.19,0,3.9
+570,2025-03-10,UPSC Foundation,Offline Centre,25395.16,72.16,1,5.0
+571,2025-03-10,JEE Main,Hybrid,29927.03,78.62,0,4.3
+572,2025-03-10,Class 12 Boards,Hybrid,22725.86,68.7,1,4.4
+573,2025-03-11,JEE Main,Live Online,9939.88,63.94,0,2.7
+574,2025-03-11,JEE Main,Offline Centre,28018.9,82.29,1,4.8
+575,2025-03-11,Class 10 Boards,Live Online,26772.81,43.82,1,4.4
+576,2025-03-11,NEET Dropper,Offline Centre,11514.75,57.69,0,5.0
+577,2025-03-11,NEET Dropper,Recorded,17051.92,66.76,1,3.7
+578,2025-03-11,UPSC Foundation,Recorded,51750.0,91.2,0,2.7
+579,2025-03-12,NEET Dropper,Hybrid,6727.0,47.79,0,3.8
+580,2025-03-12,NEET Dropper,Offline Centre,16725.45,51.62,0,3.5
+581,2025-03-12,NEET Dropper,Offline Centre,21481.02,19.07,0,4.7
+582,2025-03-12,UPSC Foundation,Recorded,21584.23,50.18,1,5.0
+583,2025-03-12,JEE Main,Recorded,21753.83,45.48,1,3.9
+584,2025-03-12,Class 12 Boards,Live Online,41105.86,95.73,1,4.7
+585,2025-03-12,JEE Main,Recorded,35506.01,100.58,1,3.7
+586,2025-03-13,UPSC Foundation,Live Online,31246.79,51.23,0,4.9
+587,2025-03-13,UPSC Foundation,Offline Centre,33541.9,60.18,0,2.8
+588,2025-03-13,UPSC Foundation,Hybrid,51750.0,66.39,0,3.2
+589,2025-03-13,UPSC Foundation,Live Online,26863.66,76.53,0,3.5
+590,2025-03-13,NEET Dropper,Recorded,15740.39,69.41,0,3.0
+591,2025-03-14,NEET Dropper,Recorded,17641.2,56.71,0,3.9
+592,2025-03-14,NEET Dropper,Recorded,17217.15,80.51,0,3.1
+593,2025-03-14,NEET Dropper,Hybrid,17373.04,68.08,1,3.5
+594,2025-03-14,Class 12 Boards,Recorded,33696.74,77.89,1,3.9
+595,2025-03-14,Class 12 Boards,Hybrid,17407.68,87.18,1,5.0
+596,2025-03-15,Class 12 Boards,Hybrid,44868.06,110.0,1,3.7
+597,2025-03-15,JEE Main,Live Online,6941.47,45.54,0,3.7
+598,2025-03-15,Class 12 Boards,Offline Centre,33129.07,61.05,1,3.6
+599,2025-03-16,Class 12 Boards,Live Online,20452.79,49.33,0,4.7
+600,2025-03-16,NEET Dropper,Live Online,21785.58,88.19,0,5.0
+601,2025-03-16,Class 10 Boards,Recorded,19178.55,61.12,0,3.5
+602,2025-03-16,UPSC Foundation,Live Online,9483.69,16.56,1,3.5
+603,2025-03-16,NEET Dropper,Live Online,24268.51,60.82,0,4.2
+604,2025-03-16,Class 12 Boards,Recorded,38813.89,81.31,1,5.0
+605,2025-03-16,Class 10 Boards,Hybrid,2936.3,78.01,0,4.4
+606,2025-03-16,UPSC Foundation,Live Online,31823.2,76.44,0,4.4
+607,2025-03-17,JEE Main,Offline Centre,8261.21,68.93,0,4.2
+608,2025-03-17,NEET Dropper,Live Online,20552.89,42.96,0,3.8
+609,2025-03-17,Class 12 Boards,Hybrid,27468.19,59.34,0,4.1
+610,2025-03-17,Class 10 Boards,Live Online,35140.46,84.58,1,4.1
+611,2025-03-17,Class 12 Boards,Hybrid,30381.96,50.02,1,3.1
+612,2025-03-17,UPSC Foundation,Hybrid,20998.89,35.18,0,3.9
+613,2025-03-17,Class 10 Boards,Hybrid,32036.58,39.16,0,4.5
+614,2025-03-17,JEE Main,Recorded,12202.4,29.35,0,4.0
+615,2025-03-17,JEE Main,Live Online,22160.8,27.66,1,4.9
+616,2025-03-17,Class 10 Boards,Hybrid,22012.58,65.69,1,3.9
+617,2025-03-18,Class 10 Boards,Recorded,31610.07,53.61,1,4.7
+618,2025-03-18,UPSC Foundation,Live Online,22621.7,77.34,0,4.7
+619,2025-03-18,Class 12 Boards,Recorded,549.45,60.63,0,4.6
+620,2025-03-18,Class 10 Boards,Hybrid,19681.64,64.04,1,5.0
+621,2025-03-18,NEET Dropper,Offline Centre,18634.37,55.99,1,4.1
+622,2025-03-18,NEET Dropper,Offline Centre,19019.58,55.26,1,1.7
+623,2025-03-18,NEET Dropper,Hybrid,18526.03,45.42,0,4.0
+624,2025-03-19,Class 10 Boards,Recorded,21181.19,72.96,1,4.0
+625,2025-03-19,Class 12 Boards,Live Online,13317.86,54.78,1,4.2
+626,2025-03-19,Class 12 Boards,Live Online,30739.76,51.08,1,5.0
+627,2025-03-19,UPSC Foundation,Live Online,30652.57,70.26,0,4.4
+628,2025-03-19,UPSC Foundation,Live Online,49856.59,91.36,1,4.5
+629,2025-03-19,Class 10 Boards,Offline Centre,37643.43,57.02,0,3.6
+630,2025-03-19,Class 10 Boards,Recorded,23442.22,69.04,0,4.5
+631,2025-03-19,Class 12 Boards,Live Online,36768.59,52.66,0,3.8
+632,2025-03-19,NEET Dropper,Live Online,16005.58,37.52,1,4.6
+633,2025-03-20,JEE Main,Live Online,30336.44,69.03,0,2.5
+634,2025-03-20,NEET Dropper,Hybrid,24028.76,64.63,1,4.6
+635,2025-03-20,NEET Dropper,Offline Centre,15146.45,83.74,0,3.4
+636,2025-03-20,Class 12 Boards,Hybrid,31871.84,50.61,1,4.3
+637,2025-03-20,JEE Main,Offline Centre,13940.94,15.88,1,3.9
+638,2025-03-20,Class 12 Boards,Live Online,39197.71,54.63,0,3.6
+639,2025-03-20,NEET Dropper,Offline Centre,14773.51,51.51,1,4.1
+640,2025-03-20,Class 10 Boards,Hybrid,30603.53,61.75,1,4.9
+641,2025-03-20,Class 10 Boards,Hybrid,32653.29,43.37,0,3.7
+642,2025-03-20,UPSC Foundation,Offline Centre,15285.46,38.13,1,3.6
+643,2025-03-21,Class 12 Boards,Recorded,19413.7,58.7,0,5.0
+644,2025-03-21,NEET Dropper,Offline Centre,21240.95,65.89,1,4.8
+645,2025-03-21,NEET Dropper,Hybrid,11182.69,33.1,0,3.0
+646,2025-03-21,UPSC Foundation,Hybrid,30672.2,70.39,1,3.7
+647,2025-03-21,NEET Dropper,Hybrid,18365.75,56.2,1,4.2
+648,2025-03-21,NEET Dropper,Recorded,17160.39,65.94,0,4.4
+649,2025-03-21,NEET Dropper,Live Online,800.58,60.17,1,4.3
+650,2025-03-21,NEET Dropper,Hybrid,28754.51,55.34,0,3.0
+651,2025-03-22,Class 10 Boards,Live Online,21334.42,62.42,1,3.5
+652,2025-03-22,Class 12 Boards,Hybrid,28641.32,87.08,0,3.7
+653,2025-03-22,Class 12 Boards,Offline Centre,35119.21,74.39,1,3.9
+654,2025-03-22,Class 10 Boards,Offline Centre,11513.22,58.93,0,3.4
+655,2025-03-23,NEET Dropper,Live Online,22263.66,67.56,1,4.6
+656,2025-03-23,UPSC Foundation,Hybrid,37374.75,49.38,1,4.6
+657,2025-03-23,NEET Dropper,Offline Centre,25047.52,67.91,1,4.2
+658,2025-03-23,NEET Dropper,Live Online,10515.32,51.43,0,3.0
+659,2025-03-23,UPSC Foundation,Live Online,48631.1,86.37,1,3.9
+660,2025-03-23,JEE Main,Offline Centre,7720.33,37.27,1,4.8
+661,2025-03-24,Class 12 Boards,Offline Centre,11853.28,68.22,1,4.4
+662,2025-03-24,UPSC Foundation,Recorded,24501.29,55.0,1,3.0
+663,2025-03-24,NEET Dropper,Recorded,15982.17,54.36,0,4.8
+664,2025-03-24,NEET Dropper,Recorded,19433.31,66.73,1,3.4
+665,2025-03-24,Class 12 Boards,Hybrid,37394.29,100.28,0,4.5
+666,2025-03-24,UPSC Foundation,Recorded,36211.72,78.37,1,5.0
+667,2025-03-24,JEE Main,Live Online,30090.1,73.15,1,3.3
+668,2025-03-25,Class 12 Boards,Offline Centre,30881.53,82.45,0,3.8
+669,2025-03-25,Class 10 Boards,Recorded,25304.26,91.35,1,3.3
+670,2025-03-25,Class 12 Boards,Live Online,25920.88,49.59,1,4.7
+671,2025-03-25,JEE Main,Hybrid,28319.53,52.87,1,4.2
+672,2025-03-25,JEE Main,Recorded,8901.81,56.25,1,4.4
+673,2025-03-25,Class 12 Boards,Hybrid,16267.4,69.23,0,3.9
+674,2025-03-26,NEET Dropper,Offline Centre,17855.29,54.98,0,3.9
+675,2025-03-26,Class 12 Boards,Hybrid,30701.96,68.21,1,4.8
+676,2025-03-26,Class 10 Boards,Offline Centre,43638.72,70.2,1,3.2
+677,2025-03-26,JEE Main,Live Online,24097.78,70.27,1,4.2
+678,2025-03-26,NEET Dropper,Live Online,18016.62,43.25,1,3.6
+679,2025-03-26,NEET Dropper,Hybrid,9119.82,44.75,0,3.2
+680,2025-03-26,JEE Main,Live Online,28131.15,94.27,1,3.9
+681,2025-03-27,JEE Main,Recorded,19583.48,66.93,1,4.0
+682,2025-03-27,NEET Dropper,Live Online,18376.34,37.17,0,4.7
+683,2025-03-27,NEET Dropper,Offline Centre,20838.36,60.96,1,4.1
+684,2025-03-27,Class 12 Boards,Hybrid,28184.88,78.93,1,2.4
+685,2025-03-27,Class 10 Boards,Recorded,28693.29,78.32,1,3.7
+686,2025-03-27,JEE Main,Offline Centre,30116.63,60.24,0,3.2
+687,2025-03-27,JEE Main,Live Online,20061.58,46.37,1,4.1
+688,2025-03-27,JEE Main,Offline Centre,32923.99,85.23,1,4.4
+689,2025-03-27,JEE Main,Offline Centre,23938.03,95.7,0,4.0
+690,2025-03-27,Class 12 Boards,Live Online,28119.22,72.96,1,5.0
+691,2025-03-27,UPSC Foundation,Offline Centre,31162.66,68.26,0,3.3
+692,2025-03-27,NEET Dropper,Hybrid,23715.19,40.16,1,4.0
+693,2025-03-27,UPSC Foundation,Hybrid,28985.55,54.02,1,3.2
+694,2025-03-27,NEET Dropper,Recorded,18772.95,25.32,1,5.0
+695,2025-03-27,JEE Main,Live Online,17880.15,51.29,0,4.5
+696,2025-03-28,JEE Main,Hybrid,22260.55,57.21,1,3.8
+697,2025-03-28,Class 10 Boards,Offline Centre,33017.55,76.49,1,4.1
+698,2025-03-28,Class 12 Boards,Offline Centre,15324.77,66.98,1,5.0
+699,2025-03-28,JEE Main,Hybrid,17613.72,85.02,1,5.0
+700,2025-03-28,JEE Main,Hybrid,24209.47,64.52,0,2.4
+701,2025-03-28,JEE Main,Offline Centre,23802.27,64.33,0,3.6
+702,2025-03-28,JEE Main,Offline Centre,14141.99,45.44,0,3.8
+703,2025-03-28,JEE Main,Live Online,22178.58,71.0,0,3.5
+704,2025-03-28,JEE Main,Offline Centre,17688.5,47.52,1,5.0
+705,2025-03-29,NEET Dropper,Live Online,3958.48,34.9,0,3.9
+706,2025-03-29,Class 10 Boards,Offline Centre,22739.26,48.45,1,3.8
+707,2025-03-29,UPSC Foundation,Live Online,40081.04,52.55,1,5.0
+708,2025-03-29,Class 12 Boards,Offline Centre,30880.77,42.03,0,3.6
+709,2025-03-29,UPSC Foundation,Recorded,30528.17,71.9,1,4.6
+710,2025-03-29,JEE Main,Live Online,11081.63,23.06,1,3.4
+711,2025-03-29,UPSC Foundation,Hybrid,24088.74,94.05,0,2.2
+712,2025-03-30,NEET Dropper,Live Online,25085.16,61.52,1,3.9
+713,2025-03-30,UPSC Foundation,Offline Centre,22880.76,67.54,1,3.7
+714,2025-03-31,JEE Main,Hybrid,24517.38,51.44,1,3.8
+715,2025-03-31,UPSC Foundation,Hybrid,19454.33,72.79,0,3.3
+716,2025-03-31,Class 12 Boards,Hybrid,18466.87,65.48,0,4.4
+717,2025-03-31,JEE Main,Live Online,23985.79,23.61,1,4.7
+718,2025-03-31,Class 12 Boards,Hybrid,19880.94,69.59,1,4.3
+719,2025-03-31,JEE Main,Recorded,19172.8,67.41,1,4.0
+720,2025-04-01,NEET Dropper,Recorded,2875.9,32.28,0,3.6
+721,2025-04-01,JEE Main,Offline Centre,22364.52,72.48,0,4.8
+722,2025-04-01,UPSC Foundation,Hybrid,35691.49,94.98,1,3.6
+723,2025-04-01,NEET Dropper,Offline Centre,14574.96,71.06,1,4.6
+724,2025-04-01,Class 10 Boards,Offline Centre,17279.42,63.75,0,3.2
+725,2025-04-01,Class 10 Boards,Hybrid,17573.24,82.95,1,4.0
+726,2025-04-01,NEET Dropper,Recorded,16956.7,65.46,1,3.7
+727,2025-04-01,NEET Dropper,Offline Centre,22078.39,50.84,1,3.4
+728,2025-04-01,UPSC Foundation,Live Online,43957.77,39.49,1,5.0
+729,2025-04-02,JEE Main,Recorded,26562.98,34.77,0,2.7
+730,2025-04-02,Class 10 Boards,Offline Centre,20560.95,75.28,0,4.1
+731,2025-04-02,UPSC Foundation,Offline Centre,50264.82,107.02,1,3.8
+732,2025-04-02,JEE Main,Offline Centre,12670.8,54.48,0,4.2
+733,2025-04-02,Class 12 Boards,Offline Centre,36138.98,56.7,0,3.7
+734,2025-04-02,Class 12 Boards,Offline Centre,29157.72,77.92,0,4.1
+735,2025-04-02,Class 10 Boards,Hybrid,35813.4,81.93,0,3.7
+736,2025-04-02,Class 12 Boards,Offline Centre,32776.64,21.82,1,4.3
+737,2025-04-02,NEET Dropper,Offline Centre,27521.51,80.38,0,4.6
+738,2025-04-03,Class 12 Boards,Recorded,17639.45,72.39,0,4.1
+739,2025-04-03,NEET Dropper,Live Online,17825.18,29.5,0,4.5
+740,2025-04-03,JEE Main,Hybrid,15637.5,50.49,1,4.0
+741,2025-04-03,NEET Dropper,Offline Centre,23970.7,70.92,0,4.4
+742,2025-04-03,JEE Main,Hybrid,20685.27,41.39,1,4.6
+743,2025-04-03,Class 10 Boards,Hybrid,21162.86,53.28,1,5.0
+744,2025-04-03,Class 10 Boards,Hybrid,29799.52,49.32,1,4.5
+745,2025-04-03,Class 10 Boards,Live Online,12870.93,38.81,1,4.3
+746,2025-04-03,JEE Main,Offline Centre,23777.3,57.69,0,4.3
+747,2025-04-03,NEET Dropper,Live Online,13270.11,41.74,1,3.7
+748,2025-04-03,NEET Dropper,Live Online,11346.19,43.32,0,3.6
+749,2025-04-03,UPSC Foundation,Offline Centre,24447.1,81.65,1,4.6
+750,2025-04-03,Class 10 Boards,Recorded,15782.51,49.59,1,3.9
+751,2025-04-04,UPSC Foundation,Offline Centre,47624.94,51.86,1,4.8
+752,2025-04-04,NEET Dropper,Offline Centre,17826.57,62.9,0,3.7
+753,2025-04-04,JEE Main,Hybrid,14557.85,70.23,0,3.9
+754,2025-04-04,UPSC Foundation,Offline Centre,41676.87,73.08,1,4.8
+755,2025-04-04,NEET Dropper,Recorded,17713.49,75.46,1,3.8
+756,2025-04-04,Class 10 Boards,Live Online,22095.07,76.29,0,4.1
+757,2025-04-04,NEET Dropper,Offline Centre,17573.92,57.22,1,4.1
+758,2025-04-05,NEET Dropper,Recorded,25073.25,69.57,1,3.8
+759,2025-04-05,Class 10 Boards,Recorded,25610.77,60.6,1,3.9
+760,2025-04-05,NEET Dropper,Live Online,29253.78,42.95,1,4.8
+761,2025-04-05,UPSC Foundation,Live Online,14064.56,72.57,1,4.6
+762,2025-04-05,JEE Main,Recorded,23071.17,48.9,1,5.0
+763,2025-04-05,Class 10 Boards,Recorded,33428.28,36.16,0,3.9
+764,2025-04-05,Class 10 Boards,Live Online,26709.94,27.07,1,3.5
+765,2025-04-05,NEET Dropper,Offline Centre,11975.36,90.55,1,4.0
+766,2025-04-05,Class 12 Boards,Offline Centre,22028.23,59.62,1,4.1
+767,2025-04-06,JEE Main,Offline Centre,16008.4,38.88,0,4.0
+768,2025-04-06,UPSC Foundation,Live Online,37087.97,72.73,0,3.5
+769,2025-04-06,Class 10 Boards,Live Online,28672.97,33.2,1,5.0
+770,2025-04-06,JEE Main,Offline Centre,26208.94,61.44,1,4.1
+771,2025-04-06,NEET Dropper,Recorded,13696.27,30.57,0,4.6
+772,2025-04-06,NEET Dropper,Offline Centre,15838.49,60.1,1,4.9
+773,2025-04-06,JEE Main,Offline Centre,20619.66,44.71,1,3.8
+774,2025-04-06,NEET Dropper,Hybrid,25244.58,43.25,1,3.5
+775,2025-04-06,JEE Main,Offline Centre,15500.32,47.73,1,4.1
+776,2025-04-06,UPSC Foundation,Offline Centre,33639.8,72.08,0,5.0
+777,2025-04-06,Class 12 Boards,Live Online,26208.11,34.77,0,3.9
+778,2025-04-06,Class 10 Boards,Hybrid,24177.1,52.45,1,5.0
+779,2025-04-06,JEE Main,Hybrid,9444.53,79.93,0,4.0
+780,2025-04-06,NEET Dropper,Recorded,12584.64,29.07,0,4.9
+781,2025-04-06,NEET Dropper,Offline Centre,15696.45,41.77,0,3.8
+782,2025-04-06,NEET Dropper,Recorded,23978.95,12.0,0,4.4
+783,2025-04-07,NEET Dropper,Hybrid,14976.24,57.85,0,3.3
+784,2025-04-07,UPSC Foundation,Recorded,35718.85,89.22,1,5.0
+785,2025-04-07,NEET Dropper,Recorded,17298.78,49.67,1,3.9
+786,2025-04-07,Class 12 Boards,Hybrid,20748.48,110.0,0,4.4
+787,2025-04-07,Class 12 Boards,Recorded,38724.62,92.2,1,4.7
+788,2025-04-07,NEET Dropper,Recorded,15033.96,57.0,0,4.2
+789,2025-04-08,Class 12 Boards,Recorded,5178.57,40.28,1,4.4
+790,2025-04-08,Class 10 Boards,Offline Centre,20592.12,62.46,0,4.1
+791,2025-04-08,JEE Main,Offline Centre,5925.23,12.0,0,3.4
+792,2025-04-08,Class 10 Boards,Recorded,15393.51,49.27,1,3.5
+793,2025-04-08,Class 12 Boards,Recorded,15697.32,38.76,0,4.3
+794,2025-04-08,NEET Dropper,Recorded,25342.7,45.04,1,4.5
+795,2025-04-09,Class 12 Boards,Recorded,45756.77,74.66,1,4.6
+796,2025-04-09,Class 12 Boards,Recorded,33649.22,74.81,0,2.5
+797,2025-04-09,Class 10 Boards,Recorded,25785.39,67.68,1,4.8
+798,2025-04-09,UPSC Foundation,Hybrid,34596.65,65.74,0,5.0
+799,2025-04-09,Class 10 Boards,Recorded,33002.26,64.73,0,4.4
+800,2025-04-09,Class 12 Boards,Recorded,15711.04,59.93,1,4.1
+801,2025-04-09,Class 12 Boards,Live Online,15672.61,14.48,0,3.5
+802,2025-04-09,Class 12 Boards,Hybrid,21997.46,64.93,0,3.6
+803,2025-04-09,Class 12 Boards,Recorded,43620.74,70.09,1,5.0
+804,2025-04-10,Class 10 Boards,Recorded,30738.21,38.9,1,3.3
+805,2025-04-10,Class 10 Boards,Offline Centre,42190.0,62.32,0,3.5
+806,2025-04-10,NEET Dropper,Live Online,21858.76,88.76,1,4.4
+807,2025-04-10,Class 10 Boards,Live Online,8111.93,45.83,1,5.0
+808,2025-04-10,NEET Dropper,Hybrid,24264.2,54.95,0,4.2
+809,2025-04-10,Class 10 Boards,Hybrid,37678.07,69.22,0,4.1
+810,2025-04-10,Class 12 Boards,Offline Centre,19875.8,68.15,0,4.2
+811,2025-04-10,Class 10 Boards,Live Online,26080.81,60.61,0,3.9
+812,2025-04-10,NEET Dropper,Recorded,6755.68,77.84,1,3.7
+813,2025-04-10,UPSC Foundation,Recorded,18181.83,64.31,0,3.8
+814,2025-04-10,Class 12 Boards,Live Online,25956.49,53.36,1,4.7
+815,2025-04-10,JEE Main,Offline Centre,17508.74,51.01,0,3.7
+816,2025-04-11,Class 10 Boards,Recorded,26964.85,46.57,1,2.9
+817,2025-04-11,Class 10 Boards,Live Online,31270.98,87.56,1,4.4
+818,2025-04-11,Class 10 Boards,Offline Centre,27144.97,45.59,1,4.2
+819,2025-04-11,Class 10 Boards,Hybrid,19193.99,49.53,1,3.4
+820,2025-04-11,JEE Main,Live Online,26930.39,42.87,0,2.9
+821,2025-04-12,JEE Main,Live Online,16441.94,43.24,0,3.3
+822,2025-04-12,UPSC Foundation,Hybrid,38641.57,42.06,0,3.8
+823,2025-04-12,Class 10 Boards,Offline Centre,33794.28,42.3,1,5.0
+824,2025-04-12,JEE Main,Recorded,27081.53,34.97,1,3.9
+825,2025-04-12,Class 12 Boards,Live Online,36461.38,72.98,1,2.6
+826,2025-04-12,Class 10 Boards,Hybrid,37689.51,75.78,0,4.2
+827,2025-04-12,NEET Dropper,Offline Centre,20368.6,53.12,1,3.7
+828,2025-04-12,Class 10 Boards,Live Online,26307.33,34.67,0,3.1
+829,2025-04-12,UPSC Foundation,Live Online,27801.45,49.83,1,4.0
+830,2025-04-12,UPSC Foundation,Live Online,45945.47,77.86,0,2.6
+831,2025-04-13,JEE Main,Recorded,25238.12,53.4,0,3.7
+832,2025-04-13,Class 10 Boards,Live Online,18779.01,56.53,1,4.3
+833,2025-04-13,NEET Dropper,Hybrid,11674.5,65.91,0,4.4
+834,2025-04-13,Class 12 Boards,Live Online,27181.95,74.27,1,3.3
+835,2025-04-13,UPSC Foundation,Recorded,42631.81,92.19,1,3.3
+836,2025-04-13,NEET Dropper,Recorded,14293.8,51.49,0,5.0
+837,2025-04-14,JEE Main,Live Online,12769.52,58.44,1,3.9
+838,2025-04-14,JEE Main,Offline Centre,29027.66,75.07,1,4.7
+839,2025-04-14,JEE Main,Recorded,18365.13,38.74,0,4.2
+840,2025-04-14,NEET Dropper,Recorded,13973.02,58.53,0,4.8
+841,2025-04-14,JEE Main,Hybrid,15329.28,55.07,1,4.1
+842,2025-04-14,JEE Main,Hybrid,24612.6,60.04,1,3.6
+843,2025-04-14,JEE Main,Live Online,25248.11,63.36,1,5.0
+844,2025-04-14,NEET Dropper,Recorded,18464.56,55.44,1,5.0
+845,2025-04-15,JEE Main,Offline Centre,21205.63,49.59,0,2.7
+846,2025-04-15,JEE Main,Live Online,15970.48,55.03,1,3.7
+847,2025-04-15,Class 12 Boards,Offline Centre,29965.11,65.82,1,4.8
+848,2025-04-15,Class 10 Boards,Recorded,12788.34,75.13,1,4.0
+849,2025-04-15,NEET Dropper,Hybrid,18066.72,59.99,1,4.0
+850,2025-04-15,NEET Dropper,Offline Centre,29361.94,85.14,1,4.6
+851,2025-04-15,NEET Dropper,Live Online,13226.79,34.46,0,4.0
+852,2025-04-15,NEET Dropper,Live Online,21744.28,67.08,1,4.2
+853,2025-04-15,JEE Main,Hybrid,13984.93,59.88,1,4.3
+854,2025-04-15,NEET Dropper,Recorded,14322.44,75.22,0,2.7
+855,2025-04-15,NEET Dropper,Live Online,14077.21,48.71,1,4.7
+856,2025-04-16,NEET Dropper,Hybrid,22962.18,70.51,1,4.8
+857,2025-04-16,Class 10 Boards,Live Online,36052.77,18.18,0,3.3
+858,2025-04-16,Class 12 Boards,Hybrid,41314.34,73.54,0,3.1
+859,2025-04-16,Class 12 Boards,Offline Centre,33786.77,79.44,1,5.0
+860,2025-04-16,UPSC Foundation,Offline Centre,20462.55,47.46,1,3.8
+861,2025-04-16,JEE Main,Live Online,31119.62,46.88,1,3.5
+862,2025-04-16,JEE Main,Live Online,6192.44,29.8,0,3.6
+863,2025-04-16,UPSC Foundation,Live Online,38918.16,75.85,1,4.7
+864,2025-04-16,NEET Dropper,Live Online,19693.94,51.96,0,4.4
+865,2025-04-17,NEET Dropper,Offline Centre,15839.89,37.54,1,3.3
+866,2025-04-17,UPSC Foundation,Recorded,26451.18,56.22,1,4.4
+867,2025-04-17,Class 12 Boards,Live Online,43054.92,82.53,1,3.9
+868,2025-04-17,Class 12 Boards,Recorded,30656.59,65.96,1,4.5
+869,2025-04-17,Class 10 Boards,Live Online,23146.1,84.41,0,4.8
+870,2025-04-17,NEET Dropper,Offline Centre,17459.84,74.25,1,4.5
+871,2025-04-17,JEE Main,Hybrid,28275.96,58.51,0,3.4
+872,2025-04-17,UPSC Foundation,Recorded,28658.18,59.44,0,4.6
+873,2025-04-18,Class 12 Boards,Recorded,29893.18,83.25,1,5.0
+874,2025-04-18,JEE Main,Recorded,14122.77,40.97,0,2.7
+875,2025-04-18,Class 10 Boards,Hybrid,19037.2,71.37,1,4.6
+876,2025-04-18,NEET Dropper,Hybrid,14345.36,35.22,1,4.7
+877,2025-04-18,Class 12 Boards,Recorded,26410.53,41.14,0,4.8
+878,2025-04-18,Class 10 Boards,Live Online,19961.81,54.73,0,3.9
+879,2025-04-19,UPSC Foundation,Offline Centre,38860.5,63.75,0,5.0
+880,2025-04-19,UPSC Foundation,Offline Centre,10035.58,49.12,1,4.4
+881,2025-04-19,Class 10 Boards,Live Online,17748.46,63.64,1,4.7
+882,2025-04-19,JEE Main,Offline Centre,18374.11,32.57,1,3.4
+883,2025-04-19,Class 10 Boards,Recorded,6668.77,36.99,1,4.8
+884,2025-04-19,NEET Dropper,Recorded,14003.84,52.2,0,3.8
+885,2025-04-20,Class 10 Boards,Recorded,30870.86,49.88,1,4.0
+886,2025-04-20,Class 12 Boards,Hybrid,9395.04,48.42,0,4.5
+887,2025-04-20,Class 10 Boards,Recorded,30092.0,73.06,0,4.5
+888,2025-04-20,Class 10 Boards,Recorded,41647.95,74.11,0,4.1
+889,2025-04-20,JEE Main,Offline Centre,22147.53,48.01,0,3.4
+890,2025-04-20,JEE Main,Offline Centre,28460.99,77.94,1,4.1
+891,2025-04-20,NEET Dropper,Live Online,22374.45,45.9,1,4.5
+892,2025-04-20,NEET Dropper,Offline Centre,31156.14,64.14,0,3.0
+893,2025-04-20,Class 10 Boards,Live Online,24439.05,53.17,0,3.9
+894,2025-04-21,Class 10 Boards,Recorded,42647.81,94.22,1,4.0
+895,2025-04-21,JEE Main,Offline Centre,22811.22,65.4,1,4.8
+896,2025-04-21,UPSC Foundation,Offline Centre,29471.5,58.67,0,3.6
+897,2025-04-21,UPSC Foundation,Offline Centre,40817.77,65.0,0,3.9
+898,2025-04-21,NEET Dropper,Live Online,13773.59,47.23,0,3.8
+899,2025-04-22,JEE Main,Recorded,22358.69,72.2,0,4.8
+900,2025-04-22,NEET Dropper,Hybrid,25089.92,74.6,0,4.5
+901,2025-04-22,Class 12 Boards,Hybrid,44472.8,60.99,1,4.5
+902,2025-04-22,NEET Dropper,Offline Centre,24622.25,48.56,0,4.8
+903,2025-04-22,NEET Dropper,Offline Centre,4357.04,56.37,0,5.0
+904,2025-04-22,UPSC Foundation,Live Online,33517.24,74.05,1,5.0
+905,2025-04-22,UPSC Foundation,Recorded,32269.06,69.37,0,4.1
+906,2025-04-22,UPSC Foundation,Offline Centre,46232.49,85.19,1,4.5
+907,2025-04-22,NEET Dropper,Live Online,5345.84,27.76,0,4.5
+908,2025-04-22,UPSC Foundation,Hybrid,21069.45,57.82,0,3.3
+909,2025-04-22,Class 12 Boards,Offline Centre,21897.28,35.11,0,4.0
+910,2025-04-23,Class 12 Boards,Offline Centre,23184.09,88.15,0,3.7
+911,2025-04-23,UPSC Foundation,Live Online,28237.09,102.42,1,3.9
+912,2025-04-23,JEE Main,Live Online,21616.56,64.0,0,4.2
+913,2025-04-23,NEET Dropper,Recorded,16482.33,40.85,0,4.6
+914,2025-04-23,NEET Dropper,Recorded,23013.96,69.7,0,4.6
+915,2025-04-23,NEET Dropper,Offline Centre,14413.32,57.55,1,3.1
+916,2025-04-23,Class 12 Boards,Hybrid,19124.22,56.81,0,4.2
+917,2025-04-23,JEE Main,Hybrid,26329.99,44.0,0,4.1
+918,2025-04-23,JEE Main,Live Online,15511.82,26.76,0,3.9
+919,2025-04-24,NEET Dropper,Live Online,8008.55,62.91,1,5.0
+920,2025-04-24,JEE Main,Hybrid,26830.63,37.19,0,3.8
+921,2025-04-24,NEET Dropper,Hybrid,12139.98,45.43,1,4.9
+922,2025-04-24,NEET Dropper,Live Online,10844.65,50.9,0,3.2
+923,2025-04-24,Class 10 Boards,Offline Centre,25998.59,64.18,0,3.9
+924,2025-04-25,Class 12 Boards,Recorded,26739.19,57.93,0,3.7
+925,2025-04-25,JEE Main,Hybrid,14477.65,67.29,0,4.0
+926,2025-04-25,NEET Dropper,Recorded,11944.03,61.3,0,4.3
+927,2025-04-25,Class 12 Boards,Recorded,23875.93,37.07,0,3.7
+928,2025-04-25,NEET Dropper,Offline Centre,9146.41,50.75,1,3.9
+929,2025-04-25,NEET Dropper,Hybrid,19009.46,32.89,1,4.6
+930,2025-04-25,Class 10 Boards,Hybrid,17840.97,78.43,0,3.4
+931,2025-04-25,Class 12 Boards,Offline Centre,20507.69,40.01,1,3.9
+932,2025-04-25,Class 10 Boards,Hybrid,25270.6,58.11,1,3.7
+933,2025-04-25,NEET Dropper,Hybrid,26805.99,58.75,0,4.7
+934,2025-04-25,NEET Dropper,Live Online,29500.27,81.77,0,3.2
+935,2025-04-25,NEET Dropper,Recorded,14078.25,63.64,0,4.1
+936,2025-04-25,Class 12 Boards,Live Online,34163.67,41.15,0,3.5
+937,2025-04-25,UPSC Foundation,Live Online,18051.44,64.65,1,5.0
+938,2025-04-26,Class 10 Boards,Offline Centre,22883.81,35.06,1,4.7
+939,2025-04-26,Class 12 Boards,Hybrid,11236.65,70.31,1,4.8
+940,2025-04-26,Class 12 Boards,Live Online,28374.01,87.15,1,4.8
+941,2025-04-26,Class 12 Boards,Live Online,11451.21,58.48,0,4.5
+942,2025-04-26,NEET Dropper,Hybrid,21385.28,69.7,1,3.7
+943,2025-04-26,JEE Main,Recorded,28388.52,52.67,1,5.0
+944,2025-04-26,Class 12 Boards,Offline Centre,30492.97,48.74,1,4.2
+945,2025-04-27,JEE Main,Recorded,11540.74,29.12,1,4.6
+946,2025-04-27,Class 10 Boards,Recorded,15732.13,37.51,1,3.9
+947,2025-04-27,Class 12 Boards,Offline Centre,35176.04,74.08,1,4.0
+948,2025-04-27,Class 12 Boards,Hybrid,40415.35,64.99,1,4.3
+949,2025-04-27,JEE Main,Offline Centre,27177.1,70.58,1,5.0
+950,2025-04-27,UPSC Foundation,Recorded,31215.17,46.97,0,3.9
+951,2025-04-27,NEET Dropper,Offline Centre,17311.1,72.84,0,3.1
+952,2025-04-27,UPSC Foundation,Hybrid,45972.76,54.83,1,4.2
+953,2025-04-27,NEET Dropper,Hybrid,15040.05,49.99,0,4.2
+954,2025-04-27,Class 10 Boards,Live Online,549.45,56.75,1,4.6
+955,2025-04-28,Class 10 Boards,Hybrid,15451.77,52.01,0,4.5
+956,2025-04-28,UPSC Foundation,Recorded,14027.56,82.38,1,4.4
+957,2025-04-28,UPSC Foundation,Recorded,45971.53,90.77,1,4.0
+958,2025-04-28,NEET Dropper,Recorded,20496.56,77.22,0,4.4
+959,2025-04-28,JEE Main,Offline Centre,14737.23,50.94,0,5.0
+960,2025-04-29,NEET Dropper,Offline Centre,7646.5,34.97,1,4.0
+961,2025-04-29,Class 10 Boards,Offline Centre,40197.49,84.62,0,4.2
+962,2025-04-29,NEET Dropper,Live Online,12799.38,38.36,1,4.1
+963,2025-04-29,Class 10 Boards,Recorded,19597.25,62.86,1,4.3
+964,2025-04-29,JEE Main,Recorded,26257.77,93.61,1,4.6
+965,2025-04-29,Class 12 Boards,Live Online,16142.67,12.0,0,4.6
+966,2025-04-29,NEET Dropper,Recorded,24443.78,86.13,1,3.7
+967,2025-04-29,JEE Main,Live Online,14771.75,49.68,0,3.9
+968,2025-04-30,JEE Main,Hybrid,10783.3,64.58,1,4.0
+969,2025-04-30,NEET Dropper,Live Online,9033.64,54.47,0,3.3
+970,2025-04-30,NEET Dropper,Live Online,16177.02,81.88,1,4.2
+971,2025-04-30,NEET Dropper,Live Online,23613.97,27.86,0,2.8
+972,2025-04-30,Class 12 Boards,Hybrid,34864.86,74.55,1,4.3
+973,2025-04-30,Class 12 Boards,Recorded,16317.31,76.54,0,4.8
+974,2025-04-30,Class 10 Boards,Recorded,13370.71,46.67,1,4.1
+975,2025-04-30,JEE Main,Recorded,18863.09,65.6,0,3.5
+976,2025-04-30,Class 10 Boards,Live Online,29296.0,99.71,1,4.4
+977,2025-04-30,UPSC Foundation,Live Online,30973.72,27.33,1,3.7
+978,2025-04-30,UPSC Foundation,Offline Centre,26398.45,54.67,0,3.8
+979,2025-05-01,Class 12 Boards,Live Online,30621.74,79.19,0,3.8
+980,2025-05-01,Class 10 Boards,Offline Centre,25709.69,34.27,1,3.3
+981,2025-05-01,NEET Dropper,Recorded,1624.29,39.88,1,5.0
+982,2025-05-01,UPSC Foundation,Live Online,31335.99,87.98,1,4.3
+983,2025-05-01,JEE Main,Hybrid,21257.98,73.71,0,4.2
+984,2025-05-01,UPSC Foundation,Live Online,29734.6,63.15,1,4.3
+985,2025-05-01,NEET Dropper,Hybrid,22732.8,59.49,1,5.0
+986,2025-05-01,UPSC Foundation,Recorded,13820.24,34.01,1,3.7
+987,2025-05-01,Class 12 Boards,Live Online,33445.79,55.5,0,4.9
+988,2025-05-01,NEET Dropper,Live Online,27835.35,73.08,0,3.7
+989,2025-05-01,Class 12 Boards,Offline Centre,43900.72,37.7,0,2.8
+990,2025-05-01,UPSC Foundation,Live Online,26783.57,66.11,1,3.1
+991,2025-05-01,JEE Main,Hybrid,18249.9,47.03,1,2.7
+992,2025-05-01,UPSC Foundation,Hybrid,9992.01,67.12,1,3.8
+993,2025-05-01,JEE Main,Hybrid,3593.48,38.39,0,4.9
+994,2025-05-02,UPSC Foundation,Offline Centre,34461.6,61.78,1,5.0
+995,2025-05-02,Class 10 Boards,Recorded,17108.58,59.6,1,4.2
+996,2025-05-02,JEE Main,Recorded,27087.45,41.34,0,4.1
+997,2025-05-02,Class 10 Boards,Hybrid,8913.87,38.56,0,4.1
+998,2025-05-02,Class 12 Boards,Hybrid,7970.84,35.73,0,4.4
+999,2025-05-02,NEET Dropper,Live Online,27194.95,68.8,1,5.0
+1000,2025-05-02,JEE Main,Hybrid,19486.0,68.38,0,3.1
+1001,2025-05-03,Class 12 Boards,Live Online,19375.84,45.38,0,3.6
+1002,2025-05-03,NEET Dropper,Offline Centre,12558.63,46.89,1,4.1
+1003,2025-05-03,JEE Main,Recorded,17924.8,63.25,1,3.2
+1004,2025-05-03,NEET Dropper,Hybrid,18069.01,68.21,0,4.1
+1005,2025-05-03,JEE Main,Hybrid,15762.19,42.46,1,3.9
+1006,2025-05-03,NEET Dropper,Offline Centre,7773.08,61.78,1,3.6
+1007,2025-05-03,NEET Dropper,Live Online,12361.49,53.0,1,4.7
+1008,2025-05-03,JEE Main,Hybrid,14143.87,40.5,1,4.8
+1009,2025-05-03,JEE Main,Offline Centre,3463.64,38.47,0,3.6
+1010,2025-05-03,JEE Main,Hybrid,28166.54,66.43,1,5.0
+1011,2025-05-03,NEET Dropper,Hybrid,14839.53,36.89,1,4.5
+1012,2025-05-04,Class 10 Boards,Recorded,26399.91,36.82,0,3.4
+1013,2025-05-04,UPSC Foundation,Live Online,25950.07,69.69,1,5.0
+1014,2025-05-04,NEET Dropper,Offline Centre,20390.53,93.62,1,4.8
+1015,2025-05-04,NEET Dropper,Live Online,15940.54,58.53,1,3.0
+1016,2025-05-04,Class 12 Boards,Live Online,37865.85,82.54,1,4.4
+1017,2025-05-05,NEET Dropper,Offline Centre,13998.42,47.41,1,4.2
+1018,2025-05-05,UPSC Foundation,Recorded,27975.75,84.79,1,5.0
+1019,2025-05-05,NEET Dropper,Recorded,20642.4,54.97,0,4.1
+1020,2025-05-05,UPSC Foundation,Hybrid,26199.79,43.09,1,5.0
+1021,2025-05-05,JEE Main,Hybrid,23486.73,50.74,0,4.0
+1022,2025-05-05,NEET Dropper,Offline Centre,23032.54,55.69,1,5.0
+1023,2025-05-05,NEET Dropper,Live Online,17755.02,69.81,1,3.9
+1024,2025-05-05,Class 10 Boards,Recorded,15066.05,30.27,1,3.5
+1025,2025-05-05,Class 12 Boards,Recorded,24218.47,39.61,0,4.6
+1026,2025-05-05,Class 12 Boards,Hybrid,33388.0,88.05,0,3.4
+1027,2025-05-05,Class 10 Boards,Recorded,30677.71,71.91,0,4.0
+1028,2025-05-06,Class 12 Boards,Hybrid,37427.34,68.35,1,4.6
+1029,2025-05-06,UPSC Foundation,Hybrid,33380.5,87.29,1,3.1
+1030,2025-05-06,JEE Main,Offline Centre,13237.18,42.23,0,3.5
+1031,2025-05-06,UPSC Foundation,Live Online,44056.95,53.05,1,4.3
+1032,2025-05-06,NEET Dropper,Hybrid,34928.9,57.74,0,4.0
+1033,2025-05-06,NEET Dropper,Hybrid,21463.08,67.5,1,3.1
+1034,2025-05-06,NEET Dropper,Hybrid,1843.56,76.21,1,4.7
+1035,2025-05-06,NEET Dropper,Offline Centre,12161.32,56.9,0,3.9
+1036,2025-05-07,NEET Dropper,Live Online,9716.91,57.49,1,5.0
+1037,2025-05-07,JEE Main,Hybrid,26192.73,59.48,1,4.4
+1038,2025-05-07,NEET Dropper,Hybrid,8960.16,29.32,0,4.9
+1039,2025-05-07,Class 12 Boards,Recorded,34711.79,69.98,1,5.0
+1040,2025-05-07,UPSC Foundation,Hybrid,51750.0,69.25,1,4.2
+1041,2025-05-07,NEET Dropper,Hybrid,15868.13,40.61,1,3.3
+1042,2025-05-08,UPSC Foundation,Live Online,42734.27,79.81,0,3.5
+1043,2025-05-08,NEET Dropper,Hybrid,10824.7,89.26,0,4.5
+1044,2025-05-08,NEET Dropper,Hybrid,7397.76,54.71,0,4.5
+1045,2025-05-08,NEET Dropper,Hybrid,17524.08,51.04,1,4.0
+1046,2025-05-08,NEET Dropper,Recorded,6281.58,41.12,0,2.9
+1047,2025-05-08,Class 10 Boards,Hybrid,20720.46,74.71,1,4.7
+1048,2025-05-08,Class 10 Boards,Offline Centre,13703.11,47.94,0,3.9
+1049,2025-05-09,UPSC Foundation,Hybrid,42738.28,94.11,1,2.9
+1050,2025-05-09,Class 10 Boards,Recorded,41341.3,110.0,0,3.8
+1051,2025-05-09,JEE Main,Offline Centre,18203.67,52.76,0,3.5
+1052,2025-05-09,Class 10 Boards,Offline Centre,12677.89,51.11,0,5.0
+1053,2025-05-09,NEET Dropper,Live Online,14990.7,65.75,1,5.0
+1054,2025-05-09,Class 10 Boards,Recorded,714.78,56.47,0,4.6
+1055,2025-05-09,Class 10 Boards,Offline Centre,35071.62,100.68,0,3.4
+1056,2025-05-09,Class 10 Boards,Offline Centre,11943.45,56.81,1,5.0
+1057,2025-05-09,Class 12 Boards,Recorded,32256.28,74.05,1,4.6
+1058,2025-05-09,Class 12 Boards,Recorded,23214.15,34.95,1,4.7
+1059,2025-05-09,Class 10 Boards,Recorded,24665.37,59.8,1,3.0
+1060,2025-05-09,JEE Main,Hybrid,26764.06,73.54,0,4.5
+1061,2025-05-10,NEET Dropper,Offline Centre,18568.57,77.04,1,4.9
+1062,2025-05-10,NEET Dropper,Recorded,18205.62,28.31,1,4.1
+1063,2025-05-10,NEET Dropper,Live Online,17035.54,31.0,1,4.7
+1064,2025-05-10,JEE Main,Recorded,17305.74,69.29,1,3.0
+1065,2025-05-10,Class 10 Boards,Offline Centre,32164.08,77.36,1,4.7
+1066,2025-05-10,UPSC Foundation,Recorded,28909.17,84.43,1,5.0
+1067,2025-05-10,Class 10 Boards,Live Online,30230.81,62.32,1,3.8
+1068,2025-05-10,NEET Dropper,Recorded,13540.22,36.44,1,4.0
+1069,2025-05-10,Class 12 Boards,Recorded,24246.41,62.45,1,3.5
+1070,2025-05-10,NEET Dropper,Live Online,28022.5,51.56,0,4.0
+1071,2025-05-10,Class 12 Boards,Offline Centre,4204.08,16.01,1,4.6
+1072,2025-05-11,NEET Dropper,Hybrid,11298.61,56.96,1,3.2
+1073,2025-05-11,UPSC Foundation,Offline Centre,14601.87,50.29,0,3.9
+1074,2025-05-11,Class 10 Boards,Recorded,12653.38,49.38,1,4.0
+1075,2025-05-11,Class 10 Boards,Hybrid,11278.57,41.7,1,5.0
+1076,2025-05-11,NEET Dropper,Live Online,23372.17,58.16,1,4.9
+1077,2025-05-11,NEET Dropper,Live Online,23713.74,109.84,0,3.9
+1078,2025-05-12,NEET Dropper,Offline Centre,21447.36,59.22,1,4.4
+1079,2025-05-12,Class 10 Boards,Live Online,22409.04,66.75,1,3.3
+1080,2025-05-12,Class 10 Boards,Offline Centre,35875.83,50.17,1,3.8
+1081,2025-05-12,JEE Main,Hybrid,26341.79,65.64,1,4.0
+1082,2025-05-12,Class 12 Boards,Recorded,25425.34,24.97,0,3.0
+1083,2025-05-12,JEE Main,Offline Centre,12829.81,39.97,0,3.1
+1084,2025-05-12,UPSC Foundation,Offline Centre,34443.42,49.75,0,3.4
+1085,2025-05-12,NEET Dropper,Offline Centre,26180.37,70.02,0,5.0
+1086,2025-05-12,JEE Main,Offline Centre,27542.44,55.41,0,4.0
+1087,2025-05-12,Class 10 Boards,Recorded,16679.21,44.19,1,4.0
+1088,2025-05-12,UPSC Foundation,Live Online,23497.39,55.7,0,3.5
+1089,2025-05-12,Class 10 Boards,Live Online,23359.8,49.07,1,4.4
+1090,2025-05-13,Class 12 Boards,Hybrid,19296.27,50.25,0,2.9
+1091,2025-05-13,JEE Main,Recorded,19597.72,68.6,1,3.6
+1092,2025-05-13,Class 12 Boards,Live Online,30419.56,84.03,0,2.4
+1093,2025-05-13,NEET Dropper,Offline Centre,10615.55,70.41,1,4.4
+1094,2025-05-13,UPSC Foundation,Offline Centre,24426.77,49.66,1,4.3
+1095,2025-05-13,JEE Main,Live Online,15152.07,53.56,0,2.2
+1096,2025-05-14,NEET Dropper,Hybrid,12289.47,71.8,0,3.5
+1097,2025-05-14,UPSC Foundation,Recorded,51015.91,72.21,1,3.7
+1098,2025-05-14,Class 12 Boards,Live Online,14135.64,44.78,1,3.9
+1099,2025-05-14,NEET Dropper,Offline Centre,20995.76,58.73,1,3.6
+1100,2025-05-14,NEET Dropper,Hybrid,19069.88,67.64,1,4.3
+1101,2025-05-15,NEET Dropper,Offline Centre,10469.95,26.03,0,4.7
+1102,2025-05-15,UPSC Foundation,Recorded,28980.33,56.86,1,3.9
+1103,2025-05-15,NEET Dropper,Hybrid,7840.69,67.14,0,2.8
+1104,2025-05-15,Class 10 Boards,Live Online,28989.41,85.41,0,5.0
+1105,2025-05-15,JEE Main,Offline Centre,27620.68,36.81,0,3.6
+1106,2025-05-15,UPSC Foundation,Offline Centre,37327.03,41.46,1,4.1
+1107,2025-05-15,JEE Main,Offline Centre,15182.13,71.56,0,3.4
+1108,2025-05-15,Class 12 Boards,Hybrid,30948.36,37.75,1,5.0
+1109,2025-05-16,NEET Dropper,Offline Centre,9351.06,48.97,0,3.6
+1110,2025-05-16,NEET Dropper,Offline Centre,21926.04,62.16,1,5.0
+1111,2025-05-16,UPSC Foundation,Recorded,25778.78,54.86,1,5.0
+1112,2025-05-16,Class 10 Boards,Offline Centre,22564.19,53.53,1,3.9
+1113,2025-05-16,Class 10 Boards,Hybrid,38178.48,59.75,1,4.0
+1114,2025-05-16,UPSC Foundation,Hybrid,29167.68,39.67,0,4.8
+1115,2025-05-16,UPSC Foundation,Recorded,47741.55,80.7,1,3.5
+1116,2025-05-16,NEET Dropper,Hybrid,4609.37,82.36,0,4.0
+1117,2025-05-16,Class 12 Boards,Live Online,21763.85,72.66,0,4.0
+1118,2025-05-16,NEET Dropper,Recorded,18066.05,52.56,0,3.3
+1119,2025-05-16,NEET Dropper,Offline Centre,15200.15,65.58,1,4.3
+1120,2025-05-17,Class 12 Boards,Live Online,26475.39,45.22,0,3.8
+1121,2025-05-17,UPSC Foundation,Live Online,33350.32,57.06,0,4.0
+1122,2025-05-17,NEET Dropper,Live Online,15156.43,56.89,0,3.6
+1123,2025-05-17,Class 12 Boards,Offline Centre,31686.26,65.06,1,2.6
+1124,2025-05-17,UPSC Foundation,Recorded,38619.92,67.53,1,3.4
+1125,2025-05-17,NEET Dropper,Live Online,20911.04,50.52,0,3.5
+1126,2025-05-17,Class 12 Boards,Recorded,36194.27,62.72,0,3.2
+1127,2025-05-17,NEET Dropper,Live Online,23631.08,72.19,0,4.3
+1128,2025-05-17,Class 10 Boards,Live Online,29333.32,66.92,1,4.6
+1129,2025-05-17,Class 10 Boards,Recorded,5072.28,27.98,1,4.2
+1130,2025-05-17,NEET Dropper,Live Online,6556.41,50.8,0,3.6
+1131,2025-05-18,UPSC Foundation,Hybrid,12526.54,69.96,1,4.8
+1132,2025-05-18,Class 12 Boards,Hybrid,29076.28,40.15,0,3.8
+1133,2025-05-18,NEET Dropper,Live Online,10029.91,24.12,0,3.6
+1134,2025-05-18,JEE Main,Offline Centre,21331.29,34.07,1,3.1
+1135,2025-05-18,NEET Dropper,Hybrid,15784.29,68.81,0,3.4
+1136,2025-05-18,JEE Main,Live Online,6544.55,31.78,0,3.0
+1137,2025-05-19,NEET Dropper,Offline Centre,8334.33,19.22,0,3.6
+1138,2025-05-19,NEET Dropper,Recorded,7600.62,40.97,0,4.2
+1139,2025-05-19,UPSC Foundation,Offline Centre,39467.56,52.27,1,3.2
+1140,2025-05-19,Class 10 Boards,Hybrid,23527.31,53.23,0,3.7
+1141,2025-05-19,JEE Main,Recorded,23897.81,81.21,1,4.9
+1142,2025-05-19,Class 10 Boards,Offline Centre,20436.68,55.74,1,5.0
+1143,2025-05-19,UPSC Foundation,Live Online,37629.16,84.77,1,3.6
+1144,2025-05-20,JEE Main,Live Online,26965.3,38.16,0,3.7
+1145,2025-05-20,NEET Dropper,Live Online,10076.62,71.81,1,4.7
+1146,2025-05-20,UPSC Foundation,Recorded,28003.75,56.84,1,4.9
+1147,2025-05-20,Class 10 Boards,Live Online,25182.04,86.88,0,4.4
+1148,2025-05-20,NEET Dropper,Hybrid,9254.67,60.26,1,5.0
+1149,2025-05-20,JEE Main,Recorded,21928.59,66.71,1,4.7
+1150,2025-05-21,Class 10 Boards,Live Online,26195.01,95.99,1,2.9
+1151,2025-05-21,NEET Dropper,Recorded,13533.85,75.84,1,4.5
+1152,2025-05-21,NEET Dropper,Offline Centre,15941.96,96.39,1,4.1
+1153,2025-05-21,UPSC Foundation,Live Online,43504.3,64.79,1,4.2
+1154,2025-05-21,JEE Main,Offline Centre,22716.63,70.28,1,4.1
+1155,2025-05-21,JEE Main,Live Online,21110.1,65.8,1,4.1
+1156,2025-05-21,Class 12 Boards,Offline Centre,30426.25,103.75,1,4.8
+1157,2025-05-21,NEET Dropper,Recorded,22783.04,26.17,1,3.4
+1158,2025-05-21,Class 12 Boards,Hybrid,26910.36,68.46,1,4.7
+1159,2025-05-21,UPSC Foundation,Live Online,34807.08,57.57,0,2.6
+1160,2025-05-22,NEET Dropper,Recorded,21153.55,50.6,1,5.0
+1161,2025-05-22,JEE Main,Offline Centre,38269.22,61.85,1,4.2
+1162,2025-05-22,Class 12 Boards,Recorded,13664.49,55.4,1,3.9
+1163,2025-05-22,Class 10 Boards,Live Online,13401.32,56.26,0,2.3
+1164,2025-05-22,Class 10 Boards,Offline Centre,24511.44,53.06,0,4.1
+1165,2025-05-22,NEET Dropper,Hybrid,33909.52,50.68,0,3.4
+1166,2025-05-22,Class 12 Boards,Offline Centre,40028.1,79.01,1,4.2
+1167,2025-05-22,NEET Dropper,Recorded,13080.5,42.8,0,5.0
+1168,2025-05-22,Class 10 Boards,Live Online,27029.97,41.03,0,2.6
+1169,2025-05-22,Class 12 Boards,Recorded,35693.16,57.39,1,4.3
+1170,2025-05-22,Class 12 Boards,Hybrid,41941.33,61.72,1,4.8
+1171,2025-05-22,UPSC Foundation,Live Online,43388.23,53.95,1,3.7
+1172,2025-05-23,JEE Main,Offline Centre,29608.12,71.55,1,3.6
+1173,2025-05-23,NEET Dropper,Hybrid,15266.33,64.15,1,4.3
+1174,2025-05-23,NEET Dropper,Hybrid,33455.08,42.3,0,3.7
+1175,2025-05-23,Class 10 Boards,Hybrid,23663.28,69.96,1,3.7
+1176,2025-05-23,Class 10 Boards,Offline Centre,34748.69,57.66,0,5.0
+1177,2025-05-23,Class 12 Boards,Hybrid,46686.97,81.05,1,3.1
+1178,2025-05-23,JEE Main,Hybrid,22115.21,57.35,0,4.7
+1179,2025-05-23,NEET Dropper,Recorded,21267.02,63.25,0,3.5
+1180,2025-05-23,UPSC Foundation,Recorded,7069.04,28.23,0,2.4
+1181,2025-05-23,JEE Main,Live Online,7337.01,45.82,1,3.5
+1182,2025-05-24,Class 12 Boards,Hybrid,30073.24,78.89,0,4.6
+1183,2025-05-24,Class 10 Boards,Live Online,14925.0,26.65,0,2.9
+1184,2025-05-24,UPSC Foundation,Recorded,41501.88,61.18,1,3.8
+1185,2025-05-24,Class 10 Boards,Recorded,29650.52,78.34,1,4.4
+1186,2025-05-24,NEET Dropper,Offline Centre,15573.01,29.63,1,4.9
+1187,2025-05-24,Class 10 Boards,Recorded,17443.88,37.98,1,4.1
+1188,2025-05-24,NEET Dropper,Recorded,21683.71,56.61,0,3.6
+1189,2025-05-25,UPSC Foundation,Offline Centre,31155.15,61.65,0,3.8
+1190,2025-05-25,NEET Dropper,Offline Centre,22082.26,66.54,1,3.6
+1191,2025-05-25,NEET Dropper,Hybrid,24604.96,12.0,0,4.7
+1192,2025-05-25,Class 10 Boards,Live Online,24941.8,58.38,1,4.2
+1193,2025-05-25,NEET Dropper,Offline Centre,23512.43,82.02,0,3.4
+1194,2025-05-25,JEE Main,Offline Centre,20889.25,41.54,1,3.9
+1195,2025-05-25,Class 10 Boards,Offline Centre,21505.83,82.59,1,4.7
+1196,2025-05-25,UPSC Foundation,Recorded,44260.82,92.65,1,4.2
+1197,2025-05-26,UPSC Foundation,Offline Centre,11039.17,12.0,1,4.7
+1198,2025-05-26,NEET Dropper,Recorded,12246.89,58.42,1,3.9
+1199,2025-05-26,Class 12 Boards,Offline Centre,37025.9,64.35,1,3.2
+1200,2025-05-26,Class 10 Boards,Offline Centre,21117.88,48.07,1,3.8
+1201,2025-05-26,JEE Main,Live Online,19071.11,65.37,1,4.4
+1202,2025-05-26,Class 12 Boards,Live Online,38321.07,79.21,1,3.3
+1203,2025-05-27,NEET Dropper,Hybrid,13900.55,21.6,0,5.0
+1204,2025-05-27,JEE Main,Offline Centre,22144.79,43.2,1,5.0
+1205,2025-05-27,NEET Dropper,Offline Centre,8606.05,37.13,1,4.3
+1206,2025-05-27,UPSC Foundation,Recorded,20554.03,80.37,1,5.0
+1207,2025-05-27,Class 10 Boards,Hybrid,31666.76,91.61,0,4.0
+1208,2025-05-27,Class 10 Boards,Recorded,16050.72,57.39,0,4.3
+1209,2025-05-27,Class 12 Boards,Recorded,24004.31,52.05,1,3.8
+1210,2025-05-27,JEE Main,Offline Centre,21298.88,66.21,1,4.0
+1211,2025-05-27,JEE Main,Offline Centre,29596.19,101.62,0,3.9
+1212,2025-05-27,UPSC Foundation,Recorded,34367.57,83.29,1,2.8
+1213,2025-05-27,UPSC Foundation,Offline Centre,14758.45,46.46,1,4.9
+1214,2025-05-28,Class 12 Boards,Offline Centre,41019.37,86.8,0,4.0
+1215,2025-05-28,Class 12 Boards,Recorded,46875.28,72.3,1,4.8
+1216,2025-05-28,Class 12 Boards,Live Online,47647.4,76.01,1,3.9
+1217,2025-05-28,JEE Main,Recorded,18196.57,34.37,0,4.5
+1218,2025-05-28,Class 10 Boards,Recorded,22806.31,64.28,1,3.8
+1219,2025-05-28,Class 10 Boards,Offline Centre,32419.62,58.04,1,3.7
+1220,2025-05-29,UPSC Foundation,Hybrid,35233.36,60.07,0,4.4
+1221,2025-05-29,UPSC Foundation,Offline Centre,33363.4,49.42,0,4.1
+1222,2025-05-29,Class 10 Boards,Offline Centre,32718.81,53.64,0,3.4
+1223,2025-05-29,UPSC Foundation,Live Online,26360.97,70.72,1,3.3
+1224,2025-05-29,NEET Dropper,Live Online,19351.13,63.85,0,2.9
+1225,2025-05-29,NEET Dropper,Offline Centre,14279.64,67.18,0,4.7
+1226,2025-05-29,Class 10 Boards,Hybrid,22833.62,72.47,1,4.6
+1227,2025-05-29,Class 12 Boards,Live Online,9132.49,24.16,1,4.5
+1228,2025-05-29,NEET Dropper,Hybrid,15253.85,49.83,1,3.7
+1229,2025-05-29,JEE Main,Hybrid,19085.36,12.0,0,4.3
+1230,2025-05-29,NEET Dropper,Offline Centre,15335.37,69.57,0,4.4
+1231,2025-05-29,JEE Main,Hybrid,28275.74,48.41,1,4.7
+1232,2025-05-30,Class 10 Boards,Recorded,19256.62,64.34,0,3.3
+1233,2025-05-30,Class 12 Boards,Hybrid,22886.08,50.62,1,4.7
+1234,2025-05-31,UPSC Foundation,Hybrid,34958.48,34.9,1,3.9
+1235,2025-05-31,JEE Main,Hybrid,33214.78,65.3,1,4.2
+1236,2025-05-31,NEET Dropper,Recorded,23522.33,49.73,1,4.8
+1237,2025-06-01,JEE Main,Offline Centre,26632.32,85.35,0,3.5
+1238,2025-06-01,JEE Main,Recorded,24440.14,45.06,0,4.9
+1239,2025-06-01,Class 12 Boards,Recorded,24659.93,38.73,0,3.9
+1240,2025-06-01,UPSC Foundation,Live Online,24040.65,74.61,1,3.3
+1241,2025-06-01,UPSC Foundation,Live Online,35278.5,48.49,1,3.2
+1242,2025-06-02,UPSC Foundation,Hybrid,31560.11,70.46,1,4.5
+1243,2025-06-02,Class 12 Boards,Offline Centre,26245.55,19.39,0,3.9
+1244,2025-06-02,NEET Dropper,Live Online,16086.53,27.38,0,4.2
+1245,2025-06-02,Class 10 Boards,Recorded,8830.42,80.22,1,5.0
+1246,2025-06-02,NEET Dropper,Recorded,13456.28,70.5,0,3.9
+1247,2025-06-02,UPSC Foundation,Hybrid,20953.86,78.9,0,3.0
+1248,2025-06-02,UPSC Foundation,Live Online,37577.89,75.46,0,3.2
+1249,2025-06-02,UPSC Foundation,Hybrid,38365.72,49.81,0,4.6
+1250,2025-06-03,NEET Dropper,Live Online,12133.39,50.47,0,3.2
+1251,2025-06-03,JEE Main,Live Online,29445.62,65.11,1,4.9
+1252,2025-06-03,JEE Main,Offline Centre,7550.45,88.74,1,3.3
+1253,2025-06-03,Class 12 Boards,Hybrid,41489.72,64.79,1,4.1
+1254,2025-06-03,Class 12 Boards,Recorded,13976.74,56.07,1,5.0
+1255,2025-06-03,Class 12 Boards,Recorded,25444.69,45.54,1,4.7
+1256,2025-06-03,JEE Main,Recorded,13982.84,33.07,0,3.8
+1257,2025-06-03,NEET Dropper,Hybrid,10882.32,33.14,1,3.8
+1258,2025-06-03,Class 12 Boards,Offline Centre,20488.95,86.2,1,3.3
+1259,2025-06-04,Class 12 Boards,Hybrid,26453.55,58.19,1,5.0
+1260,2025-06-04,NEET Dropper,Hybrid,17075.28,43.69,0,4.9
+1261,2025-06-04,Class 10 Boards,Offline Centre,19821.59,73.79,0,4.0
+1262,2025-06-04,Class 12 Boards,Offline Centre,25800.22,36.52,0,3.7
+1263,2025-06-04,Class 12 Boards,Offline Centre,13792.07,53.06,0,3.7
+1264,2025-06-04,NEET Dropper,Live Online,549.45,12.0,0,4.9
+1265,2025-06-05,JEE Main,Hybrid,14905.86,85.91,0,3.7
+1266,2025-06-05,NEET Dropper,Live Online,16351.31,14.01,1,4.3
+1267,2025-06-05,NEET Dropper,Live Online,9634.15,67.16,1,3.9
+1268,2025-06-05,Class 10 Boards,Recorded,30005.28,51.24,1,4.8
+1269,2025-06-05,JEE Main,Recorded,8464.83,43.99,0,4.2
+1270,2025-06-05,NEET Dropper,Live Online,30523.12,60.3,0,4.9
+1271,2025-06-06,NEET Dropper,Live Online,19628.09,23.4,1,4.3
+1272,2025-06-06,Class 12 Boards,Recorded,20204.94,68.7,0,2.4
+1273,2025-06-06,NEET Dropper,Live Online,27954.04,46.79,1,3.5
+1274,2025-06-07,JEE Main,Hybrid,3221.37,37.78,0,3.6
+1275,2025-06-07,Class 10 Boards,Offline Centre,29945.69,72.1,0,3.9
+1276,2025-06-07,JEE Main,Hybrid,11576.0,70.12,0,2.6
+1277,2025-06-07,Class 10 Boards,Recorded,21317.43,71.71,1,3.8
+1278,2025-06-07,Class 12 Boards,Live Online,24732.94,71.93,1,4.1
+1279,2025-06-08,NEET Dropper,Recorded,14132.1,72.21,1,5.0
+1280,2025-06-08,NEET Dropper,Live Online,20471.3,57.67,0,3.6
+1281,2025-06-08,NEET Dropper,Offline Centre,14936.36,50.78,1,2.9
+1282,2025-06-08,Class 12 Boards,Hybrid,14807.77,12.0,0,3.6
+1283,2025-06-08,JEE Main,Hybrid,29715.38,66.11,0,4.1
+1284,2025-06-08,UPSC Foundation,Offline Centre,35120.42,48.27,0,4.3
+1285,2025-06-08,Class 12 Boards,Offline Centre,29718.07,37.37,1,5.0
+1286,2025-06-08,Class 12 Boards,Offline Centre,12670.84,71.62,1,4.5
+1287,2025-06-09,NEET Dropper,Recorded,19745.54,64.56,1,5.0
+1288,2025-06-09,UPSC Foundation,Live Online,870.5,55.67,1,3.3
+1289,2025-06-09,JEE Main,Live Online,20472.21,46.59,0,5.0
+1290,2025-06-09,Class 10 Boards,Hybrid,26829.47,65.75,0,4.7
+1291,2025-06-09,JEE Main,Offline Centre,11499.89,29.92,1,3.1
+1292,2025-06-09,Class 12 Boards,Offline Centre,36569.21,68.41,0,4.0
+1293,2025-06-09,NEET Dropper,Hybrid,22861.94,53.9,1,5.0
+1294,2025-06-09,Class 10 Boards,Live Online,14160.51,27.15,1,4.6
+1295,2025-06-09,JEE Main,Offline Centre,22564.8,12.0,0,3.2
+1296,2025-06-09,Class 10 Boards,Recorded,31065.64,91.73,1,3.3
+1297,2025-06-09,JEE Main,Offline Centre,20880.3,51.51,0,4.1
+1298,2025-06-09,UPSC Foundation,Recorded,33042.72,106.29,0,4.0
+1299,2025-06-09,Class 10 Boards,Hybrid,21932.31,77.8,1,4.2
+1300,2025-06-09,Class 10 Boards,Hybrid,30532.29,71.33,1,4.2
+1301,2025-06-10,JEE Main,Live Online,24131.08,64.5,0,4.1
+1302,2025-06-10,NEET Dropper,Live Online,25539.33,58.32,1,4.4
+1303,2025-06-10,Class 12 Boards,Offline Centre,40305.44,58.74,1,4.1
+1304,2025-06-10,UPSC Foundation,Hybrid,24319.41,70.72,1,3.5
+1305,2025-06-10,Class 12 Boards,Recorded,12383.5,53.34,0,5.0
+1306,2025-06-11,Class 10 Boards,Live Online,28991.15,64.65,1,5.0
+1307,2025-06-11,Class 10 Boards,Offline Centre,37484.18,69.61,1,4.7
+1308,2025-06-11,UPSC Foundation,Recorded,18597.24,52.2,1,5.0
+1309,2025-06-11,Class 12 Boards,Recorded,19824.22,89.12,1,4.6
+1310,2025-06-11,Class 12 Boards,Hybrid,28918.56,67.0,1,4.8
+1311,2025-06-11,NEET Dropper,Live Online,9167.62,66.27,1,4.4
+1312,2025-06-11,UPSC Foundation,Hybrid,25760.06,75.61,1,5.0
+1313,2025-06-11,Class 10 Boards,Live Online,26141.22,27.4,1,4.8
+1314,2025-06-11,Class 12 Boards,Recorded,42484.72,53.08,1,4.2
+1315,2025-06-11,JEE Main,Recorded,28944.08,44.28,0,3.0
+1316,2025-06-11,Class 12 Boards,Recorded,18945.58,61.83,1,5.0
+1317,2025-06-11,UPSC Foundation,Offline Centre,40453.81,41.78,1,4.4
+1318,2025-06-12,NEET Dropper,Recorded,25633.46,48.3,0,4.6
+1319,2025-06-12,NEET Dropper,Hybrid,15950.98,70.9,1,3.6
+1320,2025-06-12,Class 10 Boards,Offline Centre,48620.92,70.19,1,3.6
+1321,2025-06-12,UPSC Foundation,Hybrid,27490.67,66.16,1,2.2
+1322,2025-06-12,JEE Main,Offline Centre,17376.55,39.56,0,3.1
+1323,2025-06-12,UPSC Foundation,Recorded,20059.92,72.67,1,4.9
+1324,2025-06-12,NEET Dropper,Recorded,23996.89,66.27,0,4.5
+1325,2025-06-12,UPSC Foundation,Offline Centre,12023.77,52.4,1,5.0
+1326,2025-06-12,NEET Dropper,Live Online,15764.0,42.35,1,4.3
+1327,2025-06-12,JEE Main,Hybrid,17892.41,57.31,1,4.2
+1328,2025-06-13,UPSC Foundation,Hybrid,24132.12,96.66,1,5.0
+1329,2025-06-13,Class 12 Boards,Live Online,38599.2,75.45,1,3.9
+1330,2025-06-13,NEET Dropper,Live Online,23078.99,37.78,1,3.3
+1331,2025-06-13,UPSC Foundation,Offline Centre,37821.63,41.05,1,4.1
+1332,2025-06-13,JEE Main,Recorded,16179.41,52.21,1,4.6
+1333,2025-06-13,JEE Main,Hybrid,26124.18,64.89,0,3.5
+1334,2025-06-14,Class 10 Boards,Hybrid,33072.45,49.73,0,2.6
+1335,2025-06-14,NEET Dropper,Offline Centre,22051.56,66.39,1,3.8
+1336,2025-06-14,NEET Dropper,Live Online,17589.05,53.25,0,3.9
+1337,2025-06-14,JEE Main,Hybrid,26478.32,95.42,0,4.2
+1338,2025-06-14,JEE Main,Recorded,26321.82,72.84,1,4.5
+1339,2025-06-14,JEE Main,Live Online,14885.96,39.14,0,4.5
+1340,2025-06-14,Class 10 Boards,Recorded,11283.85,15.82,0,3.3
+1341,2025-06-14,NEET Dropper,Hybrid,8830.61,28.17,0,3.8
+1342,2025-06-15,NEET Dropper,Hybrid,8939.78,76.06,1,4.1
+1343,2025-06-15,JEE Main,Hybrid,16733.84,77.29,0,3.6
+1344,2025-06-15,UPSC Foundation,Recorded,37571.25,75.68,1,3.9
+1345,2025-06-15,UPSC Foundation,Hybrid,16031.08,45.89,1,1.9
+1346,2025-06-15,NEET Dropper,Recorded,10849.68,72.8,1,4.6
+1347,2025-06-15,NEET Dropper,Hybrid,8717.34,24.7,0,3.6
+1348,2025-06-15,NEET Dropper,Hybrid,14753.65,70.09,1,4.3
+1349,2025-06-16,NEET Dropper,Live Online,10819.37,13.35,1,4.7
+1350,2025-06-16,Class 10 Boards,Offline Centre,36146.51,79.2,1,4.9
+1351,2025-06-16,UPSC Foundation,Hybrid,42501.04,76.08,1,4.6
+1352,2025-06-16,Class 10 Boards,Offline Centre,24054.92,27.01,0,3.9
+1353,2025-06-16,Class 10 Boards,Hybrid,18578.17,56.03,1,4.2
+1354,2025-06-16,UPSC Foundation,Hybrid,33488.16,50.97,0,4.0
+1355,2025-06-16,UPSC Foundation,Hybrid,26813.12,58.12,1,4.5
+1356,2025-06-16,UPSC Foundation,Live Online,23502.09,55.29,1,3.1
+1357,2025-06-16,JEE Main,Offline Centre,13596.17,60.67,1,4.1
+1358,2025-06-16,Class 10 Boards,Hybrid,21043.4,30.23,0,3.1
+1359,2025-06-16,Class 10 Boards,Live Online,13281.86,47.93,1,3.8
+1360,2025-06-16,Class 10 Boards,Offline Centre,37806.65,95.17,0,4.8
+1361,2025-06-17,Class 10 Boards,Live Online,37373.15,78.56,0,3.7
+1362,2025-06-17,Class 12 Boards,Hybrid,31494.16,77.33,1,4.2
+1363,2025-06-17,NEET Dropper,Live Online,2127.04,69.82,0,3.3
+1364,2025-06-17,JEE Main,Recorded,19697.22,44.0,1,3.3
+1365,2025-06-17,Class 12 Boards,Offline Centre,36028.67,88.6,1,4.6
+1366,2025-06-17,JEE Main,Recorded,18503.16,53.52,1,5.0
+1367,2025-06-17,JEE Main,Live Online,28193.76,69.38,1,4.5
+1368,2025-06-17,Class 12 Boards,Recorded,21328.87,84.68,1,4.4
+1369,2025-06-18,JEE Main,Live Online,26044.26,53.19,1,4.2
+1370,2025-06-18,Class 10 Boards,Recorded,32631.52,53.5,0,4.1
+1371,2025-06-18,UPSC Foundation,Live Online,23591.22,80.16,1,5.0
+1372,2025-06-18,UPSC Foundation,Live Online,22161.09,89.55,1,4.3
+1373,2025-06-18,NEET Dropper,Offline Centre,20073.09,61.63,1,5.0
+1374,2025-06-18,JEE Main,Offline Centre,21227.32,79.2,1,3.5
+1375,2025-06-18,JEE Main,Offline Centre,11851.24,43.11,1,3.6
+1376,2025-06-18,Class 10 Boards,Live Online,24471.75,26.43,0,3.6
+1377,2025-06-18,Class 10 Boards,Offline Centre,13858.85,38.75,1,3.7
+1378,2025-06-19,JEE Main,Live Online,22541.15,52.32,1,4.5
+1379,2025-06-19,UPSC Foundation,Live Online,29923.82,79.11,1,4.0
+1380,2025-06-19,NEET Dropper,Hybrid,4660.75,70.29,1,4.0
+1381,2025-06-19,Class 12 Boards,Offline Centre,20134.08,52.59,1,4.6
+1382,2025-06-19,Class 10 Boards,Live Online,21791.43,50.05,1,4.6
+1383,2025-06-19,Class 12 Boards,Recorded,19125.29,47.63,0,3.1
+1384,2025-06-19,NEET Dropper,Offline Centre,11094.57,26.6,0,3.4
+1385,2025-06-19,UPSC Foundation,Offline Centre,51750.0,110.0,1,5.0
+1386,2025-06-19,NEET Dropper,Live Online,20061.8,69.05,1,4.4
+1387,2025-06-19,UPSC Foundation,Live Online,39697.76,73.08,1,4.3
+1388,2025-06-20,NEET Dropper,Hybrid,10349.34,67.2,0,4.1
+1389,2025-06-20,Class 10 Boards,Hybrid,27900.09,56.17,1,5.0
+1390,2025-06-20,Class 12 Boards,Offline Centre,36666.14,79.11,1,5.0
+1391,2025-06-20,UPSC Foundation,Live Online,13746.28,49.89,1,3.7
+1392,2025-06-20,UPSC Foundation,Hybrid,40207.66,110.0,1,3.4
+1393,2025-06-21,Class 12 Boards,Live Online,44761.89,71.33,1,4.1
+1394,2025-06-21,NEET Dropper,Hybrid,30906.86,57.3,1,3.5
+1395,2025-06-21,Class 12 Boards,Offline Centre,27832.57,45.96,1,4.5
+1396,2025-06-21,Class 10 Boards,Offline Centre,23113.82,35.07,0,2.8
+1397,2025-06-21,NEET Dropper,Live Online,15447.19,51.46,1,3.8
+1398,2025-06-22,Class 10 Boards,Offline Centre,12042.6,77.15,0,3.8
+1399,2025-06-22,Class 10 Boards,Offline Centre,35495.24,60.45,0,5.0
+1400,2025-06-22,Class 12 Boards,Recorded,32107.61,61.07,0,2.9
+1401,2025-06-22,NEET Dropper,Live Online,5743.37,46.33,0,4.4
+1402,2025-06-22,NEET Dropper,Live Online,16134.92,82.98,1,3.9
+1403,2025-06-22,Class 12 Boards,Hybrid,14556.5,40.19,0,4.7
+1404,2025-06-22,Class 10 Boards,Offline Centre,30263.54,81.56,1,3.1
+1405,2025-06-22,JEE Main,Recorded,22387.85,76.13,1,4.9
+1406,2025-06-22,UPSC Foundation,Live Online,21352.01,55.38,0,3.9
+1407,2025-06-22,NEET Dropper,Recorded,24713.49,77.58,1,4.6
+1408,2025-06-22,UPSC Foundation,Live Online,37668.25,58.73,1,5.0
+1409,2025-06-22,Class 10 Boards,Recorded,35528.86,74.08,1,4.5
+1410,2025-06-22,Class 10 Boards,Live Online,26334.44,103.56,0,4.3
+1411,2025-06-22,Class 10 Boards,Offline Centre,24295.52,52.4,1,4.2
+1412,2025-06-22,JEE Main,Live Online,7781.78,70.66,1,4.0
+1413,2025-06-23,UPSC Foundation,Offline Centre,43541.45,73.13,0,4.2
+1414,2025-06-23,Class 10 Boards,Hybrid,15182.83,43.71,1,4.0
+1415,2025-06-23,Class 10 Boards,Hybrid,44005.15,61.32,1,4.6
+1416,2025-06-23,NEET Dropper,Hybrid,16799.05,67.44,1,4.3
+1417,2025-06-23,Class 12 Boards,Hybrid,34629.21,49.6,1,4.2
+1418,2025-06-23,Class 12 Boards,Live Online,22430.67,54.64,0,3.4
+1419,2025-06-23,Class 12 Boards,Live Online,15959.99,33.08,0,4.2
+1420,2025-06-24,Class 12 Boards,Hybrid,23682.23,55.82,0,4.1
+1421,2025-06-24,UPSC Foundation,Recorded,34440.07,56.39,1,4.8
+1422,2025-06-24,JEE Main,Live Online,17972.82,44.68,1,4.2
+1423,2025-06-24,Class 10 Boards,Live Online,35792.92,71.33,1,4.5
+1424,2025-06-24,Class 10 Boards,Live Online,26236.66,39.37,0,1.9
+1425,2025-06-24,JEE Main,Offline Centre,24559.67,76.34,1,4.2
+1426,2025-06-24,Class 12 Boards,Offline Centre,39962.96,85.15,1,4.3
+1427,2025-06-24,Class 10 Boards,Offline Centre,29901.11,76.26,1,4.3
+1428,2025-06-24,NEET Dropper,Hybrid,9911.18,55.66,1,4.0
+1429,2025-06-25,Class 12 Boards,Live Online,27804.88,41.76,1,4.7
+1430,2025-06-25,NEET Dropper,Offline Centre,32934.93,107.11,1,5.0
+1431,2025-06-25,UPSC Foundation,Hybrid,18391.01,51.87,1,4.3
+1432,2025-06-25,NEET Dropper,Hybrid,19222.92,42.33,1,3.8
+1433,2025-06-25,Class 12 Boards,Hybrid,29382.68,51.1,0,4.0
+1434,2025-06-25,NEET Dropper,Live Online,16649.47,68.36,0,3.5
+1435,2025-06-25,UPSC Foundation,Recorded,24242.38,51.59,1,4.8
+1436,2025-06-25,Class 10 Boards,Hybrid,24278.38,44.55,0,3.0
+1437,2025-06-25,JEE Main,Live Online,17076.33,68.97,1,5.0
+1438,2025-06-25,NEET Dropper,Offline Centre,17534.05,67.57,0,4.7
+1439,2025-06-25,Class 10 Boards,Hybrid,30006.14,50.44,0,4.0
+1440,2025-06-25,NEET Dropper,Hybrid,13939.24,53.07,1,4.2
+1441,2025-06-26,Class 10 Boards,Recorded,22560.98,43.93,0,2.2
+1442,2025-06-26,NEET Dropper,Live Online,12074.25,46.86,0,3.6
+1443,2025-06-26,NEET Dropper,Offline Centre,11269.04,36.04,0,3.5
+1444,2025-06-26,UPSC Foundation,Hybrid,28048.46,55.93,1,3.6
+1445,2025-06-26,NEET Dropper,Offline Centre,17986.23,49.26,1,4.3
+1446,2025-06-26,Class 10 Boards,Offline Centre,27896.84,62.58,1,4.0
+1447,2025-06-26,Class 10 Boards,Recorded,28771.28,92.37,1,4.3
+1448,2025-06-26,Class 10 Boards,Live Online,22749.31,49.95,0,2.4
+1449,2025-06-26,Class 12 Boards,Hybrid,34354.97,57.04,1,3.9
+1450,2025-06-26,UPSC Foundation,Recorded,43176.78,45.29,1,5.0
+1451,2025-06-27,JEE Main,Live Online,21549.69,71.45,1,4.6
+1452,2025-06-27,Class 10 Boards,Recorded,37350.4,75.53,1,3.6
+1453,2025-06-27,NEET Dropper,Hybrid,22580.05,83.56,1,3.3
+1454,2025-06-27,NEET Dropper,Live Online,17566.41,22.58,1,4.0
+1455,2025-06-27,Class 10 Boards,Offline Centre,31724.28,64.58,1,5.0
+1456,2025-06-27,Class 12 Boards,Offline Centre,25296.4,50.3,0,3.2
+1457,2025-06-27,Class 10 Boards,Offline Centre,28467.35,59.83,1,3.3
+1458,2025-06-27,Class 10 Boards,Recorded,18107.97,28.92,0,3.6
+1459,2025-06-27,NEET Dropper,Live Online,21281.03,51.17,1,4.1
+1460,2025-06-27,NEET Dropper,Hybrid,11999.31,60.88,1,4.8
+1461,2025-06-28,UPSC Foundation,Hybrid,29534.76,50.83,0,2.1
+1462,2025-06-28,Class 12 Boards,Live Online,32388.06,62.1,0,4.6
+1463,2025-06-28,Class 12 Boards,Hybrid,37907.78,69.23,1,3.3
+1464,2025-06-28,NEET Dropper,Offline Centre,26879.08,47.58,1,5.0
+1465,2025-06-28,UPSC Foundation,Offline Centre,49117.21,89.14,0,5.0
+1466,2025-06-28,UPSC Foundation,Hybrid,20885.91,27.51,1,2.4
+1467,2025-06-28,NEET Dropper,Offline Centre,15066.3,48.66,0,4.0
+1468,2025-06-28,NEET Dropper,Recorded,21057.5,54.84,1,4.3
+1469,2025-06-28,Class 12 Boards,Hybrid,23568.99,83.61,0,3.0
+1470,2025-06-29,NEET Dropper,Hybrid,19872.05,46.79,1,3.4
+1471,2025-06-29,JEE Main,Offline Centre,24154.6,49.64,0,3.7
+1472,2025-06-29,Class 12 Boards,Hybrid,29304.67,31.29,1,3.6
+1473,2025-06-29,JEE Main,Hybrid,26972.88,46.36,1,4.2
+1474,2025-06-29,Class 10 Boards,Live Online,43245.43,47.03,0,3.8
+1475,2025-06-29,NEET Dropper,Hybrid,16987.98,15.75,0,3.4
+1476,2025-06-30,NEET Dropper,Hybrid,13848.12,55.65,0,3.7
+1477,2025-06-30,JEE Main,Recorded,19793.08,61.03,1,4.4
+1478,2025-06-30,Class 12 Boards,Hybrid,23269.41,58.24,0,3.9
+1479,2025-06-30,NEET Dropper,Offline Centre,14196.42,29.31,1,4.7
+1480,2025-07-01,JEE Main,Recorded,18469.78,68.65,1,3.0
+1481,2025-07-01,Class 10 Boards,Hybrid,26532.13,107.61,0,4.2
+1482,2025-07-01,Class 12 Boards,Hybrid,51750.0,67.34,1,4.6
+1483,2025-07-01,NEET Dropper,Offline Centre,4415.99,37.29,0,3.5
+1484,2025-07-01,UPSC Foundation,Recorded,23957.64,70.39,0,3.5
+1485,2025-07-01,Class 10 Boards,Offline Centre,29975.04,56.79,0,4.5
+1486,2025-07-01,Class 10 Boards,Live Online,20419.98,64.3,1,3.4
+1487,2025-07-02,NEET Dropper,Hybrid,15854.08,50.16,0,2.4
+1488,2025-07-02,JEE Main,Live Online,16388.69,12.7,0,3.9
+1489,2025-07-02,Class 12 Boards,Hybrid,28380.63,80.99,0,3.6
+1490,2025-07-02,Class 10 Boards,Hybrid,21082.92,68.62,1,2.6
+1491,2025-07-02,UPSC Foundation,Live Online,25458.37,46.96,1,3.5
+1492,2025-07-02,NEET Dropper,Live Online,27671.81,39.86,1,3.7
+1493,2025-07-02,UPSC Foundation,Hybrid,30081.38,60.02,1,4.3
+1494,2025-07-02,NEET Dropper,Recorded,22321.77,62.36,0,4.3
+1495,2025-07-02,Class 12 Boards,Offline Centre,18926.92,41.75,0,4.1
+1496,2025-07-02,Class 12 Boards,Offline Centre,37566.63,97.68,0,4.6
+1497,2025-07-02,NEET Dropper,Hybrid,24859.4,76.95,0,4.6
+1498,2025-07-03,Class 10 Boards,Offline Centre,25996.93,50.81,0,3.5
+1499,2025-07-03,JEE Main,Recorded,29915.16,33.04,1,4.3
+1500,2025-07-03,UPSC Foundation,Hybrid,27288.86,45.62,0,5.0
+1501,2025-07-03,Class 10 Boards,Live Online,23792.05,34.26,0,3.5
+1502,2025-07-03,NEET Dropper,Hybrid,16467.2,60.78,0,3.2
+1503,2025-07-03,JEE Main,Offline Centre,25742.33,26.08,0,3.4
+1504,2025-07-03,Class 10 Boards,Live Online,9460.85,40.21,1,4.6
+1505,2025-07-03,NEET Dropper,Live Online,25130.15,66.56,1,4.1
+1506,2025-07-03,Class 12 Boards,Recorded,39644.6,42.88,1,4.1
+1507,2025-07-03,Class 10 Boards,Live Online,10343.83,62.29,1,4.1
+1508,2025-07-03,NEET Dropper,Hybrid,20717.52,52.61,1,4.0
+1509,2025-07-04,Class 10 Boards,Hybrid,17750.81,37.9,0,3.6
+1510,2025-07-04,NEET Dropper,Live Online,14246.96,73.49,0,4.1
+1511,2025-07-04,JEE Main,Live Online,18299.49,61.58,1,3.8
+1512,2025-07-04,Class 12 Boards,Offline Centre,32108.81,80.22,1,4.3
+1513,2025-07-04,Class 12 Boards,Live Online,41576.36,54.09,0,3.8
+1514,2025-07-04,NEET Dropper,Recorded,14578.84,48.41,0,3.6
+1515,2025-07-04,NEET Dropper,Recorded,13870.19,40.15,1,4.4
+1516,2025-07-05,JEE Main,Offline Centre,21998.52,60.93,1,3.0
+1517,2025-07-05,NEET Dropper,Recorded,27950.17,41.54,0,3.2
+1518,2025-07-05,Class 12 Boards,Recorded,26421.92,77.22,0,3.4
+1519,2025-07-06,Class 12 Boards,Offline Centre,16919.42,21.0,1,2.7
+1520,2025-07-06,Class 12 Boards,Recorded,20906.18,47.95,0,3.3
+1521,2025-07-06,NEET Dropper,Recorded,8419.06,26.4,1,4.2
+1522,2025-07-06,Class 12 Boards,Hybrid,22690.68,71.01,0,3.6
+1523,2025-07-06,NEET Dropper,Offline Centre,19317.22,61.72,1,4.0
+1524,2025-07-06,Class 12 Boards,Recorded,23559.04,38.75,0,3.4
+1525,2025-07-06,Class 12 Boards,Hybrid,37892.06,72.96,0,3.0
+1526,2025-07-06,UPSC Foundation,Hybrid,51750.0,73.2,0,4.2
+1527,2025-07-06,JEE Main,Live Online,15491.47,85.23,0,4.4
+1528,2025-07-06,Class 10 Boards,Recorded,9316.55,68.39,1,4.5
+1529,2025-07-07,JEE Main,Hybrid,27696.17,33.61,1,4.5
+1530,2025-07-07,NEET Dropper,Offline Centre,18027.57,82.0,0,4.3
+1531,2025-07-08,JEE Main,Recorded,22878.79,35.67,1,3.8
+1532,2025-07-08,JEE Main,Live Online,20457.02,59.18,1,5.0
+1533,2025-07-08,NEET Dropper,Offline Centre,10178.39,52.17,0,4.0
+1534,2025-07-09,NEET Dropper,Offline Centre,6463.29,33.11,1,3.6
+1535,2025-07-09,UPSC Foundation,Offline Centre,19430.35,57.5,1,4.7
+1536,2025-07-09,UPSC Foundation,Offline Centre,19979.73,49.95,0,2.9
+1537,2025-07-09,Class 12 Boards,Offline Centre,22971.77,42.75,1,5.0
+1538,2025-07-09,NEET Dropper,Live Online,18463.91,65.3,1,4.0
+1539,2025-07-09,NEET Dropper,Live Online,14964.84,72.12,1,4.3
+1540,2025-07-09,NEET Dropper,Recorded,8369.83,68.04,1,4.1
+1541,2025-07-09,UPSC Foundation,Hybrid,24800.28,69.39,1,4.3
+1542,2025-07-10,NEET Dropper,Recorded,16353.86,57.55,1,5.0
+1543,2025-07-10,Class 12 Boards,Offline Centre,32028.87,59.83,1,3.7
+1544,2025-07-10,UPSC Foundation,Hybrid,42198.76,96.05,1,4.4
+1545,2025-07-10,NEET Dropper,Live Online,19535.43,85.32,1,4.2
+1546,2025-07-10,Class 10 Boards,Hybrid,32323.9,56.79,0,4.5
+1547,2025-07-11,JEE Main,Offline Centre,5404.5,64.22,1,3.8
+1548,2025-07-11,JEE Main,Offline Centre,32615.71,57.71,1,3.5
+1549,2025-07-11,Class 10 Boards,Live Online,24583.88,49.41,1,5.0
+1550,2025-07-11,NEET Dropper,Live Online,15069.55,78.71,1,3.9
+1551,2025-07-11,Class 12 Boards,Recorded,25847.74,78.05,1,3.2
+1552,2025-07-11,UPSC Foundation,Recorded,34884.59,35.79,0,3.3
+1553,2025-07-11,NEET Dropper,Offline Centre,21231.34,62.17,1,3.5
+1554,2025-07-11,Class 10 Boards,Live Online,35106.68,79.25,0,2.9
+1555,2025-07-11,UPSC Foundation,Offline Centre,22206.56,51.4,1,3.5
+1556,2025-07-12,NEET Dropper,Live Online,8186.8,26.03,0,4.1
+1557,2025-07-12,Class 10 Boards,Hybrid,31273.1,90.01,0,3.2
+1558,2025-07-12,NEET Dropper,Live Online,20670.5,52.18,0,4.4
+1559,2025-07-12,Class 10 Boards,Recorded,20818.98,65.52,0,4.5
+1560,2025-07-12,Class 12 Boards,Offline Centre,51212.71,63.2,1,5.0
+1561,2025-07-12,Class 12 Boards,Offline Centre,32181.72,57.21,0,3.3
+1562,2025-07-12,Class 10 Boards,Recorded,11582.76,64.73,1,4.3
+1563,2025-07-12,NEET Dropper,Hybrid,10486.35,12.0,1,3.8
+1564,2025-07-12,NEET Dropper,Offline Centre,23632.32,75.69,1,3.9
+1565,2025-07-13,NEET Dropper,Offline Centre,19752.57,50.33,1,4.1
+1566,2025-07-13,Class 12 Boards,Recorded,14938.87,49.33,0,4.0
+1567,2025-07-13,JEE Main,Recorded,23966.68,66.25,1,3.5
+1568,2025-07-13,UPSC Foundation,Offline Centre,31113.99,92.98,1,4.6
+1569,2025-07-13,UPSC Foundation,Offline Centre,29093.67,70.03,1,3.6
+1570,2025-07-13,UPSC Foundation,Hybrid,27422.46,41.7,1,5.0
+1571,2025-07-13,UPSC Foundation,Offline Centre,24117.05,39.83,1,4.0
+1572,2025-07-13,NEET Dropper,Offline Centre,11108.06,50.86,1,3.8
+1573,2025-07-13,JEE Main,Live Online,24985.8,44.27,1,4.6
+1574,2025-07-13,UPSC Foundation,Hybrid,34908.67,79.63,0,4.6
+1575,2025-07-14,Class 10 Boards,Recorded,15422.12,38.16,1,3.2
+1576,2025-07-14,NEET Dropper,Recorded,11542.59,98.09,0,4.0
+1577,2025-07-14,NEET Dropper,Recorded,17289.92,18.29,1,3.0
+1578,2025-07-14,NEET Dropper,Live Online,17929.57,46.89,0,4.5
+1579,2025-07-14,NEET Dropper,Offline Centre,16886.92,54.98,1,3.8
+1580,2025-07-15,UPSC Foundation,Recorded,549.45,75.67,0,3.2
+1581,2025-07-15,NEET Dropper,Recorded,24446.75,75.19,1,4.1
+1582,2025-07-15,NEET Dropper,Hybrid,8759.07,64.6,1,5.0
+1583,2025-07-15,JEE Main,Live Online,22090.98,81.96,1,3.3
+1584,2025-07-15,UPSC Foundation,Offline Centre,34344.18,42.71,1,4.4
+1585,2025-07-15,NEET Dropper,Recorded,23343.72,72.74,0,3.4
+1586,2025-07-16,Class 10 Boards,Recorded,27540.79,62.59,0,3.7
+1587,2025-07-16,UPSC Foundation,Recorded,22861.28,27.93,1,3.1
+1588,2025-07-16,NEET Dropper,Hybrid,10856.15,56.73,1,3.5
+1589,2025-07-16,NEET Dropper,Hybrid,23179.54,30.52,1,3.8
+1590,2025-07-16,JEE Main,Offline Centre,39979.04,50.33,1,4.3
+1591,2025-07-16,JEE Main,Live Online,16627.16,26.49,0,3.3
+1592,2025-07-17,Class 12 Boards,Recorded,23568.88,43.73,1,5.0
+1593,2025-07-17,NEET Dropper,Recorded,14770.17,56.44,1,5.0
+1594,2025-07-17,UPSC Foundation,Live Online,19428.82,65.81,0,4.1
+1595,2025-07-17,NEET Dropper,Hybrid,17246.32,48.47,0,4.3
+1596,2025-07-17,JEE Main,Hybrid,15575.79,55.4,1,4.7
+1597,2025-07-17,Class 12 Boards,Recorded,46505.84,54.24,1,4.9
+1598,2025-07-17,Class 10 Boards,Offline Centre,28365.6,110.0,1,5.0
+1599,2025-07-17,UPSC Foundation,Hybrid,25599.76,58.63,0,3.5
+1600,2025-07-17,NEET Dropper,Hybrid,16739.14,51.78,1,2.9
+1601,2025-07-17,UPSC Foundation,Live Online,22220.37,88.47,0,4.9
+1602,2025-07-18,UPSC Foundation,Recorded,23626.77,34.33,1,5.0
+1603,2025-07-18,Class 10 Boards,Live Online,32372.22,63.08,1,4.3
+1604,2025-07-18,Class 10 Boards,Live Online,13072.32,108.07,1,5.0
+1605,2025-07-18,Class 12 Boards,Recorded,29443.94,83.7,1,4.2
+1606,2025-07-18,Class 10 Boards,Offline Centre,16402.68,78.14,1,3.7
+1607,2025-07-18,NEET Dropper,Hybrid,15408.48,27.28,0,5.0
+1608,2025-07-19,NEET Dropper,Recorded,15816.63,69.97,1,3.6
+1609,2025-07-19,UPSC Foundation,Hybrid,26282.81,42.58,1,3.8
+1610,2025-07-19,NEET Dropper,Recorded,10478.61,62.43,0,3.1
+1611,2025-07-19,NEET Dropper,Recorded,14920.72,72.66,1,4.3
+1612,2025-07-19,UPSC Foundation,Hybrid,46150.22,55.06,0,4.1
+1613,2025-07-19,Class 10 Boards,Offline Centre,11572.01,31.6,1,3.9
+1614,2025-07-19,UPSC Foundation,Recorded,36095.32,89.8,1,4.7
+1615,2025-07-19,Class 12 Boards,Recorded,48190.91,77.11,1,4.8
+1616,2025-07-19,UPSC Foundation,Recorded,41717.83,43.01,0,4.8
+1617,2025-07-20,Class 12 Boards,Offline Centre,24527.09,69.28,1,3.9
+1618,2025-07-20,UPSC Foundation,Hybrid,22661.71,52.23,0,3.5
+1619,2025-07-20,NEET Dropper,Recorded,6405.0,42.85,1,3.0
+1620,2025-07-20,UPSC Foundation,Recorded,43754.77,74.72,0,4.3
+1621,2025-07-20,NEET Dropper,Hybrid,16111.15,58.85,1,4.7
+1622,2025-07-20,NEET Dropper,Live Online,10799.64,48.18,0,4.4
+1623,2025-07-20,Class 12 Boards,Hybrid,9095.45,68.38,1,4.7
+1624,2025-07-21,Class 12 Boards,Offline Centre,14047.3,71.38,0,3.6
+1625,2025-07-21,Class 10 Boards,Recorded,28264.4,52.32,1,4.9
+1626,2025-07-21,JEE Main,Live Online,33236.41,68.06,0,3.2
+1627,2025-07-21,UPSC Foundation,Offline Centre,29842.25,74.77,1,4.5
+1628,2025-07-21,Class 10 Boards,Recorded,9964.17,62.5,1,3.6
+1629,2025-07-21,UPSC Foundation,Recorded,51750.0,110.0,1,3.9
+1630,2025-07-21,UPSC Foundation,Hybrid,24703.21,61.21,1,4.8
+1631,2025-07-21,UPSC Foundation,Offline Centre,37604.88,88.48,1,3.2
+1632,2025-07-22,NEET Dropper,Live Online,18943.55,83.25,1,4.5
+1633,2025-07-22,Class 12 Boards,Hybrid,27649.7,51.46,0,4.1
+1634,2025-07-22,NEET Dropper,Hybrid,23120.34,61.66,0,3.6
+1635,2025-07-22,UPSC Foundation,Hybrid,13725.23,62.86,0,3.3
+1636,2025-07-22,JEE Main,Live Online,20442.5,32.66,0,3.2
+1637,2025-07-22,NEET Dropper,Offline Centre,22111.84,21.96,0,4.0
+1638,2025-07-22,JEE Main,Hybrid,22538.78,44.8,1,4.0
+1639,2025-07-22,Class 12 Boards,Live Online,15825.25,82.55,0,3.9
+1640,2025-07-22,NEET Dropper,Live Online,22943.48,59.55,0,2.8
+1641,2025-07-22,NEET Dropper,Live Online,23624.25,59.86,0,4.0
+1642,2025-07-22,JEE Main,Live Online,14967.54,60.71,1,5.0
+1643,2025-07-22,Class 12 Boards,Recorded,40653.26,33.19,1,4.4
+1644,2025-07-23,JEE Main,Live Online,20515.48,58.97,1,4.5
+1645,2025-07-23,NEET Dropper,Live Online,12660.92,30.3,0,4.6
+1646,2025-07-23,NEET Dropper,Offline Centre,24556.35,70.73,0,3.7
+1647,2025-07-23,NEET Dropper,Live Online,22451.75,64.28,1,3.8
+1648,2025-07-23,NEET Dropper,Hybrid,19184.95,57.71,1,3.9
+1649,2025-07-23,NEET Dropper,Recorded,15601.4,51.11,1,4.2
+1650,2025-07-24,NEET Dropper,Hybrid,24044.4,57.61,1,4.0
+1651,2025-07-24,JEE Main,Recorded,22582.66,43.02,1,3.8
+1652,2025-07-24,NEET Dropper,Live Online,6003.44,45.22,1,4.0
+1653,2025-07-24,NEET Dropper,Live Online,23699.69,34.74,1,3.3
+1654,2025-07-24,Class 12 Boards,Live Online,7297.96,68.38,1,5.0
+1655,2025-07-25,NEET Dropper,Recorded,17368.94,51.89,1,3.7
+1656,2025-07-25,Class 10 Boards,Offline Centre,30121.88,100.1,0,4.1
+1657,2025-07-25,NEET Dropper,Live Online,2472.3,18.27,0,3.3
+1658,2025-07-25,NEET Dropper,Offline Centre,3247.34,74.62,1,5.0
+1659,2025-07-25,Class 12 Boards,Recorded,27206.61,63.75,0,4.1
+1660,2025-07-25,NEET Dropper,Recorded,14006.45,53.03,0,2.9
+1661,2025-07-25,Class 12 Boards,Live Online,32600.5,42.99,1,3.9
+1662,2025-07-25,Class 12 Boards,Recorded,27026.72,69.44,0,3.7
+1663,2025-07-25,UPSC Foundation,Offline Centre,19624.19,66.23,1,4.3
+1664,2025-07-26,JEE Main,Live Online,18228.23,58.89,0,3.5
+1665,2025-07-26,Class 10 Boards,Recorded,26669.41,84.62,0,3.5
+1666,2025-07-26,Class 10 Boards,Offline Centre,15657.23,47.88,1,4.5
+1667,2025-07-26,Class 10 Boards,Offline Centre,22933.31,79.01,1,4.6
+1668,2025-07-26,JEE Main,Hybrid,18357.88,56.85,1,3.5
+1669,2025-07-26,UPSC Foundation,Recorded,42852.64,25.14,1,4.5
+1670,2025-07-26,NEET Dropper,Offline Centre,19604.77,45.98,1,5.0
+1671,2025-07-28,Class 12 Boards,Offline Centre,39165.43,76.88,0,4.0
+1672,2025-07-28,UPSC Foundation,Live Online,32587.89,56.87,1,4.3
+1673,2025-07-28,Class 10 Boards,Hybrid,12959.62,12.0,1,4.7
+1674,2025-07-28,Class 10 Boards,Hybrid,23722.96,20.38,0,4.1
+1675,2025-07-28,Class 12 Boards,Hybrid,24856.8,30.89,0,4.3
+1676,2025-07-28,Class 12 Boards,Offline Centre,29548.93,82.73,1,5.0
+1677,2025-07-28,Class 10 Boards,Offline Centre,16902.43,81.4,1,3.7
+1678,2025-07-28,Class 12 Boards,Live Online,35034.42,66.59,1,3.9
+1679,2025-07-29,UPSC Foundation,Live Online,29120.37,58.82,1,4.9
+1680,2025-07-29,NEET Dropper,Offline Centre,19781.23,42.06,0,3.8
+1681,2025-07-29,Class 10 Boards,Live Online,11624.96,72.75,1,4.2
+1682,2025-07-29,UPSC Foundation,Offline Centre,36332.43,85.44,1,4.0
+1683,2025-07-29,NEET Dropper,Offline Centre,25665.22,71.86,0,3.3
+1684,2025-07-29,Class 10 Boards,Recorded,22824.14,36.71,0,4.5
+1685,2025-07-29,UPSC Foundation,Offline Centre,33382.56,57.2,1,3.1
+1686,2025-07-29,Class 12 Boards,Offline Centre,24765.94,77.09,1,3.7
+1687,2025-07-29,Class 10 Boards,Hybrid,38122.98,95.31,1,3.8
+1688,2025-07-29,Class 12 Boards,Hybrid,24376.75,36.63,1,4.4
+1689,2025-07-30,NEET Dropper,Hybrid,17854.85,89.01,1,5.0
+1690,2025-07-30,NEET Dropper,Live Online,16364.78,32.82,1,3.6
+1691,2025-07-30,Class 12 Boards,Offline Centre,34734.83,80.06,0,3.8
+1692,2025-07-30,Class 12 Boards,Recorded,32223.34,72.78,1,4.3
+1693,2025-07-30,UPSC Foundation,Offline Centre,51750.0,54.52,1,4.7
+1694,2025-07-30,UPSC Foundation,Recorded,24712.97,55.23,1,3.5
+1695,2025-07-30,Class 10 Boards,Offline Centre,13603.52,66.16,0,3.7
+1696,2025-07-30,NEET Dropper,Recorded,24662.21,27.06,1,4.6
+1697,2025-07-31,JEE Main,Offline Centre,16276.73,72.59,1,4.2
+1698,2025-07-31,NEET Dropper,Live Online,5394.18,41.41,1,3.8
+1699,2025-07-31,JEE Main,Recorded,22780.86,106.52,0,2.9
+1700,2025-07-31,NEET Dropper,Live Online,25668.96,41.0,0,4.2
+1701,2025-07-31,Class 10 Boards,Offline Centre,23134.48,64.93,0,2.5
+1702,2025-07-31,JEE Main,Offline Centre,25015.47,87.42,0,4.0
+1703,2025-07-31,JEE Main,Live Online,20562.09,43.84,0,4.1
+1704,2025-07-31,UPSC Foundation,Offline Centre,51750.0,95.48,1,3.8
+1705,2025-07-31,Class 12 Boards,Hybrid,34190.72,71.75,0,3.3
+1706,2025-08-01,UPSC Foundation,Live Online,10170.09,45.51,1,4.1
+1707,2025-08-01,Class 12 Boards,Recorded,23936.71,44.2,0,4.7
+1708,2025-08-01,Class 10 Boards,Hybrid,26379.07,53.86,1,3.6
+1709,2025-08-01,UPSC Foundation,Offline Centre,24783.14,93.2,1,4.1
+1710,2025-08-01,Class 12 Boards,Recorded,22545.92,63.9,1,2.9
+1711,2025-08-01,Class 10 Boards,Hybrid,24782.6,38.63,0,3.2
+1712,2025-08-01,Class 10 Boards,Recorded,25374.13,83.43,1,4.3
+1713,2025-08-01,Class 12 Boards,Recorded,43249.18,70.94,1,2.9
+1714,2025-08-02,UPSC Foundation,Live Online,50473.11,89.92,1,4.8
+1715,2025-08-02,Class 12 Boards,Live Online,27787.52,46.44,0,4.0
+1716,2025-08-02,Class 12 Boards,Offline Centre,29158.99,44.51,1,4.1
+1717,2025-08-02,JEE Main,Offline Centre,4547.71,39.78,0,4.5
+1718,2025-08-02,NEET Dropper,Live Online,27416.41,58.3,0,4.0
+1719,2025-08-02,Class 12 Boards,Offline Centre,27136.13,38.26,0,4.9
+1720,2025-08-02,Class 12 Boards,Offline Centre,43685.84,98.07,0,3.6
+1721,2025-08-02,UPSC Foundation,Offline Centre,50855.62,97.15,0,4.7
+1722,2025-08-02,NEET Dropper,Hybrid,19998.98,47.18,1,5.0
+1723,2025-08-02,NEET Dropper,Recorded,11268.46,39.58,1,3.7
+1724,2025-08-02,UPSC Foundation,Hybrid,29521.11,49.72,1,3.9
+1725,2025-08-02,Class 10 Boards,Hybrid,18865.6,68.88,0,4.1
+1726,2025-08-02,JEE Main,Offline Centre,13740.13,68.21,1,5.0
+1727,2025-08-02,Class 10 Boards,Hybrid,21723.02,64.05,0,4.1
+1728,2025-08-02,UPSC Foundation,Offline Centre,33296.98,60.69,1,3.8
+1729,2025-08-02,Class 10 Boards,Recorded,18033.18,22.77,1,4.5
+1730,2025-08-03,UPSC Foundation,Live Online,30706.93,62.55,1,4.8
+1731,2025-08-03,UPSC Foundation,Hybrid,29508.35,35.91,0,3.4
+1732,2025-08-03,NEET Dropper,Live Online,27371.8,25.94,0,3.8
+1733,2025-08-03,JEE Main,Live Online,27235.96,43.46,0,4.2
+1734,2025-08-03,Class 10 Boards,Live Online,22029.73,61.16,1,4.5
+1735,2025-08-03,UPSC Foundation,Live Online,23596.0,69.29,0,4.3
+1736,2025-08-03,NEET Dropper,Offline Centre,23042.31,42.44,0,4.2
+1737,2025-08-03,UPSC Foundation,Live Online,34638.01,80.78,1,4.4
+1738,2025-08-03,UPSC Foundation,Live Online,34297.94,64.79,0,3.3
+1739,2025-08-03,Class 10 Boards,Live Online,20814.72,82.53,1,4.0
+1740,2025-08-03,Class 12 Boards,Live Online,32382.58,91.86,1,4.2
+1741,2025-08-04,JEE Main,Offline Centre,26730.71,59.67,1,4.7
+1742,2025-08-04,Class 12 Boards,Live Online,19207.43,29.23,0,4.7
+1743,2025-08-04,NEET Dropper,Hybrid,14139.69,71.93,1,4.6
+1744,2025-08-04,NEET Dropper,Offline Centre,27218.31,76.86,0,3.7
+1745,2025-08-04,JEE Main,Hybrid,12137.09,48.16,1,4.6
+1746,2025-08-04,JEE Main,Recorded,23772.8,62.29,1,4.8
+1747,2025-08-05,UPSC Foundation,Hybrid,34619.49,72.37,0,3.8
+1748,2025-08-05,NEET Dropper,Hybrid,3238.07,84.1,1,3.0
+1749,2025-08-05,NEET Dropper,Hybrid,7102.22,35.25,1,4.7
+1750,2025-08-05,Class 12 Boards,Recorded,31965.28,43.89,1,4.5
+1751,2025-08-05,Class 10 Boards,Live Online,31403.69,34.84,0,3.0
+1752,2025-08-05,Class 10 Boards,Live Online,27822.16,71.11,1,3.9
+1753,2025-08-05,UPSC Foundation,Recorded,30150.23,70.35,1,3.3
+1754,2025-08-05,Class 10 Boards,Live Online,20769.48,30.77,1,4.6
+1755,2025-08-06,NEET Dropper,Offline Centre,15590.52,73.08,0,3.7
+1756,2025-08-06,Class 12 Boards,Recorded,25137.8,83.98,0,4.2
+1757,2025-08-06,NEET Dropper,Offline Centre,10163.8,39.65,1,3.4
+1758,2025-08-06,NEET Dropper,Recorded,23456.45,60.31,1,5.0
+1759,2025-08-06,UPSC Foundation,Hybrid,38747.03,46.14,0,4.3
+1760,2025-08-06,JEE Main,Live Online,19094.23,12.0,1,4.3
+1761,2025-08-06,JEE Main,Hybrid,22630.39,50.12,1,4.2
+1762,2025-08-06,NEET Dropper,Live Online,19774.76,62.73,0,3.8
+1763,2025-08-06,UPSC Foundation,Recorded,39062.67,57.97,1,5.0
+1764,2025-08-06,Class 12 Boards,Offline Centre,25411.57,61.46,0,5.0
+1765,2025-08-06,NEET Dropper,Offline Centre,25878.32,64.73,1,4.9
+1766,2025-08-06,UPSC Foundation,Hybrid,42669.7,72.02,1,5.0
+1767,2025-08-07,Class 12 Boards,Recorded,19666.53,69.31,0,4.5
+1768,2025-08-07,Class 10 Boards,Offline Centre,29697.78,65.56,1,3.8
+1769,2025-08-07,Class 10 Boards,Hybrid,43155.16,77.95,1,4.4
+1770,2025-08-07,JEE Main,Recorded,28831.26,52.12,1,4.0
+1771,2025-08-07,JEE Main,Offline Centre,21298.33,39.9,1,3.6
+1772,2025-08-08,JEE Main,Recorded,13469.59,53.15,1,3.1
+1773,2025-08-08,NEET Dropper,Live Online,12448.32,55.85,0,2.8
+1774,2025-08-08,JEE Main,Offline Centre,11390.94,42.14,1,3.5
+1775,2025-08-08,NEET Dropper,Recorded,17166.97,48.65,1,4.6
+1776,2025-08-08,Class 12 Boards,Recorded,38360.21,95.11,1,4.2
+1777,2025-08-08,NEET Dropper,Offline Centre,16441.46,80.55,1,3.8
+1778,2025-08-08,Class 10 Boards,Hybrid,21240.22,30.56,0,4.2
+1779,2025-08-09,Class 12 Boards,Recorded,25531.66,53.43,1,4.3
+1780,2025-08-09,Class 10 Boards,Offline Centre,29836.34,71.05,0,5.0
+1781,2025-08-09,NEET Dropper,Live Online,5704.46,58.49,0,4.2
+1782,2025-08-09,Class 12 Boards,Live Online,34084.3,46.79,1,3.7
+1783,2025-08-09,JEE Main,Live Online,15123.05,35.74,0,3.5
+1784,2025-08-09,Class 12 Boards,Recorded,25388.49,73.3,1,4.4
+1785,2025-08-09,NEET Dropper,Recorded,14772.64,86.24,1,4.0
+1786,2025-08-09,Class 12 Boards,Hybrid,11269.18,43.29,1,4.1
+1787,2025-08-09,NEET Dropper,Live Online,19421.67,66.61,1,4.3
+1788,2025-08-09,Class 12 Boards,Offline Centre,39160.21,48.03,0,3.6
+1789,2025-08-09,Class 12 Boards,Hybrid,24980.02,60.79,1,4.8
+1790,2025-08-10,Class 10 Boards,Hybrid,27518.19,85.98,0,3.5
+1791,2025-08-10,Class 12 Boards,Live Online,20403.61,39.78,1,3.5
+1792,2025-08-10,NEET Dropper,Live Online,21101.43,55.66,0,4.1
+1793,2025-08-10,JEE Main,Live Online,5265.39,51.98,1,5.0
+1794,2025-08-10,UPSC Foundation,Offline Centre,33302.55,83.77,1,4.9
+1795,2025-08-10,JEE Main,Live Online,25355.89,63.49,1,3.6
+1796,2025-08-11,JEE Main,Live Online,29980.69,97.87,0,3.2
+1797,2025-08-11,Class 10 Boards,Offline Centre,37734.14,80.04,1,5.0
+1798,2025-08-11,JEE Main,Live Online,18202.55,55.36,1,5.0
+1799,2025-08-11,Class 10 Boards,Offline Centre,16175.94,62.9,0,4.5
+1800,2025-08-11,NEET Dropper,Live Online,13351.75,20.98,0,3.2
+1801,2025-08-11,Class 12 Boards,Hybrid,44189.63,60.66,0,3.9
+1802,2025-08-11,NEET Dropper,Recorded,32796.65,33.88,1,4.1
+1803,2025-08-11,UPSC Foundation,Live Online,51750.0,92.73,0,4.6
+1804,2025-08-12,UPSC Foundation,Offline Centre,47179.13,74.24,1,4.2
+1805,2025-08-12,NEET Dropper,Live Online,17171.33,42.99,1,3.6
+1806,2025-08-12,JEE Main,Offline Centre,16307.6,41.55,1,4.6
+1807,2025-08-12,NEET Dropper,Recorded,13978.72,72.54,1,4.2
+1808,2025-08-12,Class 12 Boards,Hybrid,22748.04,33.13,0,4.1
+1809,2025-08-13,JEE Main,Live Online,11939.61,44.01,0,4.2
+1810,2025-08-13,JEE Main,Recorded,22467.81,52.55,1,3.8
+1811,2025-08-13,NEET Dropper,Offline Centre,7127.89,80.88,1,4.0
+1812,2025-08-13,UPSC Foundation,Hybrid,27320.52,85.61,0,3.9
+1813,2025-08-13,Class 10 Boards,Hybrid,31733.4,87.68,1,3.7
+1814,2025-08-13,JEE Main,Offline Centre,27107.92,52.74,1,4.3
+1815,2025-08-13,NEET Dropper,Hybrid,20790.5,71.75,0,3.9
+1816,2025-08-14,NEET Dropper,Hybrid,21221.58,51.65,1,4.4
+1817,2025-08-14,UPSC Foundation,Recorded,40269.2,80.58,1,5.0
+1818,2025-08-14,UPSC Foundation,Recorded,47938.71,81.74,1,3.5
+1819,2025-08-14,UPSC Foundation,Live Online,14775.44,55.43,0,4.9
+1820,2025-08-14,JEE Main,Recorded,25800.05,77.29,0,3.7
+1821,2025-08-15,JEE Main,Offline Centre,16283.32,38.99,0,2.7
+1822,2025-08-15,UPSC Foundation,Offline Centre,49986.44,76.57,1,3.8
+1823,2025-08-15,NEET Dropper,Live Online,17095.51,38.24,0,4.0
+1824,2025-08-15,NEET Dropper,Recorded,15904.43,59.28,0,3.6
+1825,2025-08-15,NEET Dropper,Offline Centre,29757.55,37.04,1,3.5
+1826,2025-08-16,JEE Main,Recorded,25386.49,89.11,0,3.8
+1827,2025-08-16,UPSC Foundation,Recorded,31112.98,46.04,1,4.1
+1828,2025-08-16,Class 12 Boards,Offline Centre,23226.57,69.39,0,5.0
+1829,2025-08-16,NEET Dropper,Offline Centre,23395.42,44.84,0,4.4
+1830,2025-08-16,Class 10 Boards,Hybrid,24480.94,27.72,1,3.4
+1831,2025-08-16,Class 10 Boards,Recorded,17743.63,39.86,1,4.0
+1832,2025-08-16,Class 10 Boards,Recorded,34432.13,76.33,1,3.6
+1833,2025-08-16,JEE Main,Offline Centre,22260.68,53.78,1,4.4
+1834,2025-08-16,NEET Dropper,Hybrid,21288.73,47.46,0,4.6
+1835,2025-08-17,JEE Main,Recorded,6985.77,59.76,1,4.1
+1836,2025-08-17,Class 12 Boards,Live Online,19205.77,75.41,1,3.3
+1837,2025-08-17,JEE Main,Offline Centre,27776.11,34.32,0,4.3
+1838,2025-08-17,Class 10 Boards,Live Online,20994.28,88.64,1,3.8
+1839,2025-08-17,UPSC Foundation,Offline Centre,5869.97,48.82,1,5.0
+1840,2025-08-17,JEE Main,Offline Centre,16559.44,95.16,0,3.7
+1841,2025-08-17,NEET Dropper,Hybrid,16620.05,67.73,0,3.1
+1842,2025-08-17,UPSC Foundation,Offline Centre,38656.34,100.34,1,4.4
+1843,2025-08-18,NEET Dropper,Offline Centre,19223.32,84.06,0,4.2
+1844,2025-08-18,Class 10 Boards,Hybrid,14607.13,71.92,0,2.8
+1845,2025-08-18,JEE Main,Hybrid,15828.0,57.15,1,3.9
+1846,2025-08-18,NEET Dropper,Live Online,15631.38,47.7,1,4.3
+1847,2025-08-19,Class 10 Boards,Live Online,15607.51,57.95,0,3.3
+1848,2025-08-19,NEET Dropper,Live Online,23163.33,63.4,0,4.5
+1849,2025-08-19,JEE Main,Live Online,30237.34,85.06,1,3.6
+1850,2025-08-19,Class 10 Boards,Offline Centre,36370.64,71.0,1,2.2
+1851,2025-08-19,NEET Dropper,Hybrid,27905.84,61.62,1,4.8
+1852,2025-08-19,Class 12 Boards,Recorded,35035.48,63.05,1,3.2
+1853,2025-08-19,UPSC Foundation,Hybrid,25236.03,77.04,0,3.9
+1854,2025-08-19,NEET Dropper,Live Online,11984.27,56.36,0,3.5
+1855,2025-08-19,JEE Main,Offline Centre,15386.63,67.92,0,4.7
+1856,2025-08-19,Class 10 Boards,Offline Centre,16637.53,45.66,1,4.1
+1857,2025-08-20,NEET Dropper,Offline Centre,14749.94,55.37,1,4.4
+1858,2025-08-20,Class 12 Boards,Hybrid,19651.14,75.75,1,2.9
+1859,2025-08-20,NEET Dropper,Recorded,21604.1,57.76,1,4.9
+1860,2025-08-20,NEET Dropper,Live Online,17051.06,52.39,0,5.0
+1861,2025-08-20,JEE Main,Hybrid,18853.67,28.33,1,2.7
+1862,2025-08-20,NEET Dropper,Offline Centre,24581.59,50.4,0,3.2
+1863,2025-08-20,NEET Dropper,Recorded,20321.21,51.31,0,2.6
+1864,2025-08-20,UPSC Foundation,Offline Centre,30184.3,52.83,1,3.5
+1865,2025-08-21,NEET Dropper,Offline Centre,13469.43,58.68,1,4.8
+1866,2025-08-21,Class 10 Boards,Offline Centre,27638.01,66.56,1,2.8
+1867,2025-08-21,NEET Dropper,Hybrid,18699.99,36.76,1,4.7
+1868,2025-08-21,NEET Dropper,Hybrid,17492.12,38.42,1,3.6
+1869,2025-08-21,Class 10 Boards,Recorded,28907.8,76.34,1,4.7
+1870,2025-08-22,Class 12 Boards,Hybrid,7360.55,72.31,1,4.4
+1871,2025-08-22,Class 10 Boards,Recorded,14093.86,60.02,1,3.2
+1872,2025-08-22,Class 10 Boards,Offline Centre,33783.96,84.63,1,4.1
+1873,2025-08-22,NEET Dropper,Hybrid,21534.67,41.92,1,4.6
+1874,2025-08-22,Class 12 Boards,Live Online,22836.01,57.39,1,4.4
+1875,2025-08-22,NEET Dropper,Hybrid,18350.97,48.64,0,2.9
+1876,2025-08-23,NEET Dropper,Hybrid,14217.83,45.24,0,4.4
+1877,2025-08-23,UPSC Foundation,Recorded,30426.64,46.8,1,4.9
+1878,2025-08-23,JEE Main,Live Online,19977.44,87.13,0,3.1
+1879,2025-08-23,Class 10 Boards,Hybrid,39880.38,65.32,0,4.1
+1880,2025-08-23,UPSC Foundation,Hybrid,30232.08,66.73,1,4.6
+1881,2025-08-23,NEET Dropper,Live Online,13830.03,56.69,0,5.0
+1882,2025-08-23,Class 12 Boards,Live Online,20434.2,61.31,0,2.8
+1883,2025-08-24,NEET Dropper,Recorded,15181.34,33.95,1,5.0
+1884,2025-08-24,Class 12 Boards,Offline Centre,39182.95,95.18,1,5.0
+1885,2025-08-24,UPSC Foundation,Offline Centre,51268.69,92.44,1,4.4
+1886,2025-08-25,NEET Dropper,Hybrid,23737.71,31.99,1,5.0
+1887,2025-08-25,JEE Main,Live Online,6495.72,63.89,1,3.2
+1888,2025-08-25,Class 12 Boards,Recorded,46497.87,54.56,0,3.5
+1889,2025-08-25,Class 10 Boards,Hybrid,29511.91,69.84,1,3.3
+1890,2025-08-25,NEET Dropper,Offline Centre,11182.12,49.21,1,4.0
+1891,2025-08-25,NEET Dropper,Offline Centre,16020.52,78.79,0,3.2
+1892,2025-08-25,Class 10 Boards,Recorded,26520.77,62.77,1,3.8
+1893,2025-08-25,Class 12 Boards,Hybrid,49866.19,35.85,1,3.8
+1894,2025-08-25,JEE Main,Hybrid,23038.41,14.83,1,3.7
+1895,2025-08-25,Class 12 Boards,Offline Centre,27800.68,81.37,1,5.0
+1896,2025-08-25,JEE Main,Offline Centre,18912.25,20.75,0,4.8
+1897,2025-08-25,Class 12 Boards,Offline Centre,22182.16,53.79,1,3.9
+1898,2025-08-25,NEET Dropper,Offline Centre,8684.38,93.99,1,2.6
+1899,2025-08-25,Class 10 Boards,Hybrid,26142.46,78.24,0,4.4
+1900,2025-08-26,UPSC Foundation,Recorded,47918.49,54.69,0,3.0
+1901,2025-08-26,Class 12 Boards,Hybrid,22422.24,74.11,0,4.3
+1902,2025-08-26,UPSC Foundation,Hybrid,11091.82,37.0,1,4.1
+1903,2025-08-27,JEE Main,Hybrid,26939.19,75.02,1,3.9
+1904,2025-08-27,NEET Dropper,Live Online,20058.2,47.96,1,3.4
+1905,2025-08-27,NEET Dropper,Offline Centre,16454.58,57.51,1,3.5
+1906,2025-08-27,Class 12 Boards,Hybrid,17102.54,24.55,1,5.0
+1907,2025-08-27,JEE Main,Hybrid,17014.61,59.62,1,4.4
+1908,2025-08-27,Class 12 Boards,Live Online,20519.39,49.98,0,4.9
+1909,2025-08-27,Class 12 Boards,Offline Centre,5040.42,63.65,1,3.2
+1910,2025-08-27,JEE Main,Offline Centre,29524.74,66.63,0,3.0
+1911,2025-08-27,Class 12 Boards,Offline Centre,26274.82,34.51,1,3.7
+1912,2025-08-27,UPSC Foundation,Live Online,28469.92,53.07,1,3.8
+1913,2025-08-27,JEE Main,Offline Centre,26199.23,69.92,0,4.6
+1914,2025-08-28,Class 10 Boards,Hybrid,15213.87,46.06,0,3.5
+1915,2025-08-28,Class 12 Boards,Offline Centre,23237.58,66.81,0,3.5
+1916,2025-08-28,NEET Dropper,Live Online,18216.46,67.73,0,4.6
+1917,2025-08-28,JEE Main,Recorded,5908.67,50.0,0,2.9
+1918,2025-08-28,Class 10 Boards,Offline Centre,29268.43,57.77,0,4.3
+1919,2025-08-28,JEE Main,Live Online,14233.89,57.68,1,3.5
+1920,2025-08-28,Class 12 Boards,Offline Centre,27111.19,35.27,1,4.0
+1921,2025-08-28,JEE Main,Recorded,13625.09,85.15,1,4.0
+1922,2025-08-28,UPSC Foundation,Live Online,51015.7,95.31,1,3.8
+1923,2025-08-28,NEET Dropper,Hybrid,21189.88,71.14,1,4.3
+1924,2025-08-28,Class 10 Boards,Live Online,25178.52,74.77,1,5.0
+1925,2025-08-28,UPSC Foundation,Hybrid,20163.27,42.18,1,4.6
+1926,2025-08-29,Class 10 Boards,Offline Centre,15746.65,83.85,1,4.5
+1927,2025-08-29,NEET Dropper,Recorded,19996.78,61.38,1,3.8
+1928,2025-08-29,NEET Dropper,Offline Centre,7221.94,54.23,1,4.1
+1929,2025-08-29,Class 12 Boards,Hybrid,549.45,45.51,1,4.2
+1930,2025-08-29,NEET Dropper,Hybrid,13988.01,71.46,1,2.8
+1931,2025-08-29,JEE Main,Hybrid,37550.9,76.29,0,4.7
+1932,2025-08-29,NEET Dropper,Offline Centre,25773.04,54.59,1,4.1
+1933,2025-08-30,Class 12 Boards,Live Online,34552.02,69.63,1,4.2
+1934,2025-08-30,Class 12 Boards,Recorded,27779.58,90.03,0,3.3
+1935,2025-08-30,Class 10 Boards,Live Online,20917.75,61.86,1,3.0
+1936,2025-08-30,NEET Dropper,Hybrid,20313.82,77.63,1,3.4
+1937,2025-08-30,NEET Dropper,Hybrid,19114.62,41.7,0,3.0
+1938,2025-08-30,JEE Main,Recorded,17878.97,53.6,0,4.5
+1939,2025-08-30,Class 10 Boards,Live Online,17915.11,50.37,0,3.8
+1940,2025-08-30,Class 10 Boards,Offline Centre,22796.27,22.73,0,3.6
+1941,2025-08-31,NEET Dropper,Offline Centre,14230.87,23.6,0,4.5
+1942,2025-08-31,UPSC Foundation,Hybrid,37414.67,60.12,1,4.4
+1943,2025-08-31,JEE Main,Hybrid,22503.98,64.85,1,4.7
+1944,2025-08-31,NEET Dropper,Recorded,15778.64,77.33,1,4.2
+1945,2025-08-31,UPSC Foundation,Hybrid,24266.51,37.35,1,3.8
+1946,2025-09-01,NEET Dropper,Hybrid,20765.94,81.15,1,4.8
+1947,2025-09-01,Class 10 Boards,Offline Centre,23130.88,65.64,1,3.7
+1948,2025-09-01,Class 10 Boards,Recorded,17320.79,52.23,1,3.9
+1949,2025-09-01,Class 12 Boards,Recorded,41438.7,67.0,0,4.3
+1950,2025-09-01,UPSC Foundation,Hybrid,8474.6,20.16,0,4.2
+1951,2025-09-01,NEET Dropper,Live Online,16927.26,54.79,1,3.4
+1952,2025-09-01,NEET Dropper,Hybrid,13290.17,42.77,1,4.5
+1953,2025-09-01,JEE Main,Hybrid,27133.87,99.75,1,5.0
+1954,2025-09-01,NEET Dropper,Live Online,27025.25,85.12,1,3.5
+1955,2025-09-01,JEE Main,Recorded,20882.13,68.67,1,4.5
+1956,2025-09-01,Class 12 Boards,Recorded,29247.89,78.07,1,5.0
+1957,2025-09-02,Class 12 Boards,Offline Centre,32008.68,65.47,1,5.0
+1958,2025-09-02,Class 10 Boards,Live Online,37345.14,108.65,1,4.7
+1959,2025-09-02,NEET Dropper,Live Online,11667.11,41.7,0,4.5
+1960,2025-09-02,Class 10 Boards,Live Online,31571.29,81.92,0,3.8
+1961,2025-09-02,Class 12 Boards,Offline Centre,25917.94,47.62,1,5.0
+1962,2025-09-02,UPSC Foundation,Hybrid,40543.59,79.78,1,4.6
+1963,2025-09-02,NEET Dropper,Live Online,19414.8,83.49,0,4.0
+1964,2025-09-02,Class 12 Boards,Live Online,36631.82,71.22,0,3.5
+1965,2025-09-02,Class 10 Boards,Live Online,31644.56,66.96,1,5.0
+1966,2025-09-02,Class 10 Boards,Live Online,31335.63,42.47,0,2.5
+1967,2025-09-02,JEE Main,Live Online,2438.17,31.19,1,4.1
+1968,2025-09-02,UPSC Foundation,Recorded,14666.74,55.41,0,3.7
+1969,2025-09-02,NEET Dropper,Hybrid,16747.73,33.84,0,4.6
+1970,2025-09-02,UPSC Foundation,Hybrid,27506.1,57.23,1,4.5
+1971,2025-09-02,UPSC Foundation,Recorded,37643.02,82.85,1,4.2
+1972,2025-09-03,NEET Dropper,Hybrid,8533.51,65.48,1,4.4
+1973,2025-09-03,UPSC Foundation,Recorded,39275.59,72.62,1,3.9
+1974,2025-09-03,NEET Dropper,Offline Centre,23555.67,41.07,0,2.9
+1975,2025-09-03,NEET Dropper,Hybrid,21487.41,68.38,1,3.9
+1976,2025-09-03,NEET Dropper,Recorded,9056.11,61.91,1,4.1
+1977,2025-09-03,Class 10 Boards,Offline Centre,20623.62,81.13,1,4.5
+1978,2025-09-03,Class 12 Boards,Live Online,31690.21,58.48,0,3.4
+1979,2025-09-03,Class 10 Boards,Recorded,36012.91,64.54,1,3.3
+1980,2025-09-03,NEET Dropper,Offline Centre,15872.03,75.63,0,3.8
+1981,2025-09-03,NEET Dropper,Recorded,21808.3,73.53,1,4.2
+1982,2025-09-03,NEET Dropper,Offline Centre,14431.09,54.68,1,4.0
+1983,2025-09-03,UPSC Foundation,Recorded,30276.36,61.92,0,4.0
+1984,2025-09-03,NEET Dropper,Offline Centre,16779.17,61.91,1,4.5
+1985,2025-09-03,UPSC Foundation,Hybrid,23548.18,89.59,0,4.6
+1986,2025-09-03,Class 12 Boards,Hybrid,19634.41,49.68,1,5.0
+1987,2025-09-04,UPSC Foundation,Offline Centre,29165.24,30.32,1,5.0
+1988,2025-09-04,JEE Main,Live Online,15544.83,18.71,0,4.1
+1989,2025-09-04,NEET Dropper,Live Online,21538.06,31.77,1,4.3
+1990,2025-09-04,Class 10 Boards,Live Online,23021.09,54.31,0,4.0
+1991,2025-09-04,UPSC Foundation,Hybrid,42403.83,69.83,0,3.5
+1992,2025-09-04,UPSC Foundation,Offline Centre,25691.13,40.6,0,4.1
+1993,2025-09-04,Class 12 Boards,Hybrid,29225.29,51.5,0,3.9
+1994,2025-09-05,Class 10 Boards,Offline Centre,14569.71,12.0,0,4.1
+1995,2025-09-05,Class 12 Boards,Hybrid,13478.49,61.16,1,5.0
+1996,2025-09-05,Class 10 Boards,Recorded,21037.3,39.73,0,4.4
+1997,2025-09-05,Class 12 Boards,Hybrid,17059.25,59.23,1,5.0
+1998,2025-09-06,UPSC Foundation,Hybrid,51750.0,97.73,0,4.0
+1999,2025-09-06,Class 10 Boards,Recorded,30129.09,51.29,1,4.1
+2000,2025-09-06,NEET Dropper,Offline Centre,16080.23,43.15,0,4.4
+2001,2025-09-06,UPSC Foundation,Hybrid,26028.63,79.16,1,3.6
+2002,2025-09-06,JEE Main,Live Online,20025.87,54.03,1,5.0
+2003,2025-09-06,JEE Main,Recorded,25136.54,33.62,0,2.9
+2004,2025-09-06,Class 10 Boards,Hybrid,18646.99,48.41,1,4.1
+2005,2025-09-06,NEET Dropper,Recorded,14578.09,23.41,1,4.5
+2006,2025-09-06,Class 10 Boards,Recorded,29497.63,55.08,1,4.1
+2007,2025-09-06,Class 10 Boards,Live Online,27733.48,48.48,1,5.0
+2008,2025-09-06,Class 10 Boards,Recorded,20215.84,57.32,1,5.0
+2009,2025-09-06,NEET Dropper,Hybrid,16274.94,55.06,1,4.6
+2010,2025-09-07,NEET Dropper,Recorded,23198.63,85.82,1,3.9
+2011,2025-09-07,NEET Dropper,Offline Centre,21029.54,32.09,0,4.1
+2012,2025-09-07,NEET Dropper,Offline Centre,13353.08,58.86,1,4.0
+2013,2025-09-07,UPSC Foundation,Live Online,37180.74,46.52,1,5.0
+2014,2025-09-07,NEET Dropper,Recorded,11850.22,31.37,0,3.8
+2015,2025-09-08,NEET Dropper,Live Online,14133.39,54.45,0,3.2
+2016,2025-09-08,Class 12 Boards,Live Online,27298.79,55.1,1,4.4
+2017,2025-09-08,Class 12 Boards,Hybrid,38296.8,55.51,1,3.6
+2018,2025-09-08,NEET Dropper,Recorded,549.45,43.34,1,3.5
+2019,2025-09-08,Class 12 Boards,Offline Centre,29716.25,68.34,1,3.9
+2020,2025-09-09,JEE Main,Recorded,22599.36,89.96,1,5.0
+2021,2025-09-09,JEE Main,Hybrid,23587.46,63.1,0,4.1
+2022,2025-09-09,UPSC Foundation,Recorded,28480.25,50.39,0,4.1
+2023,2025-09-09,NEET Dropper,Offline Centre,19388.75,32.32,0,3.7
+2024,2025-09-09,UPSC Foundation,Hybrid,48420.34,84.62,1,2.3
+2025,2025-09-09,NEET Dropper,Offline Centre,24286.32,54.81,0,3.7
+2026,2025-09-09,UPSC Foundation,Offline Centre,17938.1,39.17,0,4.1
+2027,2025-09-09,NEET Dropper,Live Online,10069.7,47.29,1,3.6
+2028,2025-09-09,Class 12 Boards,Live Online,13569.89,46.3,1,4.4
+2029,2025-09-09,JEE Main,Hybrid,27513.79,57.88,0,3.7
+2030,2025-09-10,NEET Dropper,Live Online,3984.6,45.62,1,3.0
+2031,2025-09-10,JEE Main,Recorded,37084.98,69.11,1,4.8
+2032,2025-09-10,NEET Dropper,Live Online,19318.69,58.31,0,3.9
+2033,2025-09-10,UPSC Foundation,Hybrid,26094.45,34.69,0,3.5
+2034,2025-09-10,JEE Main,Recorded,13106.96,64.24,1,4.5
+2035,2025-09-10,NEET Dropper,Recorded,17145.83,24.18,0,4.9
+2036,2025-09-10,UPSC Foundation,Hybrid,16562.6,34.54,0,3.3
+2037,2025-09-10,UPSC Foundation,Hybrid,30205.85,47.43,0,4.5
+2038,2025-09-10,Class 10 Boards,Offline Centre,29442.71,65.85,1,5.0
+2039,2025-09-11,NEET Dropper,Recorded,12798.6,60.12,0,3.0
+2040,2025-09-11,Class 10 Boards,Live Online,36596.18,51.37,0,3.8
+2041,2025-09-11,UPSC Foundation,Live Online,30793.05,68.55,0,3.5
+2042,2025-09-11,Class 12 Boards,Offline Centre,31049.24,69.02,1,3.9
+2043,2025-09-11,UPSC Foundation,Live Online,25952.3,66.1,1,5.0
+2044,2025-09-11,Class 12 Boards,Live Online,29129.17,43.91,1,4.3
+2045,2025-09-11,Class 12 Boards,Recorded,32615.1,56.16,1,2.9
+2046,2025-09-11,Class 12 Boards,Hybrid,27322.46,49.23,0,5.0
+2047,2025-09-12,JEE Main,Hybrid,6911.76,31.84,0,3.5
+2048,2025-09-12,Class 10 Boards,Offline Centre,19455.06,70.05,1,4.1
+2049,2025-09-12,NEET Dropper,Offline Centre,26174.9,25.67,1,3.0
+2050,2025-09-13,NEET Dropper,Recorded,10675.19,84.08,1,3.6
+2051,2025-09-13,Class 10 Boards,Live Online,31564.98,76.76,0,4.1
+2052,2025-09-13,Class 12 Boards,Hybrid,16961.63,76.01,1,4.5
+2053,2025-09-13,Class 12 Boards,Live Online,38767.83,40.0,1,3.4
+2054,2025-09-13,Class 10 Boards,Recorded,16474.34,56.6,1,3.7
+2055,2025-09-13,Class 10 Boards,Live Online,29699.93,79.28,1,4.1
+2056,2025-09-14,Class 10 Boards,Recorded,7146.36,52.66,0,4.7
+2057,2025-09-14,NEET Dropper,Offline Centre,11560.34,30.23,1,5.0
+2058,2025-09-14,Class 12 Boards,Offline Centre,20783.26,40.21,0,3.8
+2059,2025-09-14,Class 12 Boards,Recorded,25059.91,61.34,0,3.4
+2060,2025-09-14,Class 12 Boards,Hybrid,14810.4,66.86,1,4.2
+2061,2025-09-14,Class 12 Boards,Recorded,9355.47,43.07,0,2.8
+2062,2025-09-15,NEET Dropper,Hybrid,18835.99,64.28,1,4.6
+2063,2025-09-15,Class 10 Boards,Offline Centre,6446.76,84.73,1,4.7
+2064,2025-09-15,JEE Main,Hybrid,14713.75,61.72,1,4.6
+2065,2025-09-15,NEET Dropper,Offline Centre,20691.44,47.47,1,4.7
+2066,2025-09-15,NEET Dropper,Live Online,24786.0,58.89,0,3.4
+2067,2025-09-15,NEET Dropper,Offline Centre,5485.79,49.73,0,3.4
+2068,2025-09-15,Class 10 Boards,Live Online,30011.5,52.68,0,4.3
+2069,2025-09-16,UPSC Foundation,Hybrid,45510.19,62.16,1,3.1
+2070,2025-09-16,UPSC Foundation,Recorded,45072.33,60.01,0,4.4
+2071,2025-09-16,Class 10 Boards,Hybrid,29286.02,73.62,1,5.0
+2072,2025-09-16,Class 10 Boards,Live Online,34062.01,87.43,1,5.0
+2073,2025-09-17,JEE Main,Recorded,21743.19,69.25,1,3.6
+2074,2025-09-17,NEET Dropper,Hybrid,11666.83,72.36,0,3.2
+2075,2025-09-17,JEE Main,Recorded,25958.57,51.59,1,3.7
+2076,2025-09-17,Class 10 Boards,Recorded,17876.2,64.33,1,3.6
+2077,2025-09-17,Class 10 Boards,Live Online,29701.29,54.61,0,4.0
+2078,2025-09-17,UPSC Foundation,Offline Centre,31974.86,51.84,1,3.4
+2079,2025-09-18,Class 10 Boards,Recorded,22686.91,58.5,1,3.7
+2080,2025-09-18,NEET Dropper,Hybrid,15018.56,88.86,1,4.4
+2081,2025-09-18,NEET Dropper,Offline Centre,18945.14,22.65,1,5.0
+2082,2025-09-18,NEET Dropper,Hybrid,18154.61,75.91,0,4.2
+2083,2025-09-18,Class 12 Boards,Live Online,43709.97,89.57,1,4.1
+2084,2025-09-18,UPSC Foundation,Offline Centre,21156.4,34.07,1,4.4
+2085,2025-09-18,JEE Main,Hybrid,27546.72,20.71,0,3.3
+2086,2025-09-18,Class 12 Boards,Live Online,39308.99,44.77,1,4.1
+2087,2025-09-18,Class 12 Boards,Live Online,45819.99,66.12,0,4.2
+2088,2025-09-18,Class 12 Boards,Hybrid,23638.17,37.66,1,4.4
+2089,2025-09-18,NEET Dropper,Live Online,20306.31,48.8,0,4.9
+2090,2025-09-18,JEE Main,Hybrid,7916.7,51.46,1,3.8
+2091,2025-09-18,JEE Main,Recorded,21374.61,97.21,1,4.3
+2092,2025-09-18,Class 10 Boards,Offline Centre,40763.92,51.03,0,3.7
+2093,2025-09-19,NEET Dropper,Live Online,16113.35,48.18,0,4.1
+2094,2025-09-19,Class 10 Boards,Recorded,28462.32,61.08,1,4.3
+2095,2025-09-19,Class 12 Boards,Offline Centre,35128.03,74.66,1,5.0
+2096,2025-09-19,NEET Dropper,Hybrid,17288.53,60.69,1,4.1
+2097,2025-09-19,Class 10 Boards,Offline Centre,30273.19,55.41,0,2.3
+2098,2025-09-19,Class 12 Boards,Recorded,24272.26,77.18,1,4.8
+2099,2025-09-19,Class 10 Boards,Hybrid,10553.37,26.86,1,4.6
+2100,2025-09-19,NEET Dropper,Live Online,13761.62,59.73,1,3.8
+2101,2025-09-19,NEET Dropper,Hybrid,26973.14,74.86,0,3.5
+2102,2025-09-19,JEE Main,Recorded,13140.25,55.72,0,3.3
+2103,2025-09-19,Class 10 Boards,Recorded,20432.46,50.12,1,3.4
+2104,2025-09-20,UPSC Foundation,Offline Centre,39076.72,73.73,1,4.0
+2105,2025-09-20,JEE Main,Live Online,3526.21,45.78,1,3.7
+2106,2025-09-20,NEET Dropper,Recorded,19663.58,83.28,1,5.0
+2107,2025-09-20,NEET Dropper,Recorded,17623.51,40.88,1,2.5
+2108,2025-09-20,Class 10 Boards,Live Online,25439.9,47.72,0,3.7
+2109,2025-09-20,Class 10 Boards,Hybrid,32113.14,75.2,1,3.7
+2110,2025-09-20,Class 12 Boards,Recorded,31098.13,41.03,0,5.0
+2111,2025-09-20,Class 12 Boards,Recorded,27466.35,39.99,1,3.7
+2112,2025-09-20,Class 12 Boards,Recorded,29555.17,36.52,1,4.5
+2113,2025-09-21,Class 10 Boards,Offline Centre,22074.18,47.49,0,3.8
+2114,2025-09-21,JEE Main,Live Online,34902.09,59.43,1,3.9
+2115,2025-09-21,JEE Main,Recorded,15100.41,67.7,1,4.0
+2116,2025-09-21,Class 10 Boards,Offline Centre,16884.32,66.6,1,4.0
+2117,2025-09-21,UPSC Foundation,Hybrid,45166.57,61.49,1,4.8
+2118,2025-09-21,Class 10 Boards,Offline Centre,5543.46,77.57,1,4.4
+2119,2025-09-21,Class 10 Boards,Live Online,24887.48,38.65,1,4.5
+2120,2025-09-21,UPSC Foundation,Recorded,21342.85,35.65,1,4.5
+2121,2025-09-21,Class 10 Boards,Recorded,37206.6,66.7,1,4.1
+2122,2025-09-22,Class 12 Boards,Live Online,26705.78,51.1,0,5.0
+2123,2025-09-22,NEET Dropper,Hybrid,23038.89,80.53,1,3.6
+2124,2025-09-22,UPSC Foundation,Live Online,32715.49,83.75,1,3.8
+2125,2025-09-22,Class 12 Boards,Offline Centre,41160.13,55.99,1,4.0
+2126,2025-09-22,Class 10 Boards,Hybrid,33158.58,78.48,1,3.6
+2127,2025-09-22,NEET Dropper,Offline Centre,27366.57,73.66,1,4.6
+2128,2025-09-22,NEET Dropper,Offline Centre,14534.26,76.37,0,3.8
+2129,2025-09-22,NEET Dropper,Offline Centre,15076.84,62.71,1,4.4
+2130,2025-09-22,UPSC Foundation,Offline Centre,25550.9,64.73,0,4.3
+2131,2025-09-22,JEE Main,Recorded,14235.29,34.36,0,3.6
+2132,2025-09-22,UPSC Foundation,Offline Centre,26924.16,51.43,1,4.5
+2133,2025-09-22,JEE Main,Live Online,28684.57,65.43,0,2.1
+2134,2025-09-22,UPSC Foundation,Live Online,26604.45,58.43,0,4.3
+2135,2025-09-23,Class 12 Boards,Live Online,25773.08,67.16,1,4.4
+2136,2025-09-23,Class 10 Boards,Offline Centre,16810.52,74.96,0,4.4
+2137,2025-09-23,JEE Main,Offline Centre,36252.81,59.49,0,4.3
+2138,2025-09-23,JEE Main,Hybrid,20959.26,57.58,1,5.0
+2139,2025-09-23,NEET Dropper,Offline Centre,13294.55,56.59,1,3.8
+2140,2025-09-23,Class 10 Boards,Hybrid,29980.7,36.87,1,4.3
+2141,2025-09-24,Class 10 Boards,Hybrid,21779.35,49.26,1,3.3
+2142,2025-09-24,NEET Dropper,Recorded,23191.73,49.41,1,3.3
+2143,2025-09-24,UPSC Foundation,Offline Centre,48980.45,83.59,1,3.3
+2144,2025-09-24,Class 10 Boards,Recorded,34815.6,78.35,1,4.4
+2145,2025-09-24,Class 12 Boards,Hybrid,14197.34,65.45,1,5.0
+2146,2025-09-24,Class 12 Boards,Recorded,34216.14,55.29,1,4.2
+2147,2025-09-24,Class 12 Boards,Live Online,36386.07,48.21,0,2.5
+2148,2025-09-24,Class 12 Boards,Recorded,33309.41,61.59,1,4.7
+2149,2025-09-25,Class 10 Boards,Recorded,16322.35,70.09,0,5.0
+2150,2025-09-25,Class 10 Boards,Hybrid,27449.33,46.95,1,4.0
+2151,2025-09-25,NEET Dropper,Offline Centre,21900.48,56.24,0,4.6
+2152,2025-09-25,NEET Dropper,Hybrid,14864.1,38.4,1,4.7
+2153,2025-09-25,Class 10 Boards,Offline Centre,25364.4,52.53,0,4.3
+2154,2025-09-25,Class 10 Boards,Live Online,18451.07,59.63,1,3.3
+2155,2025-09-25,NEET Dropper,Recorded,17484.39,55.99,0,5.0
+2156,2025-09-25,NEET Dropper,Live Online,25154.63,63.07,1,3.2
+2157,2025-09-25,UPSC Foundation,Hybrid,40549.74,92.74,1,3.0
+2158,2025-09-25,UPSC Foundation,Recorded,20300.72,67.42,1,3.5
+2159,2025-09-25,JEE Main,Offline Centre,12843.69,33.74,1,4.5
+2160,2025-09-26,JEE Main,Recorded,16387.22,65.46,1,3.4
+2161,2025-09-26,Class 12 Boards,Live Online,32454.54,46.12,0,4.8
+2162,2025-09-26,UPSC Foundation,Hybrid,34133.83,71.6,1,4.2
+2163,2025-09-26,UPSC Foundation,Live Online,36496.25,63.85,1,4.2
+2164,2025-09-26,NEET Dropper,Hybrid,4202.06,47.25,0,3.6
+2165,2025-09-26,UPSC Foundation,Hybrid,23319.1,49.89,1,3.8
+2166,2025-09-26,NEET Dropper,Hybrid,22163.23,75.43,0,3.4
+2167,2025-09-26,NEET Dropper,Hybrid,7643.37,62.45,1,4.0
+2168,2025-09-27,UPSC Foundation,Recorded,6465.63,79.92,1,3.7
+2169,2025-09-27,NEET Dropper,Hybrid,16176.11,60.22,0,3.9
+2170,2025-09-27,NEET Dropper,Hybrid,12126.55,104.15,0,4.3
+2171,2025-09-27,JEE Main,Recorded,21630.22,39.16,1,4.9
+2172,2025-09-27,UPSC Foundation,Hybrid,31820.71,70.14,0,3.9
+2173,2025-09-27,UPSC Foundation,Offline Centre,18371.32,51.97,1,4.0
+2174,2025-09-27,JEE Main,Live Online,46450.85,62.32,0,3.9
+2175,2025-09-27,UPSC Foundation,Live Online,38987.91,86.03,1,4.2
+2176,2025-09-27,Class 10 Boards,Recorded,32134.66,70.42,0,3.7
+2177,2025-09-27,Class 10 Boards,Offline Centre,37883.41,96.91,0,3.4
+2178,2025-09-27,JEE Main,Live Online,23784.93,44.92,0,4.1
+2179,2025-09-28,UPSC Foundation,Recorded,24924.82,78.24,1,4.6
+2180,2025-09-28,Class 10 Boards,Live Online,25672.81,74.72,1,4.4
+2181,2025-09-28,Class 12 Boards,Recorded,12590.27,53.53,1,4.5
+2182,2025-09-28,JEE Main,Hybrid,14747.61,57.74,1,3.2
+2183,2025-09-28,NEET Dropper,Hybrid,15743.31,67.07,1,4.0
+2184,2025-09-28,JEE Main,Hybrid,29763.1,74.77,1,4.3
+2185,2025-09-28,NEET Dropper,Hybrid,31483.38,83.68,0,4.3
+2186,2025-09-28,NEET Dropper,Recorded,16766.05,57.79,1,3.5
+2187,2025-09-28,Class 10 Boards,Offline Centre,25280.95,47.45,1,3.1
+2188,2025-09-29,NEET Dropper,Recorded,8411.39,20.5,0,3.7
+2189,2025-09-29,UPSC Foundation,Recorded,17851.66,85.62,1,4.2
+2190,2025-09-29,NEET Dropper,Recorded,20100.02,32.76,0,3.6
+2191,2025-09-29,UPSC Foundation,Hybrid,24327.66,66.6,0,3.8
+2192,2025-09-29,UPSC Foundation,Recorded,27238.87,50.31,0,3.4
+2193,2025-09-29,Class 12 Boards,Hybrid,9452.24,50.73,1,4.3
+2194,2025-09-29,UPSC Foundation,Recorded,38269.67,48.22,1,3.6
+2195,2025-09-29,JEE Main,Hybrid,22846.61,85.35,1,4.1
+2196,2025-09-29,UPSC Foundation,Live Online,38405.61,80.02,0,3.6
+2197,2025-09-29,Class 12 Boards,Live Online,43582.62,63.97,0,4.8
+2198,2025-09-29,UPSC Foundation,Recorded,25763.66,51.74,0,3.3
+2199,2025-09-30,UPSC Foundation,Hybrid,29845.05,60.63,0,4.8
+2200,2025-09-30,Class 12 Boards,Hybrid,33969.13,60.16,1,4.4
+2201,2025-09-30,Class 12 Boards,Offline Centre,30124.25,69.8,1,3.9
+2202,2025-09-30,NEET Dropper,Live Online,17186.17,66.88,1,2.9
+2203,2025-09-30,JEE Main,Live Online,8170.36,37.97,1,5.0
+2204,2025-09-30,NEET Dropper,Live Online,25420.75,63.03,0,4.3
+2205,2025-09-30,JEE Main,Offline Centre,19755.66,46.73,0,4.7
+2206,2025-09-30,UPSC Foundation,Recorded,30940.06,63.19,1,4.3
+2207,2025-10-01,NEET Dropper,Hybrid,6974.63,49.32,1,3.1
+2208,2025-10-01,Class 10 Boards,Offline Centre,26728.59,63.77,1,4.3
+2209,2025-10-01,UPSC Foundation,Recorded,46938.96,102.11,1,4.7
+2210,2025-10-01,NEET Dropper,Hybrid,14675.23,58.8,0,4.8
+2211,2025-10-01,NEET Dropper,Recorded,9893.28,44.92,0,3.6
+2212,2025-10-01,UPSC Foundation,Offline Centre,46815.21,72.81,1,5.0
+2213,2025-10-01,Class 12 Boards,Hybrid,41053.23,88.91,0,4.0
+2214,2025-10-01,UPSC Foundation,Offline Centre,20043.37,60.34,1,4.7
+2215,2025-10-02,Class 10 Boards,Offline Centre,32412.7,68.46,0,3.5
+2216,2025-10-02,UPSC Foundation,Live Online,25516.97,72.77,1,5.0
+2217,2025-10-02,Class 12 Boards,Offline Centre,36966.28,63.84,1,4.1
+2218,2025-10-02,Class 10 Boards,Recorded,27162.39,57.39,0,3.7
+2219,2025-10-02,UPSC Foundation,Offline Centre,30696.01,41.46,1,3.1
+2220,2025-10-02,Class 12 Boards,Offline Centre,13676.93,54.46,0,3.6
+2221,2025-10-02,UPSC Foundation,Recorded,39850.97,53.55,1,5.0
+2222,2025-10-03,NEET Dropper,Hybrid,3584.75,65.86,1,5.0
+2223,2025-10-04,Class 12 Boards,Offline Centre,24468.41,56.84,1,4.7
+2224,2025-10-04,NEET Dropper,Live Online,4702.99,82.19,1,3.7
+2225,2025-10-04,Class 10 Boards,Live Online,17095.7,32.17,0,3.8
+2226,2025-10-04,Class 10 Boards,Recorded,19897.97,46.13,1,4.9
+2227,2025-10-04,NEET Dropper,Offline Centre,14132.81,32.6,1,4.8
+2228,2025-10-04,Class 12 Boards,Live Online,27646.21,72.18,0,4.4
+2229,2025-10-04,UPSC Foundation,Hybrid,23665.68,66.83,0,3.6
+2230,2025-10-05,NEET Dropper,Live Online,21999.97,78.39,1,5.0
+2231,2025-10-05,Class 12 Boards,Offline Centre,30889.31,59.75,0,3.9
+2232,2025-10-05,JEE Main,Hybrid,19848.65,84.77,0,4.3
+2233,2025-10-05,Class 12 Boards,Offline Centre,25637.24,40.32,0,4.5
+2234,2025-10-05,NEET Dropper,Offline Centre,17181.26,58.44,1,3.8
+2235,2025-10-05,Class 12 Boards,Live Online,42048.06,50.82,0,3.5
+2236,2025-10-05,Class 10 Boards,Live Online,28681.65,57.52,1,4.3
+2237,2025-10-05,JEE Main,Live Online,31786.53,58.61,0,4.1
+2238,2025-10-05,UPSC Foundation,Hybrid,26845.64,67.93,0,3.0
+2239,2025-10-06,NEET Dropper,Recorded,18421.23,57.45,1,4.1
+2240,2025-10-06,Class 12 Boards,Offline Centre,50454.12,58.86,0,3.5
+2241,2025-10-06,Class 10 Boards,Hybrid,28455.44,71.77,0,3.1
+2242,2025-10-06,NEET Dropper,Offline Centre,11609.69,40.71,0,4.7
+2243,2025-10-06,NEET Dropper,Hybrid,21870.4,22.15,1,4.0
+2244,2025-10-06,JEE Main,Live Online,8680.57,56.43,0,3.8
+2245,2025-10-06,Class 10 Boards,Hybrid,25084.27,31.49,0,4.7
+2246,2025-10-06,Class 12 Boards,Hybrid,29554.01,53.54,0,4.4
+2247,2025-10-06,Class 10 Boards,Hybrid,14483.61,56.65,0,4.5
+2248,2025-10-06,UPSC Foundation,Hybrid,23798.29,49.65,0,3.3
+2249,2025-10-06,Class 12 Boards,Hybrid,25658.36,94.28,0,2.8
+2250,2025-10-06,Class 12 Boards,Offline Centre,40484.14,59.06,1,4.7
+2251,2025-10-06,JEE Main,Offline Centre,29466.39,78.34,0,4.1
+2252,2025-10-06,NEET Dropper,Live Online,20042.67,63.03,1,3.0
+2253,2025-10-07,Class 12 Boards,Live Online,26483.25,57.81,1,3.5
+2254,2025-10-07,JEE Main,Offline Centre,11672.53,52.36,0,3.8
+2255,2025-10-07,Class 12 Boards,Recorded,7085.46,43.34,0,3.4
+2256,2025-10-07,NEET Dropper,Offline Centre,19966.06,73.43,0,4.2
+2257,2025-10-07,JEE Main,Recorded,23440.28,75.65,1,5.0
+2258,2025-10-07,Class 10 Boards,Live Online,36287.26,76.86,1,3.8
+2259,2025-10-07,NEET Dropper,Recorded,11707.16,62.3,1,4.2
+2260,2025-10-07,JEE Main,Recorded,20263.98,71.36,0,4.6
+2261,2025-10-07,UPSC Foundation,Offline Centre,28171.16,57.11,1,3.6
+2262,2025-10-07,UPSC Foundation,Hybrid,9693.16,63.94,1,4.5
+2263,2025-10-07,Class 12 Boards,Offline Centre,24429.93,50.01,0,3.9
+2264,2025-10-08,JEE Main,Offline Centre,17959.36,46.05,1,4.2
+2265,2025-10-08,NEET Dropper,Recorded,32034.56,57.1,1,4.2
+2266,2025-10-08,NEET Dropper,Recorded,8126.08,71.34,1,4.2
+2267,2025-10-08,JEE Main,Live Online,26178.06,87.57,0,2.6
+2268,2025-10-08,Class 12 Boards,Recorded,28339.17,69.91,1,4.8
+2269,2025-10-08,JEE Main,Offline Centre,9626.08,71.76,1,4.4
+2270,2025-10-08,NEET Dropper,Hybrid,15999.39,34.86,0,3.3
+2271,2025-10-08,Class 12 Boards,Live Online,30354.44,101.17,1,4.1
+2272,2025-10-08,UPSC Foundation,Offline Centre,11436.89,28.91,0,3.4
+2273,2025-10-09,JEE Main,Offline Centre,14625.59,32.0,0,3.0
+2274,2025-10-09,NEET Dropper,Hybrid,12104.64,52.28,1,4.0
+2275,2025-10-09,Class 10 Boards,Hybrid,34861.67,62.53,1,4.0
+2276,2025-10-09,JEE Main,Recorded,35086.08,71.6,0,3.7
+2277,2025-10-09,Class 12 Boards,Recorded,6883.95,58.26,0,3.7
+2278,2025-10-09,Class 12 Boards,Recorded,11800.27,68.98,0,3.2
+2279,2025-10-10,Class 12 Boards,Recorded,32683.94,98.7,0,4.5
+2280,2025-10-10,Class 10 Boards,Hybrid,30966.5,60.21,0,4.8
+2281,2025-10-10,NEET Dropper,Hybrid,9799.11,71.36,1,3.1
+2282,2025-10-11,UPSC Foundation,Hybrid,36957.91,93.0,1,4.0
+2283,2025-10-11,UPSC Foundation,Offline Centre,27147.8,68.37,1,4.2
+2284,2025-10-11,UPSC Foundation,Offline Centre,16396.66,48.98,1,5.0
+2285,2025-10-11,NEET Dropper,Live Online,18095.02,91.75,1,3.3
+2286,2025-10-11,UPSC Foundation,Offline Centre,42311.48,69.9,1,4.8
+2287,2025-10-11,JEE Main,Hybrid,21921.44,54.89,1,4.7
+2288,2025-10-11,Class 12 Boards,Hybrid,21889.12,23.81,1,3.4
+2289,2025-10-11,NEET Dropper,Live Online,20858.08,73.73,1,4.9
+2290,2025-10-11,JEE Main,Hybrid,24259.81,51.93,0,3.6
+2291,2025-10-12,UPSC Foundation,Recorded,23879.57,65.69,0,2.7
+2292,2025-10-12,NEET Dropper,Offline Centre,19690.56,38.49,1,4.7
+2293,2025-10-12,JEE Main,Recorded,12040.16,56.1,1,4.5
+2294,2025-10-12,Class 12 Boards,Offline Centre,35094.94,85.56,1,4.1
+2295,2025-10-12,NEET Dropper,Hybrid,22783.93,50.32,1,4.3
+2296,2025-10-12,UPSC Foundation,Hybrid,51750.0,81.24,1,4.5
+2297,2025-10-12,Class 10 Boards,Hybrid,22225.62,75.72,0,4.4
+2298,2025-10-12,Class 12 Boards,Hybrid,16162.58,85.76,1,4.0
+2299,2025-10-13,NEET Dropper,Recorded,21855.99,52.6,1,4.0
+2300,2025-10-13,Class 12 Boards,Hybrid,30971.91,76.73,0,4.2
+2301,2025-10-13,NEET Dropper,Hybrid,20921.14,37.11,1,4.4
+2302,2025-10-13,NEET Dropper,Offline Centre,19164.27,54.15,1,3.6
+2303,2025-10-13,Class 12 Boards,Offline Centre,11289.68,87.61,0,4.1
+2304,2025-10-13,JEE Main,Hybrid,16692.68,57.57,1,4.4
+2305,2025-10-13,Class 12 Boards,Live Online,29350.36,68.91,0,5.0
+2306,2025-10-13,JEE Main,Offline Centre,43588.22,78.17,0,4.7
+2307,2025-10-14,Class 10 Boards,Live Online,19859.09,69.49,1,3.7
+2308,2025-10-14,JEE Main,Live Online,22678.62,57.33,1,4.6
+2309,2025-10-14,UPSC Foundation,Hybrid,23414.12,109.58,1,4.3
+2310,2025-10-15,NEET Dropper,Offline Centre,21909.86,91.48,0,4.7
+2311,2025-10-15,Class 10 Boards,Hybrid,15957.99,45.99,1,4.8
+2312,2025-10-15,NEET Dropper,Live Online,14526.33,50.53,0,3.8
+2313,2025-10-15,NEET Dropper,Live Online,10785.86,49.3,1,3.6
+2314,2025-10-15,UPSC Foundation,Hybrid,36782.94,44.81,0,3.7
+2315,2025-10-15,Class 12 Boards,Recorded,28722.38,46.68,0,4.8
+2316,2025-10-15,Class 12 Boards,Recorded,17822.38,75.8,0,3.5
+2317,2025-10-15,UPSC Foundation,Recorded,13369.61,64.56,1,4.1
+2318,2025-10-15,Class 12 Boards,Recorded,13289.91,30.69,0,4.1
+2319,2025-10-16,JEE Main,Recorded,24415.16,80.17,1,4.6
+2320,2025-10-16,JEE Main,Offline Centre,19577.16,85.52,0,4.1
+2321,2025-10-16,Class 10 Boards,Offline Centre,29161.25,61.03,1,2.8
+2322,2025-10-16,Class 10 Boards,Offline Centre,23405.09,75.24,0,3.4
+2323,2025-10-16,NEET Dropper,Hybrid,15726.94,78.9,1,5.0
+2324,2025-10-16,Class 10 Boards,Hybrid,22163.0,69.28,0,3.5
+2325,2025-10-16,JEE Main,Recorded,22709.01,43.35,0,3.9
+2326,2025-10-17,Class 10 Boards,Recorded,38367.52,87.92,1,3.6
+2327,2025-10-17,JEE Main,Live Online,10080.97,80.65,1,3.9
+2328,2025-10-17,NEET Dropper,Recorded,13583.04,44.82,1,3.7
+2329,2025-10-17,UPSC Foundation,Recorded,31642.01,79.42,1,4.0
+2330,2025-10-17,NEET Dropper,Recorded,14957.77,59.31,1,4.2
+2331,2025-10-17,JEE Main,Hybrid,27062.85,36.71,1,4.0
+2332,2025-10-17,JEE Main,Hybrid,9405.03,73.17,0,3.6
+2333,2025-10-17,UPSC Foundation,Recorded,30638.33,47.1,1,3.9
+2334,2025-10-18,Class 10 Boards,Recorded,32542.54,76.6,1,4.8
+2335,2025-10-18,Class 12 Boards,Offline Centre,38645.87,19.33,0,4.7
+2336,2025-10-18,UPSC Foundation,Offline Centre,39620.48,70.57,1,5.0
+2337,2025-10-18,NEET Dropper,Recorded,10778.01,28.64,1,3.8
+2338,2025-10-18,Class 12 Boards,Live Online,27608.68,57.14,0,4.3
+2339,2025-10-18,JEE Main,Hybrid,16263.02,81.21,1,4.8
+2340,2025-10-18,UPSC Foundation,Live Online,41429.02,61.4,1,4.1
+2341,2025-10-18,NEET Dropper,Live Online,13074.21,72.21,0,3.9
+2342,2025-10-18,NEET Dropper,Hybrid,10018.51,63.88,1,4.6
+2343,2025-10-18,Class 12 Boards,Offline Centre,26786.89,87.31,1,4.2
+2344,2025-10-18,UPSC Foundation,Recorded,13314.18,43.62,1,4.4
+2345,2025-10-18,UPSC Foundation,Offline Centre,33704.91,72.16,1,4.2
+2346,2025-10-19,NEET Dropper,Live Online,16236.56,64.65,1,4.8
+2347,2025-10-19,Class 12 Boards,Hybrid,26260.38,93.89,0,3.4
+2348,2025-10-19,NEET Dropper,Hybrid,23691.15,66.92,0,4.1
+2349,2025-10-19,JEE Main,Hybrid,10425.81,46.99,0,4.0
+2350,2025-10-19,Class 10 Boards,Offline Centre,35069.3,81.47,1,4.4
+2351,2025-10-19,Class 12 Boards,Live Online,17182.53,48.14,0,4.6
+2352,2025-10-19,Class 12 Boards,Recorded,42741.79,78.38,1,4.4
+2353,2025-10-19,UPSC Foundation,Recorded,37255.23,94.08,0,3.6
+2354,2025-10-20,NEET Dropper,Offline Centre,15758.86,36.13,0,4.5
+2355,2025-10-20,Class 10 Boards,Offline Centre,17770.98,59.53,1,4.4
+2356,2025-10-20,Class 10 Boards,Live Online,16599.82,54.34,1,4.9
+2357,2025-10-20,UPSC Foundation,Recorded,32653.46,56.45,1,3.2
+2358,2025-10-20,Class 12 Boards,Hybrid,25332.36,35.64,0,2.9
+2359,2025-10-20,NEET Dropper,Live Online,11500.85,39.45,0,4.9
+2360,2025-10-20,Class 10 Boards,Recorded,28994.87,66.93,0,4.3
+2361,2025-10-20,JEE Main,Live Online,11635.2,69.26,0,3.5
+2362,2025-10-21,Class 12 Boards,Hybrid,28057.82,73.65,1,4.0
+2363,2025-10-21,UPSC Foundation,Offline Centre,28851.05,57.66,0,3.5
+2364,2025-10-21,Class 10 Boards,Recorded,36410.19,95.54,1,5.0
+2365,2025-10-21,JEE Main,Offline Centre,14782.69,72.08,1,4.0
+2366,2025-10-21,Class 12 Boards,Hybrid,19634.01,40.49,0,3.3
+2367,2025-10-21,Class 10 Boards,Live Online,30023.99,80.45,1,5.0
+2368,2025-10-21,Class 12 Boards,Recorded,35567.49,43.11,1,5.0
+2369,2025-10-21,Class 12 Boards,Hybrid,16050.21,46.04,1,4.9
+2370,2025-10-21,JEE Main,Hybrid,9950.46,58.57,0,3.8
+2371,2025-10-21,JEE Main,Live Online,15169.1,31.12,1,5.0
+2372,2025-10-21,NEET Dropper,Hybrid,6186.22,49.47,1,4.1
+2373,2025-10-21,Class 10 Boards,Hybrid,28631.41,79.59,1,4.7
+2374,2025-10-22,JEE Main,Hybrid,23029.34,25.99,0,3.7
+2375,2025-10-22,NEET Dropper,Recorded,19019.24,39.28,0,4.7
+2376,2025-10-22,Class 12 Boards,Hybrid,12474.05,56.26,0,3.8
+2377,2025-10-22,Class 10 Boards,Recorded,16164.5,21.38,1,5.0
+2378,2025-10-22,NEET Dropper,Live Online,24331.06,86.53,0,4.4
+2379,2025-10-22,UPSC Foundation,Offline Centre,20526.41,65.57,0,3.4
+2380,2025-10-23,NEET Dropper,Hybrid,28516.25,73.06,1,4.3
+2381,2025-10-23,NEET Dropper,Live Online,20080.84,62.78,1,3.4
+2382,2025-10-23,Class 10 Boards,Recorded,30920.95,61.15,1,3.8
+2383,2025-10-23,UPSC Foundation,Offline Centre,43033.23,110.0,1,4.3
+2384,2025-10-23,UPSC Foundation,Offline Centre,39347.08,87.63,0,3.7
+2385,2025-10-24,Class 10 Boards,Recorded,25328.26,105.47,1,4.1
+2386,2025-10-24,JEE Main,Recorded,19926.82,86.83,1,4.6
+2387,2025-10-24,UPSC Foundation,Hybrid,32712.31,53.36,1,4.6
+2388,2025-10-24,Class 10 Boards,Recorded,36158.39,109.18,0,3.8
+2389,2025-10-24,UPSC Foundation,Recorded,31358.75,75.51,1,5.0
+2390,2025-10-24,NEET Dropper,Offline Centre,24844.45,48.63,1,3.0
+2391,2025-10-24,JEE Main,Offline Centre,32162.16,89.85,0,4.0
+2392,2025-10-25,Class 12 Boards,Live Online,27172.14,50.48,0,3.9
+2393,2025-10-25,NEET Dropper,Recorded,12232.11,47.92,1,4.2
+2394,2025-10-25,NEET Dropper,Live Online,2878.26,33.98,0,3.6
+2395,2025-10-25,UPSC Foundation,Recorded,15596.98,59.48,0,4.5
+2396,2025-10-25,Class 12 Boards,Recorded,27614.24,81.87,0,4.6
+2397,2025-10-26,JEE Main,Offline Centre,17920.15,59.73,1,4.7
+2398,2025-10-26,Class 12 Boards,Live Online,33095.34,61.41,1,4.2
+2399,2025-10-26,Class 10 Boards,Offline Centre,16494.62,69.47,0,3.8
+2400,2025-10-26,NEET Dropper,Hybrid,27641.96,56.4,1,3.8
+2401,2025-10-26,NEET Dropper,Offline Centre,23358.84,48.33,0,4.5
+2402,2025-10-26,Class 12 Boards,Live Online,27362.13,105.36,0,3.8
+2403,2025-10-27,Class 10 Boards,Live Online,16194.74,66.86,1,5.0
+2404,2025-10-27,Class 10 Boards,Recorded,21859.09,73.2,0,5.0
+2405,2025-10-27,NEET Dropper,Offline Centre,29201.64,57.57,0,3.3
+2406,2025-10-27,Class 10 Boards,Recorded,29052.1,33.27,1,4.9
+2407,2025-10-28,JEE Main,Offline Centre,25009.13,59.27,1,3.9
+2408,2025-10-28,NEET Dropper,Recorded,13125.03,49.93,0,3.5
+2409,2025-10-28,JEE Main,Hybrid,13365.26,43.6,1,4.7
+2410,2025-10-28,Class 10 Boards,Hybrid,25940.18,72.54,1,5.0
+2411,2025-10-28,NEET Dropper,Hybrid,22562.76,53.34,1,4.8
+2412,2025-10-28,JEE Main,Recorded,23545.91,60.65,1,4.1
+2413,2025-10-28,Class 10 Boards,Hybrid,34049.23,102.33,1,3.1
+2414,2025-10-28,NEET Dropper,Live Online,12827.0,86.95,1,3.4
+2415,2025-10-28,Class 12 Boards,Hybrid,41320.43,79.04,1,3.9
+2416,2025-10-29,NEET Dropper,Hybrid,12567.24,48.72,1,4.5
+2417,2025-10-29,UPSC Foundation,Live Online,25274.73,71.56,1,3.9
+2418,2025-10-29,Class 12 Boards,Hybrid,40571.63,43.65,0,4.5
+2419,2025-10-29,Class 10 Boards,Recorded,8988.19,12.0,0,3.8
+2420,2025-10-29,Class 12 Boards,Offline Centre,31046.76,43.99,1,4.2
+2421,2025-10-29,Class 12 Boards,Live Online,25819.97,43.95,1,3.8
+2422,2025-10-29,Class 10 Boards,Hybrid,15924.0,73.6,0,3.7
+2423,2025-10-29,Class 10 Boards,Hybrid,35452.28,95.24,0,4.0
+2424,2025-10-29,NEET Dropper,Recorded,2399.8,16.0,1,3.9
+2425,2025-10-30,NEET Dropper,Recorded,10390.91,50.98,1,4.6
+2426,2025-10-30,Class 10 Boards,Live Online,36096.83,54.39,0,4.8
+2427,2025-10-30,Class 12 Boards,Live Online,23929.73,80.11,0,3.9
+2428,2025-10-30,JEE Main,Offline Centre,24460.7,52.66,1,3.1
+2429,2025-10-30,Class 12 Boards,Recorded,18971.28,38.91,1,4.6
+2430,2025-10-30,JEE Main,Live Online,21243.21,67.5,0,2.3
+2431,2025-10-30,Class 10 Boards,Offline Centre,29347.62,53.52,0,3.6
+2432,2025-10-30,UPSC Foundation,Hybrid,37315.82,73.99,1,4.9
+2433,2025-10-31,UPSC Foundation,Recorded,42419.41,77.17,1,4.9
+2434,2025-10-31,Class 12 Boards,Offline Centre,41404.04,53.77,1,3.6
+2435,2025-10-31,Class 10 Boards,Recorded,32546.52,81.26,0,3.1
+2436,2025-10-31,NEET Dropper,Recorded,20893.17,44.41,1,3.6
+2437,2025-10-31,UPSC Foundation,Offline Centre,28066.96,79.67,1,4.6
+2438,2025-10-31,UPSC Foundation,Offline Centre,24387.73,61.52,1,3.7
+2439,2025-11-01,Class 12 Boards,Recorded,18935.34,26.66,0,2.9
+2440,2025-11-01,JEE Main,Live Online,19801.97,47.12,1,2.7
+2441,2025-11-01,Class 10 Boards,Recorded,19887.66,44.97,0,3.1
+2442,2025-11-01,NEET Dropper,Hybrid,21975.86,81.35,1,4.1
+2443,2025-11-01,Class 10 Boards,Hybrid,22372.73,63.46,1,5.0
+2444,2025-11-01,JEE Main,Recorded,13646.01,66.04,1,4.4
+2445,2025-11-01,Class 10 Boards,Live Online,21843.95,56.81,1,4.4
+2446,2025-11-01,Class 10 Boards,Offline Centre,16934.74,74.19,1,4.3
+2447,2025-11-02,Class 10 Boards,Recorded,33553.61,79.15,1,4.0
+2448,2025-11-02,NEET Dropper,Hybrid,6530.36,72.86,1,5.0
+2449,2025-11-02,Class 12 Boards,Offline Centre,27277.16,74.55,1,4.9
+2450,2025-11-03,JEE Main,Live Online,25157.03,75.52,1,3.5
+2451,2025-11-03,JEE Main,Offline Centre,25157.78,64.24,1,5.0
+2452,2025-11-04,UPSC Foundation,Hybrid,35427.91,49.5,1,4.4
+2453,2025-11-04,NEET Dropper,Recorded,16736.83,69.98,0,4.4
+2454,2025-11-04,JEE Main,Hybrid,17812.03,39.9,0,4.6
+2455,2025-11-05,JEE Main,Live Online,1791.53,50.65,1,3.8
+2456,2025-11-05,Class 10 Boards,Recorded,37264.65,32.97,1,4.0
+2457,2025-11-05,Class 12 Boards,Live Online,18160.35,60.77,1,3.8
+2458,2025-11-05,Class 12 Boards,Hybrid,36559.83,51.57,1,4.6
+2459,2025-11-05,Class 10 Boards,Recorded,10550.56,67.2,1,4.5
+2460,2025-11-05,Class 10 Boards,Offline Centre,11734.92,86.2,0,4.9
+2461,2025-11-05,Class 12 Boards,Recorded,48801.48,66.24,1,5.0
+2462,2025-11-05,JEE Main,Offline Centre,33775.29,78.39,1,4.4
+2463,2025-11-05,Class 10 Boards,Recorded,28904.47,70.82,0,3.5
+2464,2025-11-05,NEET Dropper,Offline Centre,20460.78,42.58,0,4.0
+2465,2025-11-06,UPSC Foundation,Recorded,23882.74,71.67,0,4.3
+2466,2025-11-06,NEET Dropper,Hybrid,9139.13,22.61,1,5.0
+2467,2025-11-06,NEET Dropper,Live Online,13487.39,40.38,0,4.9
+2468,2025-11-06,UPSC Foundation,Live Online,40291.88,76.06,0,3.3
+2469,2025-11-06,NEET Dropper,Recorded,25702.8,35.81,1,3.8
+2470,2025-11-07,JEE Main,Offline Centre,7042.94,57.72,1,4.0
+2471,2025-11-07,JEE Main,Hybrid,21251.24,53.62,1,3.7
+2472,2025-11-07,NEET Dropper,Hybrid,23357.33,57.3,0,4.7
+2473,2025-11-07,JEE Main,Recorded,12612.82,36.13,0,3.4
+2474,2025-11-07,Class 12 Boards,Live Online,40502.69,45.97,1,3.4
+2475,2025-11-07,Class 12 Boards,Recorded,45962.95,71.94,0,3.5
+2476,2025-11-07,NEET Dropper,Hybrid,23237.45,42.04,0,4.3
+2477,2025-11-07,UPSC Foundation,Hybrid,19896.28,74.14,1,5.0
+2478,2025-11-07,JEE Main,Live Online,16918.7,48.09,1,4.0
+2479,2025-11-08,UPSC Foundation,Recorded,48077.44,92.24,1,4.1
+2480,2025-11-08,NEET Dropper,Recorded,17956.34,55.75,1,3.9
+2481,2025-11-08,NEET Dropper,Hybrid,12612.8,38.61,0,5.0
+2482,2025-11-08,Class 10 Boards,Hybrid,27854.2,52.88,0,4.3
+2483,2025-11-08,NEET Dropper,Live Online,24249.91,88.85,1,4.7
+2484,2025-11-08,Class 12 Boards,Hybrid,43791.34,54.91,1,4.2
+2485,2025-11-09,Class 10 Boards,Live Online,26742.75,52.38,1,4.5
+2486,2025-11-09,Class 12 Boards,Recorded,38953.4,51.93,0,4.1
+2487,2025-11-09,NEET Dropper,Offline Centre,3251.57,58.84,1,3.9
+2488,2025-11-09,Class 12 Boards,Offline Centre,13843.65,67.68,1,3.6
+2489,2025-11-09,NEET Dropper,Live Online,24025.57,73.77,1,3.6
+2490,2025-11-10,NEET Dropper,Offline Centre,11773.13,45.86,1,4.9
+2491,2025-11-10,Class 10 Boards,Offline Centre,26321.96,62.48,1,4.0
+2492,2025-11-10,Class 12 Boards,Live Online,23258.75,80.81,1,4.1
+2493,2025-11-10,JEE Main,Offline Centre,36819.63,88.29,1,4.3
+2494,2025-11-10,NEET Dropper,Hybrid,20719.63,43.18,1,3.3
+2495,2025-11-10,NEET Dropper,Recorded,22290.45,47.18,1,5.0
+2496,2025-11-10,NEET Dropper,Live Online,8794.62,52.29,1,3.4
+2497,2025-11-11,NEET Dropper,Offline Centre,15853.86,44.77,0,4.6
+2498,2025-11-11,NEET Dropper,Live Online,27036.97,74.62,0,3.8
+2499,2025-11-11,Class 12 Boards,Offline Centre,24264.99,54.86,1,3.0
+2500,2025-11-11,UPSC Foundation,Recorded,36056.73,42.23,0,4.1
+2501,2025-11-11,JEE Main,Recorded,17878.17,51.22,0,5.0
+2502,2025-11-11,Class 10 Boards,Hybrid,34981.65,48.97,1,3.0
+2503,2025-11-11,NEET Dropper,Hybrid,18066.43,57.64,1,4.0
+2504,2025-11-11,JEE Main,Live Online,29664.86,59.08,1,3.8
+2505,2025-11-11,Class 12 Boards,Hybrid,37888.7,86.02,0,3.4
+2506,2025-11-11,NEET Dropper,Offline Centre,23108.3,38.25,1,3.9
+2507,2025-11-12,NEET Dropper,Hybrid,19616.12,49.85,0,4.9
+2508,2025-11-12,UPSC Foundation,Hybrid,44502.68,79.49,1,3.1
+2509,2025-11-12,Class 10 Boards,Live Online,37559.4,87.85,0,3.1
+2510,2025-11-12,Class 10 Boards,Hybrid,24264.32,42.29,0,4.5
+2511,2025-11-13,NEET Dropper,Hybrid,19310.85,49.99,1,4.6
+2512,2025-11-13,UPSC Foundation,Hybrid,50704.57,91.26,0,4.2
+2513,2025-11-13,Class 10 Boards,Offline Centre,11893.47,62.82,0,4.2
+2514,2025-11-13,Class 10 Boards,Hybrid,549.45,53.72,1,4.4
+2515,2025-11-13,Class 10 Boards,Offline Centre,35646.64,52.52,1,4.0
+2516,2025-11-13,UPSC Foundation,Offline Centre,38978.72,79.51,1,4.5
+2517,2025-11-13,JEE Main,Live Online,29715.88,51.74,0,4.4
+2518,2025-11-13,Class 10 Boards,Offline Centre,26663.23,70.47,1,3.7
+2519,2025-11-13,NEET Dropper,Recorded,25181.97,64.01,0,3.2
+2520,2025-11-13,NEET Dropper,Recorded,20843.08,47.12,1,3.6
+2521,2025-11-13,UPSC Foundation,Hybrid,34057.85,66.14,0,2.4
+2522,2025-11-14,UPSC Foundation,Offline Centre,35478.21,57.0,1,4.6
+2523,2025-11-14,Class 10 Boards,Hybrid,24178.21,56.04,0,2.8
+2524,2025-11-14,JEE Main,Live Online,32703.14,72.33,1,4.4
+2525,2025-11-14,JEE Main,Hybrid,18934.93,66.57,0,3.3
+2526,2025-11-14,UPSC Foundation,Offline Centre,37462.49,50.77,0,3.2
+2527,2025-11-14,NEET Dropper,Offline Centre,17513.81,44.24,1,4.1
+2528,2025-11-14,Class 10 Boards,Hybrid,32946.02,65.29,1,4.6
+2529,2025-11-14,NEET Dropper,Live Online,19822.09,62.49,0,3.7
+2530,2025-11-15,NEET Dropper,Recorded,1332.07,50.15,1,4.3
+2531,2025-11-15,JEE Main,Offline Centre,23828.45,48.51,0,2.8
+2532,2025-11-15,NEET Dropper,Recorded,13024.33,35.42,1,4.3
+2533,2025-11-15,JEE Main,Hybrid,27660.99,64.84,0,4.1
+2534,2025-11-15,JEE Main,Offline Centre,8822.0,29.38,1,4.8
+2535,2025-11-15,NEET Dropper,Hybrid,14040.55,44.61,0,4.7
+2536,2025-11-15,UPSC Foundation,Offline Centre,23152.99,71.02,1,4.8
+2537,2025-11-15,UPSC Foundation,Hybrid,31948.88,51.58,1,3.5
+2538,2025-11-15,NEET Dropper,Recorded,7379.58,45.75,1,3.7
+2539,2025-11-15,Class 12 Boards,Live Online,25902.57,75.27,1,3.6
+2540,2025-11-15,Class 12 Boards,Recorded,13570.37,67.78,1,5.0
+2541,2025-11-16,Class 10 Boards,Offline Centre,15154.43,43.64,0,3.7
+2542,2025-11-16,JEE Main,Recorded,21236.45,76.2,0,3.6
+2543,2025-11-16,UPSC Foundation,Offline Centre,31833.43,72.77,0,3.8
+2544,2025-11-16,Class 10 Boards,Live Online,27279.96,85.98,0,4.4
+2545,2025-11-16,Class 12 Boards,Recorded,4588.87,42.79,1,4.2
+2546,2025-11-16,UPSC Foundation,Live Online,34186.47,93.23,1,3.8
+2547,2025-11-16,Class 10 Boards,Offline Centre,22425.38,67.01,1,4.5
+2548,2025-11-16,NEET Dropper,Offline Centre,17706.77,72.87,0,2.9
+2549,2025-11-16,NEET Dropper,Live Online,20741.82,40.73,0,4.3
+2550,2025-11-16,NEET Dropper,Hybrid,15918.81,47.2,1,4.5
+2551,2025-11-16,UPSC Foundation,Live Online,26924.52,72.48,1,3.7
+2552,2025-11-16,JEE Main,Recorded,17562.97,41.67,1,4.2
+2553,2025-11-16,UPSC Foundation,Offline Centre,45888.92,42.52,1,3.7
+2554,2025-11-17,UPSC Foundation,Offline Centre,7643.31,42.09,1,4.4
+2555,2025-11-17,UPSC Foundation,Recorded,34670.38,73.92,1,3.5
+2556,2025-11-17,NEET Dropper,Offline Centre,11930.9,69.58,0,5.0
+2557,2025-11-17,JEE Main,Recorded,24856.86,61.92,0,4.3
+2558,2025-11-17,UPSC Foundation,Live Online,28094.64,53.45,1,3.3
+2559,2025-11-17,Class 12 Boards,Recorded,38325.12,49.47,1,3.1
+2560,2025-11-17,UPSC Foundation,Recorded,8095.69,52.65,0,3.3
+2561,2025-11-17,NEET Dropper,Offline Centre,17909.13,72.62,0,4.7
+2562,2025-11-17,Class 10 Boards,Recorded,19831.54,57.8,1,5.0
+2563,2025-11-17,Class 12 Boards,Hybrid,27613.13,71.8,1,4.0
+2564,2025-11-17,NEET Dropper,Live Online,30925.94,55.4,0,4.0
+2565,2025-11-18,NEET Dropper,Live Online,25706.86,77.01,0,5.0
+2566,2025-11-18,Class 12 Boards,Recorded,28117.63,45.85,0,5.0
+2567,2025-11-18,Class 10 Boards,Offline Centre,3452.59,57.17,1,4.4
+2568,2025-11-18,Class 12 Boards,Offline Centre,18634.83,39.17,0,4.9
+2569,2025-11-18,JEE Main,Offline Centre,14457.55,33.12,1,3.8
+2570,2025-11-18,NEET Dropper,Live Online,27962.94,67.27,1,3.5
+2571,2025-11-18,JEE Main,Hybrid,17602.66,50.93,1,4.9
+2572,2025-11-18,JEE Main,Offline Centre,28812.36,29.05,0,3.9
+2573,2025-11-19,JEE Main,Recorded,27243.04,67.91,1,3.0
+2574,2025-11-19,Class 10 Boards,Live Online,8521.05,76.71,1,4.6
+2575,2025-11-19,NEET Dropper,Hybrid,10580.76,57.35,0,3.0
+2576,2025-11-19,NEET Dropper,Live Online,927.62,49.06,0,3.8
+2577,2025-11-19,NEET Dropper,Live Online,22313.08,44.78,1,3.8
+2578,2025-11-19,NEET Dropper,Live Online,5919.63,62.3,0,4.7
+2579,2025-11-20,UPSC Foundation,Recorded,35718.64,82.97,0,3.7
+2580,2025-11-20,Class 12 Boards,Hybrid,27608.19,81.66,1,3.8
+2581,2025-11-20,Class 12 Boards,Hybrid,22494.35,68.93,0,3.4
+2582,2025-11-20,Class 12 Boards,Hybrid,23519.71,44.47,0,4.2
+2583,2025-11-20,JEE Main,Recorded,18888.42,36.22,0,4.6
+2584,2025-11-20,JEE Main,Recorded,5859.05,65.86,0,2.4
+2585,2025-11-20,JEE Main,Recorded,17715.27,29.66,1,4.2
+2586,2025-11-20,UPSC Foundation,Hybrid,49042.36,101.17,1,4.8
+2587,2025-11-20,Class 10 Boards,Recorded,16146.77,63.22,0,3.6
+2588,2025-11-20,UPSC Foundation,Offline Centre,25996.16,62.12,0,3.2
+2589,2025-11-20,NEET Dropper,Hybrid,16425.3,46.01,1,4.6
+2590,2025-11-20,Class 12 Boards,Hybrid,16174.99,64.85,1,4.3
+2591,2025-11-21,Class 12 Boards,Recorded,50171.8,100.34,1,5.0
+2592,2025-11-21,NEET Dropper,Offline Centre,24270.01,59.34,0,2.5
+2593,2025-11-21,JEE Main,Recorded,27525.75,84.94,1,4.4
+2594,2025-11-21,JEE Main,Offline Centre,31601.99,67.52,1,3.2
+2595,2025-11-21,NEET Dropper,Recorded,14398.53,71.12,0,3.2
+2596,2025-11-22,Class 12 Boards,Hybrid,26697.35,56.1,0,3.8
+2597,2025-11-22,Class 10 Boards,Hybrid,39376.48,71.93,1,5.0
+2598,2025-11-22,UPSC Foundation,Hybrid,21458.86,37.06,0,3.9
+2599,2025-11-22,UPSC Foundation,Live Online,34515.9,90.82,1,3.7
+2600,2025-11-22,UPSC Foundation,Hybrid,32247.51,84.69,0,4.0
+2601,2025-11-22,UPSC Foundation,Live Online,31068.81,66.5,1,5.0
+2602,2025-11-22,JEE Main,Recorded,9219.42,41.0,0,3.9
+2603,2025-11-22,UPSC Foundation,Offline Centre,26397.98,90.81,0,3.2
+2604,2025-11-22,NEET Dropper,Live Online,21706.41,27.52,0,3.5
+2605,2025-11-22,UPSC Foundation,Live Online,20262.61,46.33,1,5.0
+2606,2025-11-22,Class 12 Boards,Live Online,20697.21,71.31,0,4.4
+2607,2025-11-23,NEET Dropper,Offline Centre,16033.16,19.2,0,3.8
+2608,2025-11-23,Class 10 Boards,Live Online,41122.51,94.04,1,4.1
+2609,2025-11-23,NEET Dropper,Hybrid,13646.6,54.54,0,3.6
+2610,2025-11-23,JEE Main,Hybrid,14259.2,56.36,0,3.6
+2611,2025-11-23,NEET Dropper,Offline Centre,13235.43,60.63,1,3.7
+2612,2025-11-23,Class 12 Boards,Offline Centre,43734.4,92.24,1,3.6
+2613,2025-11-24,Class 10 Boards,Live Online,28249.17,53.25,1,3.9
+2614,2025-11-24,Class 12 Boards,Offline Centre,37538.03,88.62,1,3.8
+2615,2025-11-24,Class 10 Boards,Hybrid,48117.45,83.7,0,4.7
+2616,2025-11-24,JEE Main,Recorded,33162.34,52.78,1,4.4
+2617,2025-11-24,Class 12 Boards,Offline Centre,16353.99,34.95,1,4.2
+2618,2025-11-24,NEET Dropper,Offline Centre,13164.6,51.31,1,4.6
+2619,2025-11-24,NEET Dropper,Live Online,16650.44,58.45,1,4.4
+2620,2025-11-24,JEE Main,Hybrid,20659.7,69.54,1,4.1
+2621,2025-11-25,UPSC Foundation,Hybrid,3641.64,14.24,1,4.3
+2622,2025-11-25,JEE Main,Offline Centre,18451.24,76.99,1,4.5
+2623,2025-11-25,Class 12 Boards,Offline Centre,51750.0,100.58,0,2.7
+2624,2025-11-25,NEET Dropper,Hybrid,19420.38,56.27,0,4.1
+2625,2025-11-25,UPSC Foundation,Recorded,28737.44,80.51,1,4.1
+2626,2025-11-25,Class 10 Boards,Offline Centre,16829.78,64.76,1,3.8
+2627,2025-11-26,JEE Main,Recorded,27621.24,46.76,0,4.7
+2628,2025-11-26,Class 10 Boards,Offline Centre,36364.65,88.14,1,3.5
+2629,2025-11-26,UPSC Foundation,Offline Centre,23528.92,39.54,1,4.3
+2630,2025-11-26,Class 10 Boards,Live Online,21439.6,92.33,0,4.1
+2631,2025-11-26,JEE Main,Live Online,29602.67,38.31,0,3.3
+2632,2025-11-27,UPSC Foundation,Live Online,23892.52,72.96,0,4.3
+2633,2025-11-27,Class 10 Boards,Live Online,30492.11,70.58,1,3.2
+2634,2025-11-27,NEET Dropper,Offline Centre,16385.06,49.9,1,2.7
+2635,2025-11-27,Class 12 Boards,Recorded,26887.13,39.8,1,3.5
+2636,2025-11-27,NEET Dropper,Offline Centre,22734.26,72.4,1,4.6
+2637,2025-11-27,NEET Dropper,Offline Centre,27777.4,67.94,1,4.1
+2638,2025-11-27,JEE Main,Recorded,12691.48,53.53,0,3.9
+2639,2025-11-27,Class 10 Boards,Live Online,30952.81,48.12,0,4.5
+2640,2025-11-27,Class 12 Boards,Hybrid,18411.96,89.23,1,4.0
+2641,2025-11-28,Class 12 Boards,Live Online,9418.65,40.16,1,4.4
+2642,2025-11-28,NEET Dropper,Hybrid,18596.51,62.63,0,4.0
+2643,2025-11-28,Class 10 Boards,Recorded,10493.32,52.77,1,3.1
+2644,2025-11-28,NEET Dropper,Recorded,22553.43,74.56,1,3.8
+2645,2025-11-28,NEET Dropper,Recorded,19555.71,65.03,1,3.4
+2646,2025-11-28,NEET Dropper,Live Online,10741.92,43.57,1,2.8
+2647,2025-11-29,NEET Dropper,Offline Centre,16865.14,57.15,0,3.9
+2648,2025-11-29,Class 12 Boards,Offline Centre,33161.42,67.21,1,4.5
+2649,2025-11-29,NEET Dropper,Hybrid,9624.37,60.25,0,3.0
+2650,2025-11-29,JEE Main,Hybrid,18932.93,57.87,0,3.4
+2651,2025-11-29,UPSC Foundation,Offline Centre,44076.97,75.4,1,4.3
+2652,2025-11-29,Class 12 Boards,Live Online,23193.38,56.07,1,5.0
+2653,2025-11-29,NEET Dropper,Recorded,9700.1,29.52,1,3.8
+2654,2025-11-30,UPSC Foundation,Offline Centre,34071.95,46.72,1,5.0
+2655,2025-11-30,NEET Dropper,Offline Centre,10464.03,45.37,0,5.0
+2656,2025-11-30,Class 10 Boards,Recorded,22111.5,73.08,0,4.7
+2657,2025-11-30,JEE Main,Recorded,16256.44,44.52,0,4.0
+2658,2025-11-30,Class 10 Boards,Recorded,28589.45,100.64,0,3.1
+2659,2025-11-30,Class 10 Boards,Recorded,35127.31,48.25,0,3.4
+2660,2025-11-30,Class 10 Boards,Live Online,6018.8,66.26,0,3.0
+2661,2025-11-30,UPSC Foundation,Offline Centre,33935.1,73.1,1,3.9
+2662,2025-11-30,Class 12 Boards,Offline Centre,36479.2,86.67,1,3.9
+2663,2025-12-01,UPSC Foundation,Recorded,22692.07,75.6,1,3.9
+2664,2025-12-01,JEE Main,Live Online,20181.81,73.7,0,3.7
+2665,2025-12-01,JEE Main,Offline Centre,18860.22,79.61,0,2.7
+2666,2025-12-02,UPSC Foundation,Hybrid,26190.06,57.65,1,4.3
+2667,2025-12-02,Class 10 Boards,Recorded,9345.95,27.67,0,4.9
+2668,2025-12-02,NEET Dropper,Recorded,13000.1,22.21,1,5.0
+2669,2025-12-02,UPSC Foundation,Hybrid,26274.9,48.45,0,3.9
+2670,2025-12-02,UPSC Foundation,Offline Centre,27150.73,63.6,1,4.2
+2671,2025-12-03,NEET Dropper,Recorded,26408.2,48.8,0,4.4
+2672,2025-12-03,NEET Dropper,Recorded,19120.88,46.63,1,3.3
+2673,2025-12-03,Class 10 Boards,Recorded,549.45,45.05,0,3.6
+2674,2025-12-03,NEET Dropper,Live Online,19336.84,54.24,1,2.8
+2675,2025-12-03,Class 10 Boards,Hybrid,19637.39,66.21,0,4.1
+2676,2025-12-03,Class 12 Boards,Hybrid,5206.33,45.02,1,4.7
+2677,2025-12-03,NEET Dropper,Hybrid,30288.56,54.92,0,4.7
+2678,2025-12-03,UPSC Foundation,Offline Centre,40036.07,66.83,1,4.5
+2679,2025-12-03,JEE Main,Recorded,20382.53,70.37,1,4.6
+2680,2025-12-03,JEE Main,Live Online,15099.44,56.6,1,4.4
+2681,2025-12-03,Class 10 Boards,Hybrid,20326.47,61.9,0,3.2
+2682,2025-12-03,JEE Main,Offline Centre,16722.14,59.67,0,4.0
+2683,2025-12-03,JEE Main,Recorded,21944.96,47.71,1,5.0
+2684,2025-12-03,JEE Main,Recorded,31920.11,49.04,1,4.0
+2685,2025-12-04,JEE Main,Live Online,25399.72,56.13,1,4.1
+2686,2025-12-04,NEET Dropper,Live Online,25405.13,88.84,1,3.1
+2687,2025-12-04,NEET Dropper,Recorded,14444.53,77.53,1,3.9
+2688,2025-12-04,Class 10 Boards,Recorded,45199.78,75.63,1,4.6
+2689,2025-12-04,Class 12 Boards,Hybrid,36161.48,64.96,0,4.7
+2690,2025-12-04,NEET Dropper,Hybrid,7289.71,56.62,1,4.7
+2691,2025-12-04,Class 10 Boards,Recorded,12909.39,52.79,1,5.0
+2692,2025-12-04,Class 12 Boards,Recorded,29700.52,68.76,1,5.0
+2693,2025-12-04,Class 12 Boards,Offline Centre,26729.53,44.2,0,3.3
+2694,2025-12-05,Class 10 Boards,Recorded,23188.79,34.52,0,3.4
+2695,2025-12-05,Class 10 Boards,Recorded,23595.96,60.7,0,4.2
+2696,2025-12-05,Class 12 Boards,Recorded,31654.26,69.52,1,4.1
+2697,2025-12-05,JEE Main,Offline Centre,25266.23,76.34,1,4.7
+2698,2025-12-05,Class 10 Boards,Offline Centre,29557.39,57.4,1,3.7
+2699,2025-12-05,UPSC Foundation,Offline Centre,41946.84,63.56,1,4.1
+2700,2025-12-05,Class 12 Boards,Offline Centre,30388.04,60.67,1,3.7
+2701,2025-12-05,NEET Dropper,Offline Centre,20312.7,77.49,0,4.3
+2702,2025-12-05,Class 10 Boards,Hybrid,25314.61,40.24,0,3.5
+2703,2025-12-05,UPSC Foundation,Live Online,32696.69,82.99,0,3.3
+2704,2025-12-05,JEE Main,Hybrid,24290.19,83.25,1,4.0
+2705,2025-12-05,Class 12 Boards,Offline Centre,39811.2,62.77,0,4.9
+2706,2025-12-06,JEE Main,Live Online,24197.32,46.71,1,4.0
+2707,2025-12-06,NEET Dropper,Offline Centre,20986.83,63.2,1,4.1
+2708,2025-12-06,Class 12 Boards,Hybrid,25888.44,68.95,0,3.5
+2709,2025-12-06,JEE Main,Recorded,25109.35,31.1,1,3.1
+2710,2025-12-06,JEE Main,Offline Centre,16521.53,51.45,0,3.9
+2711,2025-12-06,JEE Main,Offline Centre,28224.25,89.26,1,3.6
+2712,2025-12-06,Class 12 Boards,Live Online,21127.65,67.06,0,3.7
+2713,2025-12-06,Class 10 Boards,Hybrid,20027.44,59.75,0,3.2
+2714,2025-12-06,UPSC Foundation,Offline Centre,37169.97,63.76,0,5.0
+2715,2025-12-06,UPSC Foundation,Hybrid,43819.29,80.79,1,4.5
+2716,2025-12-06,JEE Main,Hybrid,29627.61,82.31,0,4.4
+2717,2025-12-07,Class 12 Boards,Hybrid,9315.42,60.37,1,3.8
+2718,2025-12-07,JEE Main,Live Online,14101.53,38.17,0,3.9
+2719,2025-12-07,Class 12 Boards,Hybrid,38387.45,66.47,0,3.4
+2720,2025-12-07,Class 12 Boards,Offline Centre,39775.51,52.46,1,2.9
+2721,2025-12-07,Class 10 Boards,Offline Centre,15057.26,42.82,1,4.2
+2722,2025-12-07,Class 12 Boards,Hybrid,20210.09,60.58,1,5.0
+2723,2025-12-07,NEET Dropper,Recorded,29436.85,69.42,1,4.8
+2724,2025-12-07,Class 12 Boards,Offline Centre,35550.04,82.74,0,4.1
+2725,2025-12-07,Class 12 Boards,Live Online,35328.56,86.96,1,4.2
+2726,2025-12-07,Class 10 Boards,Hybrid,36115.12,96.07,0,3.9
+2727,2025-12-07,NEET Dropper,Hybrid,8370.95,59.05,1,4.9
+2728,2025-12-08,JEE Main,Offline Centre,19865.7,34.55,1,4.3
+2729,2025-12-08,NEET Dropper,Live Online,20810.69,49.02,0,4.5
+2730,2025-12-08,Class 12 Boards,Recorded,37777.19,74.22,1,3.9
+2731,2025-12-08,Class 12 Boards,Hybrid,6775.0,51.76,1,4.5
+2732,2025-12-08,JEE Main,Offline Centre,9979.26,46.7,1,4.6
+2733,2025-12-08,Class 12 Boards,Recorded,38972.76,50.27,0,4.4
+2734,2025-12-08,Class 10 Boards,Offline Centre,14147.41,63.54,0,4.3
+2735,2025-12-08,Class 12 Boards,Hybrid,30110.44,30.82,1,4.3
+2736,2025-12-08,UPSC Foundation,Live Online,45740.07,82.43,0,3.1
+2737,2025-12-08,Class 12 Boards,Live Online,35147.67,46.78,1,2.8
+2738,2025-12-09,NEET Dropper,Live Online,9750.24,36.71,1,4.9
+2739,2025-12-09,UPSC Foundation,Live Online,28524.76,73.15,1,4.3
+2740,2025-12-09,JEE Main,Recorded,23031.86,69.22,1,4.6
+2741,2025-12-09,JEE Main,Recorded,9845.51,26.96,0,2.8
+2742,2025-12-09,Class 12 Boards,Live Online,30647.23,52.58,1,4.5
+2743,2025-12-09,NEET Dropper,Recorded,13819.35,43.48,0,4.5
+2744,2025-12-09,Class 10 Boards,Live Online,18978.52,36.81,0,3.8
+2745,2025-12-09,JEE Main,Offline Centre,20006.72,38.46,1,3.6
+2746,2025-12-09,NEET Dropper,Recorded,18942.58,46.3,0,3.6
+2747,2025-12-09,JEE Main,Live Online,22837.33,79.84,1,5.0
+2748,2025-12-10,NEET Dropper,Offline Centre,7254.28,78.98,0,4.3
+2749,2025-12-10,UPSC Foundation,Live Online,41126.04,72.74,1,3.5
+2750,2025-12-10,NEET Dropper,Hybrid,18915.82,62.03,1,4.6
+2751,2025-12-10,Class 12 Boards,Live Online,11770.8,86.1,0,4.6
+2752,2025-12-10,JEE Main,Offline Centre,3703.11,98.11,1,4.2
+2753,2025-12-10,NEET Dropper,Offline Centre,34907.45,38.13,0,3.8
+2754,2025-12-10,Class 12 Boards,Hybrid,37516.16,36.16,1,4.9
+2755,2025-12-10,JEE Main,Hybrid,2438.14,64.25,0,3.6
+2756,2025-12-10,JEE Main,Hybrid,25639.4,40.28,1,5.0
+2757,2025-12-10,NEET Dropper,Offline Centre,24045.03,73.81,1,3.8
+2758,2025-12-10,JEE Main,Recorded,21104.83,46.7,1,3.4
+2759,2025-12-10,Class 12 Boards,Recorded,26673.09,60.31,1,3.3
+2760,2025-12-10,Class 10 Boards,Recorded,22807.65,46.59,1,4.1
+2761,2025-12-10,Class 12 Boards,Live Online,24364.02,33.58,1,3.8
+2762,2025-12-11,Class 10 Boards,Recorded,23476.19,51.18,1,4.6
+2763,2025-12-11,NEET Dropper,Recorded,10662.43,33.03,1,4.9
+2764,2025-12-11,JEE Main,Live Online,18992.49,35.89,0,4.5
+2765,2025-12-11,Class 10 Boards,Recorded,25031.75,42.82,1,4.4
+2766,2025-12-11,Class 10 Boards,Live Online,22294.2,48.44,0,2.8
+2767,2025-12-11,UPSC Foundation,Recorded,26954.06,54.87,0,3.0
+2768,2025-12-11,Class 10 Boards,Hybrid,7217.49,62.63,0,4.0
+2769,2025-12-11,Class 10 Boards,Live Online,27399.48,71.25,0,2.4
+2770,2025-12-11,NEET Dropper,Live Online,28982.42,69.39,1,4.2
+2771,2025-12-11,NEET Dropper,Hybrid,18811.17,51.02,0,3.5
+2772,2025-12-12,NEET Dropper,Hybrid,8480.09,45.86,1,4.3
+2773,2025-12-12,Class 12 Boards,Live Online,8872.48,41.86,1,4.2
+2774,2025-12-12,Class 10 Boards,Recorded,24533.09,40.3,0,3.9
+2775,2025-12-12,Class 12 Boards,Hybrid,2276.38,55.15,1,2.4
+2776,2025-12-12,JEE Main,Hybrid,8792.32,35.02,0,3.8
+2777,2025-12-12,UPSC Foundation,Hybrid,19909.21,49.57,0,3.8
+2778,2025-12-12,Class 12 Boards,Hybrid,36703.37,70.11,1,4.6
+2779,2025-12-12,UPSC Foundation,Recorded,37751.93,82.38,1,4.6
+2780,2025-12-13,Class 10 Boards,Hybrid,29538.47,66.2,1,4.6
+2781,2025-12-13,Class 10 Boards,Live Online,23578.36,73.57,1,4.2
+2782,2025-12-13,JEE Main,Live Online,15899.84,67.07,1,3.7
+2783,2025-12-13,Class 10 Boards,Live Online,21678.86,58.55,1,3.2
+2784,2025-12-13,NEET Dropper,Hybrid,20014.06,79.36,1,4.7
+2785,2025-12-13,Class 12 Boards,Recorded,40023.9,38.98,0,5.0
+2786,2025-12-13,Class 10 Boards,Offline Centre,28079.7,73.94,1,5.0
+2787,2025-12-13,Class 12 Boards,Live Online,46622.18,58.85,1,3.7
+2788,2025-12-13,NEET Dropper,Hybrid,7860.57,83.31,1,4.4
+2789,2025-12-13,NEET Dropper,Hybrid,9887.41,57.47,1,3.9
+2790,2025-12-13,JEE Main,Offline Centre,8926.15,61.54,1,4.3
+2791,2025-12-13,Class 12 Boards,Hybrid,34831.49,54.91,0,3.7
+2792,2025-12-14,UPSC Foundation,Offline Centre,31101.17,40.37,0,3.0
+2793,2025-12-14,UPSC Foundation,Recorded,27062.43,84.47,0,4.0
+2794,2025-12-14,UPSC Foundation,Recorded,20060.28,67.72,1,4.9
+2795,2025-12-14,UPSC Foundation,Live Online,51750.0,83.69,0,3.8
+2796,2025-12-14,UPSC Foundation,Recorded,15068.13,51.96,1,4.8
+2797,2025-12-14,Class 12 Boards,Offline Centre,10623.97,62.0,0,3.5
+2798,2025-12-14,UPSC Foundation,Recorded,27209.77,68.79,1,3.8
+2799,2025-12-14,Class 10 Boards,Recorded,35239.85,60.07,1,4.7
+2800,2025-12-15,Class 10 Boards,Recorded,21890.94,38.02,1,4.3
+2801,2025-12-15,Class 10 Boards,Offline Centre,22371.43,86.04,1,3.9
+2802,2025-12-15,Class 12 Boards,Offline Centre,21123.57,77.34,0,2.4
+2803,2025-12-15,UPSC Foundation,Recorded,45465.33,63.75,1,3.5
+2804,2025-12-15,Class 12 Boards,Live Online,22882.97,20.27,1,4.1
+2805,2025-12-15,Class 12 Boards,Live Online,35163.96,42.98,1,4.6
+2806,2025-12-15,NEET Dropper,Offline Centre,11022.92,48.55,1,4.4
+2807,2025-12-15,JEE Main,Live Online,27827.13,71.68,1,3.2
+2808,2025-12-16,JEE Main,Hybrid,29240.03,73.02,1,3.9
+2809,2025-12-16,NEET Dropper,Hybrid,32393.47,60.18,0,4.8
+2810,2025-12-16,JEE Main,Hybrid,24309.48,98.0,1,3.7
+2811,2025-12-16,NEET Dropper,Offline Centre,18243.89,68.44,1,3.5
+2812,2025-12-16,Class 12 Boards,Hybrid,44945.17,77.93,0,3.7
+2813,2025-12-17,NEET Dropper,Offline Centre,28202.31,50.94,0,3.7
+2814,2025-12-17,JEE Main,Offline Centre,21286.4,47.88,1,4.3
+2815,2025-12-17,JEE Main,Recorded,22481.44,64.17,1,5.0
+2816,2025-12-17,JEE Main,Hybrid,28656.46,35.04,0,5.0
+2817,2025-12-17,JEE Main,Hybrid,26466.37,52.94,1,4.9
+2818,2025-12-17,Class 10 Boards,Recorded,32861.13,70.3,1,3.2
+2819,2025-12-17,JEE Main,Recorded,36201.16,50.96,0,3.5
+2820,2025-12-17,Class 10 Boards,Offline Centre,30805.9,56.45,1,3.7
+2821,2025-12-17,UPSC Foundation,Offline Centre,19985.55,40.91,1,3.6
+2822,2025-12-18,Class 10 Boards,Recorded,24423.94,45.73,0,2.9
+2823,2025-12-18,Class 10 Boards,Offline Centre,18169.16,60.65,1,4.3
+2824,2025-12-18,Class 12 Boards,Recorded,36483.09,79.07,0,4.3
+2825,2025-12-18,UPSC Foundation,Hybrid,23137.69,47.5,1,4.4
+2826,2025-12-18,NEET Dropper,Live Online,18960.52,57.13,0,4.5
+2827,2025-12-18,JEE Main,Hybrid,24148.26,73.12,0,3.6
+2828,2025-12-18,Class 12 Boards,Live Online,39449.13,71.53,1,4.1
+2829,2025-12-18,Class 10 Boards,Recorded,24394.63,81.49,1,4.1
+2830,2025-12-18,Class 12 Boards,Offline Centre,30983.06,56.29,1,4.2
+2831,2025-12-18,NEET Dropper,Hybrid,31386.15,85.31,1,4.7
+2832,2025-12-18,JEE Main,Recorded,28310.64,46.85,1,4.8
+2833,2025-12-18,Class 12 Boards,Hybrid,36547.11,67.46,1,4.8
+2834,2025-12-19,JEE Main,Live Online,21668.69,31.78,1,4.6
+2835,2025-12-19,Class 12 Boards,Offline Centre,29598.79,110.0,0,3.7
+2836,2025-12-19,NEET Dropper,Hybrid,8190.8,12.0,1,4.5
+2837,2025-12-19,Class 12 Boards,Live Online,37104.15,71.73,0,4.2
+2838,2025-12-19,UPSC Foundation,Recorded,32534.7,83.3,0,4.9
+2839,2025-12-19,NEET Dropper,Offline Centre,14278.99,77.09,0,2.8
+2840,2025-12-19,UPSC Foundation,Hybrid,45370.22,90.37,1,3.3
+2841,2025-12-19,NEET Dropper,Recorded,12804.25,31.99,1,3.3
+2842,2025-12-19,NEET Dropper,Recorded,9901.72,53.02,0,3.5
+2843,2025-12-19,Class 10 Boards,Live Online,21442.04,65.35,1,2.8
+2844,2025-12-19,NEET Dropper,Hybrid,9776.34,47.19,1,3.8
+2845,2025-12-19,UPSC Foundation,Offline Centre,51750.0,45.72,0,3.9
+2846,2025-12-19,UPSC Foundation,Hybrid,28448.36,52.29,1,4.9
+2847,2025-12-19,Class 10 Boards,Hybrid,36106.82,62.62,1,3.6
+2848,2025-12-19,Class 12 Boards,Recorded,33244.58,45.68,1,4.0
+2849,2025-12-20,Class 12 Boards,Hybrid,13229.57,43.23,1,4.6
+2850,2025-12-20,NEET Dropper,Hybrid,19491.56,67.12,0,3.2
+2851,2025-12-20,Class 12 Boards,Offline Centre,32212.18,57.46,1,3.7
+2852,2025-12-20,NEET Dropper,Recorded,5863.6,49.84,1,3.4
+2853,2025-12-20,JEE Main,Live Online,10258.37,73.32,1,3.4
+2854,2025-12-20,JEE Main,Live Online,37741.54,77.34,1,3.8
+2855,2025-12-20,Class 12 Boards,Offline Centre,17408.02,68.79,1,4.6
+2856,2025-12-20,NEET Dropper,Recorded,16025.69,77.51,1,3.8
+2857,2025-12-21,Class 12 Boards,Offline Centre,17927.61,40.9,1,3.3
+2858,2025-12-21,UPSC Foundation,Hybrid,30745.82,64.61,1,4.6
+2859,2025-12-21,NEET Dropper,Live Online,22214.13,47.77,1,3.6
+2860,2025-12-21,Class 12 Boards,Live Online,24619.88,66.26,1,3.7
+2861,2025-12-21,NEET Dropper,Offline Centre,9561.69,53.6,0,3.3
+2862,2025-12-21,Class 10 Boards,Hybrid,18061.22,46.81,0,4.2
+2863,2025-12-21,UPSC Foundation,Offline Centre,51750.0,90.9,0,4.4
+2864,2025-12-21,Class 10 Boards,Offline Centre,18406.25,54.78,1,5.0
+2865,2025-12-21,Class 12 Boards,Live Online,34392.77,56.24,1,4.0
+2866,2025-12-21,JEE Main,Offline Centre,20718.81,56.26,0,4.3
+2867,2025-12-22,Class 10 Boards,Recorded,32745.92,72.76,0,3.8
+2868,2025-12-22,UPSC Foundation,Offline Centre,35860.81,71.02,1,3.3
+2869,2025-12-22,Class 10 Boards,Offline Centre,13567.4,24.27,0,5.0
+2870,2025-12-22,Class 10 Boards,Recorded,28371.86,33.63,0,3.7
+2871,2025-12-22,Class 10 Boards,Offline Centre,26567.12,65.4,1,3.6
+2872,2025-12-22,Class 12 Boards,Recorded,43174.51,35.86,1,4.1
+2873,2025-12-22,NEET Dropper,Recorded,12799.46,67.33,1,3.5
+2874,2025-12-22,UPSC Foundation,Recorded,50051.03,41.4,0,5.0
+2875,2025-12-22,UPSC Foundation,Live Online,13444.19,70.5,0,4.5
+2876,2025-12-23,Class 10 Boards,Hybrid,18944.94,48.96,1,3.8
+2877,2025-12-23,Class 12 Boards,Recorded,21574.53,52.3,1,4.0
+2878,2025-12-23,Class 10 Boards,Hybrid,20505.93,17.07,0,4.6
+2879,2025-12-24,JEE Main,Offline Centre,13737.73,65.59,1,5.0
+2880,2025-12-24,UPSC Foundation,Offline Centre,34769.62,58.7,0,4.4
+2881,2025-12-24,JEE Main,Offline Centre,19561.59,89.5,1,2.5
+2882,2025-12-24,Class 12 Boards,Hybrid,24802.24,71.35,0,4.4
+2883,2025-12-24,NEET Dropper,Live Online,11515.18,72.28,1,4.2
+2884,2025-12-25,Class 12 Boards,Live Online,32545.85,41.85,0,3.5
+2885,2025-12-25,JEE Main,Recorded,22005.97,65.69,0,3.3
+2886,2025-12-25,JEE Main,Hybrid,23484.37,56.48,0,3.8
+2887,2025-12-25,Class 10 Boards,Live Online,17173.79,64.09,0,5.0
+2888,2025-12-25,UPSC Foundation,Recorded,21483.34,20.28,0,3.2
+2889,2025-12-25,NEET Dropper,Recorded,15302.12,50.95,1,4.5
+2890,2025-12-25,Class 12 Boards,Live Online,39097.06,56.58,1,5.0
+2891,2025-12-25,JEE Main,Offline Centre,13719.06,55.85,0,3.8
+2892,2025-12-26,NEET Dropper,Live Online,6999.33,59.19,0,3.9
+2893,2025-12-26,UPSC Foundation,Hybrid,10794.78,20.93,0,4.0
+2894,2025-12-26,NEET Dropper,Hybrid,22391.68,43.06,0,3.7
+2895,2025-12-26,Class 10 Boards,Recorded,25705.82,55.29,1,4.0
+2896,2025-12-26,UPSC Foundation,Hybrid,33941.2,70.83,0,3.6
+2897,2025-12-26,Class 12 Boards,Recorded,42487.12,78.63,1,4.1
+2898,2025-12-26,Class 12 Boards,Offline Centre,7099.98,72.82,1,4.3
+2899,2025-12-27,NEET Dropper,Offline Centre,20131.46,55.13,0,4.3
+2900,2025-12-27,NEET Dropper,Offline Centre,27789.65,62.68,1,4.1
+2901,2025-12-27,UPSC Foundation,Hybrid,39540.62,36.37,1,3.2
+2902,2025-12-27,Class 10 Boards,Live Online,22434.38,53.66,1,3.5
+2903,2025-12-27,UPSC Foundation,Live Online,51750.0,62.04,1,3.7
+2904,2025-12-27,UPSC Foundation,Live Online,41023.35,55.79,0,4.5
+2905,2025-12-27,UPSC Foundation,Recorded,40573.43,82.48,0,3.5
+2906,2025-12-27,JEE Main,Offline Centre,14485.33,63.74,0,2.8
+2907,2025-12-28,Class 10 Boards,Live Online,28013.39,54.82,1,3.7
+2908,2025-12-28,Class 12 Boards,Live Online,28067.6,64.45,0,2.9
+2909,2025-12-28,JEE Main,Hybrid,3834.21,34.15,1,3.3
+2910,2025-12-28,Class 10 Boards,Live Online,21901.56,67.83,0,3.8
+2911,2025-12-28,JEE Main,Live Online,12169.97,35.7,1,3.0
+2912,2025-12-28,JEE Main,Live Online,15977.27,20.85,0,2.7
+2913,2025-12-28,UPSC Foundation,Hybrid,26226.08,42.26,1,3.9
+2914,2025-12-28,Class 12 Boards,Hybrid,24256.86,53.86,0,3.8
+2915,2025-12-28,NEET Dropper,Recorded,11918.19,60.36,0,3.4
+2916,2025-12-28,JEE Main,Hybrid,17879.8,44.3,0,3.3
+2917,2025-12-29,Class 12 Boards,Live Online,24775.61,57.75,1,3.5
+2918,2025-12-29,UPSC Foundation,Live Online,26193.54,63.28,0,3.4
+2919,2025-12-29,Class 12 Boards,Hybrid,41891.91,38.08,1,4.6
+2920,2025-12-29,Class 10 Boards,Hybrid,22345.91,38.43,1,5.0
+2921,2025-12-29,Class 10 Boards,Hybrid,22451.67,56.89,1,4.1
+2922,2025-12-29,UPSC Foundation,Hybrid,41150.31,78.22,1,3.8
+2923,2025-12-29,NEET Dropper,Recorded,19469.96,51.64,1,4.8
+2924,2025-12-29,NEET Dropper,Live Online,22505.69,92.81,1,4.8
+2925,2025-12-30,NEET Dropper,Offline Centre,22048.65,41.59,0,4.1
+2926,2025-12-30,Class 10 Boards,Recorded,27558.56,69.47,0,2.7
+2927,2025-12-30,Class 10 Boards,Recorded,5488.6,78.21,1,3.7
+2928,2025-12-30,NEET Dropper,Live Online,16831.55,72.72,0,3.7
+2929,2025-12-30,NEET Dropper,Recorded,21200.67,49.23,1,5.0
+2930,2025-12-30,Class 10 Boards,Hybrid,26759.3,110.0,1,3.4
+2931,2025-12-30,JEE Main,Live Online,37252.81,60.13,1,2.8
+2932,2025-12-30,NEET Dropper,Hybrid,25533.27,71.46,1,4.5
+2933,2025-12-30,NEET Dropper,Live Online,17918.15,43.75,1,4.4
+2934,2025-12-30,Class 10 Boards,Recorded,14023.46,61.75,1,4.4
+2935,2025-12-31,JEE Main,Offline Centre,20948.07,61.59,0,3.7
+2936,2025-12-31,UPSC Foundation,Recorded,41602.44,53.57,1,4.7
+2937,2025-12-31,JEE Main,Live Online,8707.44,12.0,0,3.7
+2938,2025-12-31,UPSC Foundation,Offline Centre,18314.0,75.95,0,4.5
+2939,2025-12-31,JEE Main,Offline Centre,30598.24,50.43,0,4.4
+2940,2025-12-31,JEE Main,Live Online,21467.73,50.54,1,4.5
